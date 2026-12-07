@@ -1,5 +1,2902 @@
 [
   {
+    "slug": "dupilumab-eye-side-effects",
+    "title": "Dupilumab eye side effects: eye surface worse in 30.7%, Dutch study",
+    "date": "2026-12-07",
+    "readingMinutes": 4,
+    "excerpt": "In a Dutch eczema registry, 30.7% of adults starting dupilumab developed new or worse ocular surface disease in 28 weeks. What UK optometrists should do.",
+    "cover": {
+      "about": "A pre-filled syringe, the way dupilumab is given, sends a dotted path to an eye whose upper lid has been turned out. Its tarsal plate is covered in small red papillae, the velvety tarsal conjunctivitis you only see by everting the lid, and they keep pulsing. Along the foot runs time on treatment, with a late red mark for the cases that began after two years.",
+      "name": "syringe-everted-lid",
+      "shapes": [
+        {
+          "cap": "round",
+          "delay": 0,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.7,
+          "stroke": "pale",
+          "sw": 1.2,
+          "t": "line",
+          "x1": 18,
+          "x2": 44,
+          "y1": 180,
+          "y2": 180
+        },
+        {
+          "delay": 0.1,
+          "fill": "ink",
+          "fx": [
+            "pop"
+          ],
+          "h": 10,
+          "rx": 2,
+          "so": 0.7,
+          "stroke": "pale",
+          "sw": 1.2,
+          "t": "rect",
+          "w": 9,
+          "x": 44,
+          "y": 175
+        },
+        {
+          "delay": 0.15,
+          "fill": "ink",
+          "fx": [
+            "pop"
+          ],
+          "h": 22,
+          "rx": 4,
+          "so": 0.85,
+          "stroke": "teal",
+          "sw": 1.8,
+          "t": "rect",
+          "w": 80,
+          "x": 53,
+          "y": 169
+        },
+        {
+          "delay": 0.3,
+          "fill": "teal",
+          "fo": 0.28,
+          "fx": [
+            "pop"
+          ],
+          "h": 16,
+          "rx": 2,
+          "t": "rect",
+          "w": 46,
+          "x": 56,
+          "y": 172
+        },
+        {
+          "delay": 0.4,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.5,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 66,
+          "x2": 66,
+          "y1": 169,
+          "y2": 175
+        },
+        {
+          "delay": 0.4,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.5,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 79,
+          "x2": 79,
+          "y1": 169,
+          "y2": 175
+        },
+        {
+          "delay": 0.4,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.5,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 92,
+          "x2": 92,
+          "y1": 169,
+          "y2": 175
+        },
+        {
+          "delay": 0.5,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.5,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 105,
+          "x2": 105,
+          "y1": 169,
+          "y2": 175
+        },
+        {
+          "delay": 0.5,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.5,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 118,
+          "x2": 118,
+          "y1": 169,
+          "y2": 175
+        },
+        {
+          "cap": "round",
+          "delay": 0.25,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.85,
+          "stroke": "teal",
+          "sw": 2,
+          "t": "line",
+          "x1": 133,
+          "x2": 133,
+          "y1": 162,
+          "y2": 198
+        },
+        {
+          "cap": "round",
+          "delay": 0.4,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.7,
+          "stroke": "pale",
+          "sw": 2,
+          "t": "line",
+          "x1": 133,
+          "x2": 158,
+          "y1": 180,
+          "y2": 180
+        },
+        {
+          "cap": "round",
+          "delay": 0.45,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.8,
+          "stroke": "pale",
+          "sw": 2.4,
+          "t": "line",
+          "x1": 159,
+          "x2": 159,
+          "y1": 171,
+          "y2": 189
+        },
+        {
+          "cap": "round",
+          "d": "M 166 178 Q 190 176 206 160",
+          "dash": "2 5",
+          "delay": 0.6,
+          "fx": [
+            "pop"
+          ],
+          "so": 0.45,
+          "stroke": "pale",
+          "sw": 1.3,
+          "t": "path"
+        },
+        {
+          "cx": 292,
+          "cy": 163,
+          "delay": 0.5,
+          "fill": "ink",
+          "fx": [
+            "draw"
+          ],
+          "r": 25,
+          "so": 0.8,
+          "stroke": "teal",
+          "sw": 1.6,
+          "t": "circle"
+        },
+        {
+          "cx": 292,
+          "cy": 167,
+          "delay": 0.65,
+          "fill": "ink",
+          "fx": [
+            "pop"
+          ],
+          "r": 9,
+          "so": 0.55,
+          "stroke": "pale",
+          "sw": 1.2,
+          "t": "circle"
+        },
+        {
+          "cx": 286,
+          "cy": 161,
+          "delay": 0.75,
+          "fill": "glow",
+          "fo": 0.9,
+          "fx": [
+            "pop"
+          ],
+          "r": 2.2,
+          "t": "circle"
+        },
+        {
+          "cap": "round",
+          "d": "M 210 162 Q 292 224 374 162",
+          "delay": 0.55,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.8,
+          "stroke": "pale",
+          "sw": 2,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "delay": 0.7,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.35,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 242.8,
+          "x2": 240.3,
+          "y1": 183.8,
+          "y2": 190.8
+        },
+        {
+          "cap": "round",
+          "delay": 0.7,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.35,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 259.2,
+          "x2": 257.6,
+          "y1": 190,
+          "y2": 197
+        },
+        {
+          "cap": "round",
+          "delay": 0.8,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.35,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 275.6,
+          "x2": 274.8,
+          "y1": 193.8,
+          "y2": 200.8
+        },
+        {
+          "cap": "round",
+          "delay": 0.8,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.35,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 292,
+          "x2": 292,
+          "y1": 195,
+          "y2": 202
+        },
+        {
+          "cap": "round",
+          "delay": 0.8,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.35,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 308.4,
+          "x2": 309.2,
+          "y1": 193.8,
+          "y2": 200.8
+        },
+        {
+          "cap": "round",
+          "delay": 0.9,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.35,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 324.8,
+          "x2": 326.4,
+          "y1": 190,
+          "y2": 197
+        },
+        {
+          "cap": "round",
+          "delay": 0.9,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.35,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 341.2,
+          "x2": 343.7,
+          "y1": 183.8,
+          "y2": 190.8
+        },
+        {
+          "d": "M 206 150 C 212 66, 372 66, 378 150 C 342 141, 242 141, 206 150 Z",
+          "delay": 0.8,
+          "fill": "ink",
+          "fx": [
+            "pop"
+          ],
+          "so": 0.55,
+          "stroke": "red",
+          "sw": 1.6,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "delay": 0.9,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.45,
+          "stroke": "pale",
+          "sw": 1.1,
+          "t": "line",
+          "x1": 214.3,
+          "x2": 206.7,
+          "y1": 122.4,
+          "y2": 119.8
+        },
+        {
+          "cap": "round",
+          "delay": 0.9,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.45,
+          "stroke": "pale",
+          "sw": 1.1,
+          "t": "line",
+          "x1": 225,
+          "x2": 215.5,
+          "y1": 109.3,
+          "y2": 103.7
+        },
+        {
+          "cap": "round",
+          "delay": 1,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.45,
+          "stroke": "pale",
+          "sw": 1.1,
+          "t": "line",
+          "x1": 238.9,
+          "x2": 233,
+          "y1": 99.1,
+          "y2": 93.6
+        },
+        {
+          "cap": "round",
+          "delay": 1,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.45,
+          "stroke": "pale",
+          "sw": 1.1,
+          "t": "line",
+          "x1": 255.2,
+          "x2": 249.3,
+          "y1": 91.8,
+          "y2": 82.6
+        },
+        {
+          "cap": "round",
+          "delay": 1,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.45,
+          "stroke": "pale",
+          "sw": 1.1,
+          "t": "line",
+          "x1": 273.2,
+          "x2": 270.9,
+          "y1": 87.5,
+          "y2": 79.8
+        },
+        {
+          "cap": "round",
+          "delay": 1,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.45,
+          "stroke": "pale",
+          "sw": 1.1,
+          "t": "line",
+          "x1": 292,
+          "x2": 292,
+          "y1": 86,
+          "y2": 75
+        },
+        {
+          "cap": "round",
+          "delay": 1.1,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.45,
+          "stroke": "pale",
+          "sw": 1.1,
+          "t": "line",
+          "x1": 310.8,
+          "x2": 313.1,
+          "y1": 87.5,
+          "y2": 79.8
+        },
+        {
+          "cap": "round",
+          "delay": 1.1,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.45,
+          "stroke": "pale",
+          "sw": 1.1,
+          "t": "line",
+          "x1": 328.8,
+          "x2": 334.7,
+          "y1": 91.8,
+          "y2": 82.6
+        },
+        {
+          "cap": "round",
+          "delay": 1.1,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.45,
+          "stroke": "pale",
+          "sw": 1.1,
+          "t": "line",
+          "x1": 345.1,
+          "x2": 351,
+          "y1": 99.1,
+          "y2": 93.6
+        },
+        {
+          "cap": "round",
+          "delay": 1.1,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.45,
+          "stroke": "pale",
+          "sw": 1.1,
+          "t": "line",
+          "x1": 359,
+          "x2": 368.5,
+          "y1": 109.3,
+          "y2": 103.7
+        },
+        {
+          "cap": "round",
+          "delay": 1.2,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.45,
+          "stroke": "pale",
+          "sw": 1.1,
+          "t": "line",
+          "x1": 369.7,
+          "x2": 377.3,
+          "y1": 122.4,
+          "y2": 119.8
+        },
+        {
+          "cx": 274,
+          "cy": 96,
+          "delay": 1.1,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 286,
+          "cy": 96,
+          "delay": 1,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 298,
+          "cy": 96,
+          "delay": 1,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 310,
+          "cy": 96,
+          "delay": 1.1,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 244,
+          "cy": 107,
+          "delay": 1.3,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 256,
+          "cy": 107,
+          "delay": 1.3,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 268,
+          "cy": 107,
+          "delay": 1.2,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 280,
+          "cy": 107,
+          "delay": 1.1,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 292,
+          "cy": 107,
+          "delay": 1.1,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 304,
+          "cy": 107,
+          "delay": 1.1,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 316,
+          "cy": 107,
+          "delay": 1.2,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 328,
+          "cy": 107,
+          "delay": 1.3,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 340,
+          "cy": 107,
+          "delay": 1.3,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 238,
+          "cy": 118,
+          "delay": 1.4,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 250,
+          "cy": 118,
+          "delay": 1.4,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 262,
+          "cy": 118,
+          "delay": 1.3,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 274,
+          "cy": 118,
+          "delay": 1.2,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 286,
+          "cy": 118,
+          "delay": 1.2,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 298,
+          "cy": 118,
+          "delay": 1.2,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 310,
+          "cy": 118,
+          "delay": 1.2,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 322,
+          "cy": 118,
+          "delay": 1.3,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 334,
+          "cy": 118,
+          "delay": 1.4,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 346,
+          "cy": 118,
+          "delay": 1.4,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 220,
+          "cy": 129,
+          "delay": 1.6,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 232,
+          "cy": 129,
+          "delay": 1.5,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 244,
+          "cy": 129,
+          "delay": 1.4,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 256,
+          "cy": 129,
+          "delay": 1.4,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 268,
+          "cy": 129,
+          "delay": 1.3,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 280,
+          "cy": 129,
+          "delay": 1.2,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 292,
+          "cy": 129,
+          "delay": 1.2,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 304,
+          "cy": 129,
+          "delay": 1.2,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 316,
+          "cy": 129,
+          "delay": 1.3,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 328,
+          "cy": 129,
+          "delay": 1.4,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 340,
+          "cy": 129,
+          "delay": 1.4,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 352,
+          "cy": 129,
+          "delay": 1.5,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "cx": 364,
+          "cy": 129,
+          "delay": 1.6,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.1,
+          "t": "circle"
+        },
+        {
+          "delay": 1.2,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 26,
+          "x2": 26,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.2,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 38,
+          "x2": 38,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.2,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 50,
+          "x2": 50,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.2,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 62,
+          "x2": 62,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.2,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 74,
+          "x2": 74,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.3,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 86,
+          "x2": 86,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.3,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 98,
+          "x2": 98,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.3,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 110,
+          "x2": 110,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.3,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 122,
+          "x2": 122,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.3,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 134,
+          "x2": 134,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.3,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 146,
+          "x2": 146,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.3,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 158,
+          "x2": 158,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.3,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 170,
+          "x2": 170,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.4,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 182,
+          "x2": 182,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.4,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 194,
+          "x2": 194,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.4,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 206,
+          "x2": 206,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.4,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 218,
+          "x2": 218,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.4,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 230,
+          "x2": 230,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.4,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 242,
+          "x2": 242,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.4,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 254,
+          "x2": 254,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.4,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 266,
+          "x2": 266,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.5,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 278,
+          "x2": 278,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.5,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 290,
+          "x2": 290,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.5,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 302,
+          "x2": 302,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.5,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 314,
+          "x2": 314,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.5,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 326,
+          "x2": 326,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.5,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 338,
+          "x2": 338,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.5,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 350,
+          "x2": 350,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.5,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 362,
+          "x2": 362,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.5,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 374,
+          "x2": 374,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.6,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 386,
+          "x2": 386,
+          "y1": 219,
+          "y2": 225
+        },
+        {
+          "delay": 1.15,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.25,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 26,
+          "x2": 386,
+          "y1": 222,
+          "y2": 222
+        },
+        {
+          "cap": "round",
+          "delay": 1.55,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.8,
+          "stroke": "teal",
+          "sw": 1.6,
+          "t": "line",
+          "x1": 110,
+          "x2": 110,
+          "y1": 214,
+          "y2": 230
+        },
+        {
+          "cap": "round",
+          "delay": 1.75,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 2.2,
+          "t": "line",
+          "x1": 377,
+          "x2": 377,
+          "y1": 210,
+          "y2": 232
+        }
+      ]
+    },
+    "series": "insight",
+    "topics": [
+      "dupilumab",
+      "ocular surface disease",
+      "atopic eczema",
+      "conjunctivitis",
+      "referrals"
+    ],
+    "sources": [
+      {
+        "date": "2026-09-29",
+        "pmcid": "PMC13621575",
+        "publisher": "Clinical and Translational Allergy",
+        "read": "full",
+        "readVia": "europepmc",
+        "title": "Long-Term Ocular Outcomes of Dupilumab in Atopic Dermatitis: Results From the BioDay Registry",
+        "url": "https://doi.org/10.1002/clt2.70208"
+      },
+      {
+        "date": "2026-09-08",
+        "publisher": "American Journal of Ophthalmology",
+        "read": "abstract",
+        "readVia": "europepmc",
+        "title": "Dupilumab-Associated Ocular Surface Disease in Atopic Dermatitis: A Large Prospective Cohort Study From the BioDay Registry",
+        "url": "https://doi.org/10.1016/j.ajo.2026.09.003"
+      },
+      {
+        "date": "2021-01-28",
+        "pmcid": "PMC8602420",
+        "publisher": "Eye",
+        "read": "full",
+        "readVia": "europepmc",
+        "title": "Dupilumab-associated ocular surface disease: presentation, management and long-term sequelae",
+        "url": "https://doi.org/10.1038/s41433-020-01379-9"
+      },
+      {
+        "date": "2022-11-29",
+        "publisher": "MHRA Drug Safety Update",
+        "read": "full",
+        "readVia": "page",
+        "title": "Dupilumab (Dupixent): risk of ocular adverse reactions and need for prompt management",
+        "url": "https://www.gov.uk/drug-safety-update/dupilumab-dupixentv-risk-of-ocular-adverse-reactions-and-need-for-prompt-management"
+      },
+      {
+        "date": "2025-10-14",
+        "publisher": "Electronic medicines compendium (emc)",
+        "read": "full",
+        "readVia": "page",
+        "title": "Dupixent 300 mg solution for injection in pre-filled syringe: Summary of Product Characteristics",
+        "url": "https://www.medicines.org.uk/emc/product/8553/smpc"
+      },
+      {
+        "date": "2024-09-05",
+        "publisher": "British Journal of Dermatology",
+        "read": "abstract",
+        "readVia": "europepmc",
+        "title": "An expert consensus on managing dupilumab-related ocular surface disorders in people with atopic dermatitis 2024",
+        "url": "https://doi.org/10.1093/bjd/ljae344"
+      },
+      {
+        "date": "2025-05-01",
+        "publisher": "British Association of Dermatologists",
+        "read": "full",
+        "readVia": "page",
+        "title": "Patient information leaflet: dupilumab-related ocular surface disorders",
+        "url": "https://www.skinhealthinfo.org.uk/wp-content/uploads/2025/05/Dupilumab-related-ocular-surface-disorders-PIL-May-2025.pdf"
+      }
+    ],
+    "figure": {
+      "blocks": [
+        {
+          "items": [
+            {
+              "label": "had ocular surface disease before the first dose",
+              "value": "94.0%"
+            },
+            {
+              "label": "reported eye symptoms at that point",
+              "value": "60.0%"
+            },
+            {
+              "label": "developed dupilumab-associated disease by week 28",
+              "value": "30.7%"
+            }
+          ],
+          "kind": "stats",
+          "label": "150 adults starting dupilumab"
+        },
+        {
+          "after": {
+            "label": "Week 28",
+            "value": 64.7
+          },
+          "before": {
+            "label": "Baseline",
+            "value": 15.3
+          },
+          "decimals": 1,
+          "kind": "before-after",
+          "label": "Using eye medication, the same 150 adults",
+          "unit": "%"
+        },
+        {
+          "kind": "flow",
+          "label": "44 patients followed for at least two years",
+          "steps": [
+            {
+              "label": "90.9% had surface disease",
+              "note": "at baseline, week 28 and the last visit"
+            },
+            {
+              "label": "6 of 44 (13.6%) worsened by week 28",
+              "note": "UTOPIA rise of 3 or more, median onset 8 weeks"
+            },
+            {
+              "label": "4 more worsened after week 28",
+              "note": "median onset 117 weeks"
+            },
+            {
+              "label": "10 of 44 (22.7%) in all",
+              "note": "8 of the 10 needed anti-inflammatory treatment"
+            }
+          ]
+        }
+      ],
+      "caption": "Adults with moderate-to-severe eczema starting dupilumab at University Medical Center Utrecht: 150 examined to week 28 (2020 to 2025, from the abstract), and 44 followed for at least two years (started 2020 to 2022).",
+      "source": "Veldhuis et al., American Journal of Ophthalmology 2026, and Veldhuis et al., Clinical and Translational Allergy 2026",
+      "title": "Eye surface disease before and during dupilumab, Utrecht"
+    },
+    "seo": {
+      "keyword": "dupilumab eye side effects",
+      "metaDescription": "Dupilumab eye side effects hit 30.7% of adults within 28 weeks in a Dutch eczema registry. What to look for, when to refer and what UK guidance says.",
+      "metaTitle": "Dupilumab eye side effects: what optometrists should do"
+    },
+    "keyPoints": [
+      "In a Dutch registry, 30.7% of 150 adults starting dupilumab for eczema developed new or worse ocular surface disease within 28 weeks, and 94.0% had signs of it before the first dose.",
+      "Of 44 patients followed for at least two years, 10 (22.7%) developed it in all, 4 of them after week 28, at a median of 117 weeks. Eight of those ten needed anti-inflammatory treatment.",
+      "Mild cases: lubricants, then antihistamine drops (British Association of Dermatologists). Not resolving after standard treatment, or signs suggestive of keratitis: ophthalmological examination (SmPC).",
+      "Children under 7 need ophthalmology advice whatever the severity (2024 UK consensus). Eye pain, vision loss or raised ocular pressure are MHRA red flags for urgent ophthalmology."
+    ],
+    "faq": [
+      {
+        "a": "In people treated for eczema, eye problems are the most common side effect of dupilumab (Dupixent), according to the British Association of Dermatologists, which puts them at about 1 in 4 patients. In a Dutch registry, 30.7% of 150 adults starting it for eczema developed new or worse ocular surface disease within 28 weeks. Most cases are mild, but by September 2022 the MHRA had received reports of 5 UK cases of ulcerative keratitis.",
+        "q": "Does Dupixent cause eye problems?"
+      },
+      {
+        "a": "Dry eye is listed as a side effect in the Dupixent SmPC, at the frequency it calls common (1 in 100 to 1 in 10) in the eczema studies, and the MHRA notes it can show as paradoxical watering. In a Dutch cohort followed for at least two years, tear break-up time fell by 1.59 seconds and meibomian gland dysfunction rose from 59.1% to 77.3%. The authors say 1.59 seconds may not be clinically meaningful, and there was no untreated comparison group.",
+        "q": "Does dupilumab cause dry eyes?"
+      },
+      {
+        "a": "The British Association of Dermatologists advises lubricant drops 3 to 4 times a day first, then antihistamine drops, with an eye specialist adding tacrolimus ointment for the skin around the eyes, steroid drops or ciclosporin drops when needed. In a Dutch cohort, 8 of 10 cases needed anti-inflammatory treatment. Most patients keep taking dupilumab: the MHRA says it does not usually need to be discontinued.",
+        "q": "How is dupilumab conjunctivitis treated?"
+      },
+      {
+        "a": "Urgently if the white of the eye becomes red with blurred vision or worsening eyesight, eye pain, sensitivity to light or visible damage to the cornea: the British Association of Dermatologists says that needs an eye emergency clinic as soon as possible. The SmPC also says patients whose conjunctivitis or dry eye does not resolve following standard treatment, or who have signs and symptoms suggestive of keratitis, should undergo ophthalmological examination. Under the 2024 UK consensus, children under 7 should have ophthalmology advice whatever the severity.",
+        "q": "When should someone on dupilumab see an eye specialist?"
+      }
+    ],
+    "body": [
+      {
+        "text": "Dupilumab eye side effects are common, and a Dutch registry has now measured them before and during treatment. Of 150 adults starting the injection for eczema at University Medical Center Utrecht, 30.7% developed new or worse ocular surface disease within 28 weeks. The [study in the American Journal of Ophthalmology](https://doi.org/10.1016/j.ajo.2026.09.003) came out online in September. A [second paper from the same clinic](https://doi.org/10.1002/clt2.70208) followed 44 patients for at least two years.",
+        "type": "p"
+      },
+      {
+        "text": "In people treated for eczema, eye problems are the most common side effect of dupilumab (Dupixent), according to the British Association of Dermatologists. UK guidance on them is written for dermatologists and ophthalmologists, and the Association's leaflet for patients does not mention optometrists. Yet a red, gritty eye between dermatology appointments may reach a practice first.",
+        "type": "p"
+      },
+      {
+        "text": "What the Utrecht studies did",
+        "type": "h2"
+      },
+      {
+        "text": "Both are prospective cohort studies of adults with moderate-to-severe eczema in the BioDay registry at Utrecht, examined before the first dose and during treatment. Ocular surface disease was graded with the UTOPIA score, which covers the lids, the tarsal and bulbar conjunctiva and the limbus, and a rise of 3 points or more counted as dupilumab-associated disease.",
+        "type": "p"
+      },
+      {
+        "text": "The first examined 150 adults up to week 28, between February 2020 and January 2025. Its full text could not be fetched, so its figures are from the abstract. The second, read in full, followed 44 patients who started between February 2020 and October 2022, for a median of 34.5 months. The two groups, from the same clinic over overlapping dates, probably overlap.",
+        "type": "p"
+      },
+      {
+        "text": "What was found",
+        "type": "h2"
+      },
+      {
+        "text": "In the larger study, 94.0% had ocular surface disease before starting, but only 60.0% reported eye symptoms. By week 28, 30.7% (46 of 150) had developed dupilumab-associated disease, and the share using eye medication had risen from 15.3% to 64.7%.",
+        "type": "p"
+      },
+      {
+        "text": "In the two-year cohort, 90.9% had ocular surface disease at every visit, most often tarsal conjunctivitis (86.4% at baseline), blepharitis (68.2%) and meibomian gland dysfunction (59.1%). By week 28, 13.6% (6 of 44) had developed it, fewer than the 30.7%. This cohort included only patients still on dupilumab at the last visit, which may explain the gap. Another 4 first developed it after week 28, at a median of 117 weeks: 10 of 44 (22.7%) in all.",
+        "type": "p"
+      },
+      {
+        "text": "Eight of the ten needed anti-inflammatory treatment, such as dexamethasone or ciclosporin drops, on top of lubricants and antihistamine drops.",
+        "type": "p"
+      },
+      {
+        "text": "Older UK data point the same way, though the disease was defined differently. A [retrospective review at Southampton General Hospital](https://doi.org/10.1038/s41433-020-01379-9) found dupilumab-associated disease, judged by conjunctivitis, in 32% of 28 patients started on the drug between 2017 and 2019. Those 9 waited a mean of 8 weeks from symptoms to the eye clinic, and 6 were still on maintenance drops at a mean of 16 months. By September 2022 the MHRA had received 479 UK reports of suspected eye reactions, including 5 cases of ulcerative keratitis, 2 with corneal perforation.",
+        "type": "p"
+      },
+      {
+        "text": "Dupilumab eye side effects: what to do in practice",
+        "type": "h2"
+      },
+      {
+        "text": "Ask anyone with eczema and a red, itchy or gritty eye whether they have an injection for their skin. The MHRA's warning also covers tralokinumab, and the UK consensus authors believe their advice is relevant to lebrikizumab too.",
+        "type": "p"
+      },
+      {
+        "items": [
+          "Look first: lid margins and meibomian glands, the everted upper lid, bulbar conjunctiva and limbus, then stain the cornea.",
+          "Mild cases: the British Association of Dermatologists advises lubricants 3 to 4 times a day, then antihistamine drops.",
+          "If conjunctivitis or dry eye does not resolve following standard treatment, or there are signs and symptoms suggestive of keratitis, the SmPC says the patient should undergo ophthalmological examination.",
+          "Urgent: the MHRA's red flags for urgent ophthalmological consultation include eye pain, vision loss and an increase in ocular pressure. A pressure reading is worth taking in anyone using steroid drops.",
+          "Children under 7 should have ophthalmology advice whatever the severity, under the [2024 UK consensus](https://doi.org/10.1093/bjd/ljae344) from the British Association of Dermatologists and the Royal College of Ophthalmologists.",
+          "Leave the injection to the prescriber: the MHRA says it does not usually need to be discontinued, and in earlier BioDay data 3.0% stopped because of eye disease over 5 years.",
+          "Report suspected reactions on a Yellow Card."
+        ],
+        "type": "ul"
+      },
+      {
+        "text": "From age 7, the consensus has dermatologists grade and treat it, so a letter saying what you saw deserves the care of a referral, the subject of [earlier pieces in this series](/news).",
+        "type": "p"
+      },
+      {
+        "text": "The caveats",
+        "type": "h2"
+      },
+      {
+        "items": [
+          "Both studies come from one Dutch specialist centre, and 70.5% of the two-year cohort reported past allergic conjunctivitis.",
+          "The 3-point threshold has not been validated, and it cannot show whether a change was caused by dupilumab or by fluctuating eczema-related eye disease.",
+          "The two-year cohort is small, included only patients still on dupilumab, and was examined unblinded.",
+          "The larger study and the UK consensus could be read only as abstracts, so the larger study's funding could not be checked.",
+          "The BioDay registry is sponsored by Sanofi/Regeneron, Eli Lilly, Almirall, LEO Pharma and Pfizer, and several authors have advised these companies. The authors say the sponsors had no role in the data or its publication.",
+          "MHRA figures are spontaneous reports to September 2022, not a rate."
+        ],
+        "type": "ul"
+      }
+    ]
+  },
+  {
+    "slug": "national-eye-health-strategy-parliament",
+    "title": "Optometrists appear once in the 10-Year Health Plan. What MPs did next",
+    "date": "2026-12-07",
+    "readingMinutes": 4,
+    "excerpt": "England's 10-Year Health Plan names optometrists once. MPs have since pressed for a national glaucoma pathway, and the Lib Dems for an eye health strategy.",
+    "cover": {
+      "about": "Elizabeth Tower above the Palace of Westminster, its clock face drawn as an eye, looking along a dashed sightline at the NHS 10-Year Health Plan, a long page of grey lines. The one line that names optometrists is red and keeps pulsing: by the article's count the plan mentions them once.",
+      "name": "clock-eye-one-line",
+      "shapes": [
+        {
+          "d": "M 0 226 C 10 225.5, 38.3 222.7, 60 223 C 81.7 223.3, 106.7 227.8, 130 228 C 153.3 228.2, 176.7 224, 200 224 C 223.3 224, 246.7 228, 270 228 C 293.3 228, 318.3 224.2, 340 224 C 361.7 223.8, 390 226.5, 400 227",
+          "delay": 0,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.35,
+          "stroke": "teal",
+          "sw": 1.2,
+          "t": "path"
+        },
+        {
+          "d": "M 20 234 C 31.7 233.5, 66.7 230.8, 90 231 C 113.3 231.2, 136.7 234.8, 160 235 C 183.3 235.2, 206.7 232, 230 232 C 253.3 232, 275 235, 300 235 C 325 235, 366.7 232.5, 380 232",
+          "delay": 0.1,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.2,
+          "stroke": "teal",
+          "sw": 1,
+          "t": "path"
+        },
+        {
+          "delay": 0.15,
+          "fill": "ink",
+          "fo": 1,
+          "fx": [
+            "draw"
+          ],
+          "h": 50,
+          "so": 0.5,
+          "stroke": "pale",
+          "sw": 1.3,
+          "t": "rect",
+          "w": 132,
+          "x": 104,
+          "y": 170
+        },
+        {
+          "cap": "round",
+          "delay": 0.3,
+          "fx": [
+            "pop"
+          ],
+          "so": 0.4,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 112,
+          "x2": 112,
+          "y1": 170,
+          "y2": 161
+        },
+        {
+          "delay": 0.35,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.25,
+          "stroke": "teal",
+          "sw": 1,
+          "t": "line",
+          "x1": 112,
+          "x2": 112,
+          "y1": 180,
+          "y2": 208
+        },
+        {
+          "cap": "round",
+          "delay": 0.33,
+          "fx": [
+            "pop"
+          ],
+          "so": 0.4,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 124,
+          "x2": 124,
+          "y1": 170,
+          "y2": 161
+        },
+        {
+          "delay": 0.38,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.25,
+          "stroke": "teal",
+          "sw": 1,
+          "t": "line",
+          "x1": 124,
+          "x2": 124,
+          "y1": 180,
+          "y2": 208
+        },
+        {
+          "cap": "round",
+          "delay": 0.36,
+          "fx": [
+            "pop"
+          ],
+          "so": 0.4,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 136,
+          "x2": 136,
+          "y1": 170,
+          "y2": 161
+        },
+        {
+          "delay": 0.41,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.25,
+          "stroke": "teal",
+          "sw": 1,
+          "t": "line",
+          "x1": 136,
+          "x2": 136,
+          "y1": 180,
+          "y2": 208
+        },
+        {
+          "cap": "round",
+          "delay": 0.39,
+          "fx": [
+            "pop"
+          ],
+          "so": 0.4,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 148,
+          "x2": 148,
+          "y1": 170,
+          "y2": 161
+        },
+        {
+          "delay": 0.44,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.25,
+          "stroke": "teal",
+          "sw": 1,
+          "t": "line",
+          "x1": 148,
+          "x2": 148,
+          "y1": 180,
+          "y2": 208
+        },
+        {
+          "cap": "round",
+          "delay": 0.42,
+          "fx": [
+            "pop"
+          ],
+          "so": 0.4,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 160,
+          "x2": 160,
+          "y1": 170,
+          "y2": 161
+        },
+        {
+          "delay": 0.47,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.25,
+          "stroke": "teal",
+          "sw": 1,
+          "t": "line",
+          "x1": 160,
+          "x2": 160,
+          "y1": 180,
+          "y2": 208
+        },
+        {
+          "cap": "round",
+          "delay": 0.45,
+          "fx": [
+            "pop"
+          ],
+          "so": 0.4,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 172,
+          "x2": 172,
+          "y1": 170,
+          "y2": 161
+        },
+        {
+          "delay": 0.5,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.25,
+          "stroke": "teal",
+          "sw": 1,
+          "t": "line",
+          "x1": 172,
+          "x2": 172,
+          "y1": 180,
+          "y2": 208
+        },
+        {
+          "cap": "round",
+          "delay": 0.48,
+          "fx": [
+            "pop"
+          ],
+          "so": 0.4,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 184,
+          "x2": 184,
+          "y1": 170,
+          "y2": 161
+        },
+        {
+          "delay": 0.53,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.25,
+          "stroke": "teal",
+          "sw": 1,
+          "t": "line",
+          "x1": 184,
+          "x2": 184,
+          "y1": 180,
+          "y2": 208
+        },
+        {
+          "cap": "round",
+          "delay": 0.51,
+          "fx": [
+            "pop"
+          ],
+          "so": 0.4,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 196,
+          "x2": 196,
+          "y1": 170,
+          "y2": 161
+        },
+        {
+          "delay": 0.56,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.25,
+          "stroke": "teal",
+          "sw": 1,
+          "t": "line",
+          "x1": 196,
+          "x2": 196,
+          "y1": 180,
+          "y2": 208
+        },
+        {
+          "cap": "round",
+          "delay": 0.54,
+          "fx": [
+            "pop"
+          ],
+          "so": 0.4,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 208,
+          "x2": 208,
+          "y1": 170,
+          "y2": 161
+        },
+        {
+          "delay": 0.59,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.25,
+          "stroke": "teal",
+          "sw": 1,
+          "t": "line",
+          "x1": 208,
+          "x2": 208,
+          "y1": 180,
+          "y2": 208
+        },
+        {
+          "cap": "round",
+          "delay": 0.57,
+          "fx": [
+            "pop"
+          ],
+          "so": 0.4,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 220,
+          "x2": 220,
+          "y1": 170,
+          "y2": 161
+        },
+        {
+          "delay": 0.62,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.25,
+          "stroke": "teal",
+          "sw": 1,
+          "t": "line",
+          "x1": 220,
+          "x2": 220,
+          "y1": 180,
+          "y2": 208
+        },
+        {
+          "cap": "round",
+          "delay": 0.6,
+          "fx": [
+            "pop"
+          ],
+          "so": 0.4,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 232,
+          "x2": 232,
+          "y1": 170,
+          "y2": 161
+        },
+        {
+          "delay": 0.65,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.25,
+          "stroke": "teal",
+          "sw": 1,
+          "t": "line",
+          "x1": 232,
+          "x2": 232,
+          "y1": 180,
+          "y2": 208
+        },
+        {
+          "delay": 0.2,
+          "fill": "ink",
+          "fo": 1,
+          "fx": [
+            "draw"
+          ],
+          "h": 124,
+          "so": 0.6,
+          "stroke": "pale",
+          "sw": 1.4,
+          "t": "rect",
+          "w": 40,
+          "x": 66,
+          "y": 96
+        },
+        {
+          "delay": 0.4,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.22,
+          "stroke": "teal",
+          "sw": 1,
+          "t": "line",
+          "x1": 76,
+          "x2": 76,
+          "y1": 110,
+          "y2": 212
+        },
+        {
+          "delay": 0.44,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.22,
+          "stroke": "teal",
+          "sw": 1,
+          "t": "line",
+          "x1": 83,
+          "x2": 83,
+          "y1": 110,
+          "y2": 212
+        },
+        {
+          "delay": 0.48,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.22,
+          "stroke": "teal",
+          "sw": 1,
+          "t": "line",
+          "x1": 90,
+          "x2": 90,
+          "y1": 110,
+          "y2": 212
+        },
+        {
+          "delay": 0.52,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.22,
+          "stroke": "teal",
+          "sw": 1,
+          "t": "line",
+          "x1": 97,
+          "x2": 97,
+          "y1": 110,
+          "y2": 212
+        },
+        {
+          "delay": 0.35,
+          "fill": "ink",
+          "fo": 1,
+          "fx": [
+            "draw"
+          ],
+          "h": 42,
+          "so": 0.7,
+          "stroke": "pale",
+          "sw": 1.5,
+          "t": "rect",
+          "w": 52,
+          "x": 60,
+          "y": 54
+        },
+        {
+          "delay": 0.5,
+          "fill": "ink",
+          "fo": 1,
+          "fx": [
+            "draw"
+          ],
+          "h": 20,
+          "so": 0.55,
+          "stroke": "pale",
+          "sw": 1.3,
+          "t": "rect",
+          "w": 38,
+          "x": 67,
+          "y": 34
+        },
+        {
+          "cap": "round",
+          "d": "M 64 34 L 86 4 L 108 34",
+          "delay": 0.6,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.6,
+          "stroke": "pale",
+          "sw": 1.4,
+          "t": "path"
+        },
+        {
+          "delay": 0.65,
+          "fx": [
+            "pop"
+          ],
+          "so": 0.45,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 60,
+          "x2": 60,
+          "y1": 54,
+          "y2": 46
+        },
+        {
+          "delay": 0.65,
+          "fx": [
+            "pop"
+          ],
+          "so": 0.45,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 112,
+          "x2": 112,
+          "y1": 54,
+          "y2": 46
+        },
+        {
+          "cx": 86,
+          "cy": 75,
+          "delay": 0.7,
+          "fill": "ink",
+          "fo": 1,
+          "fx": [
+            "draw"
+          ],
+          "r": 16,
+          "so": 0.6,
+          "stroke": "teal",
+          "sw": 1.3,
+          "t": "circle"
+        },
+        {
+          "d": "M 73 75 C 80 66, 92 66, 99 75 C 92 84, 80 84, 73 75 Z",
+          "delay": 0.85,
+          "fill": "ink",
+          "fo": 1,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.85,
+          "stroke": "pale",
+          "sw": 1.3,
+          "t": "path"
+        },
+        {
+          "cx": 86,
+          "cy": 75,
+          "delay": 1,
+          "fill": "teal",
+          "fo": 0.15,
+          "fx": [
+            "pop"
+          ],
+          "r": 5.5,
+          "so": 0.9,
+          "stroke": "teal",
+          "sw": 1.3,
+          "t": "circle"
+        },
+        {
+          "cx": 86,
+          "cy": 75,
+          "delay": 1.1,
+          "fill": "glow",
+          "fo": 0.6,
+          "fx": [
+            "pop"
+          ],
+          "r": 2.2,
+          "so": 0.9,
+          "stroke": "glow",
+          "sw": 1,
+          "t": "circle"
+        },
+        {
+          "d": "M 262 26 L 358 26 L 374 42 L 374 208 L 262 208 Z",
+          "delay": 0.45,
+          "fill": "ink",
+          "fo": 1,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.55,
+          "stroke": "pale",
+          "sw": 1.4,
+          "t": "path"
+        },
+        {
+          "d": "M 358 26 L 358 42 L 374 42",
+          "delay": 0.6,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.4,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "delay": 0.7,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.28,
+          "stroke": "pale",
+          "sw": 1.6,
+          "t": "line",
+          "x1": 272,
+          "x2": 342,
+          "y1": 50,
+          "y2": 50
+        },
+        {
+          "cap": "round",
+          "delay": 0.74,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.28,
+          "stroke": "pale",
+          "sw": 1.6,
+          "t": "line",
+          "x1": 272,
+          "x2": 360,
+          "y1": 60.5,
+          "y2": 60.5
+        },
+        {
+          "cap": "round",
+          "delay": 0.78,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.28,
+          "stroke": "pale",
+          "sw": 1.6,
+          "t": "line",
+          "x1": 272,
+          "x2": 352,
+          "y1": 71,
+          "y2": 71
+        },
+        {
+          "cap": "round",
+          "delay": 0.82,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.28,
+          "stroke": "pale",
+          "sw": 1.6,
+          "t": "line",
+          "x1": 272,
+          "x2": 364,
+          "y1": 81.5,
+          "y2": 81.5
+        },
+        {
+          "cap": "round",
+          "delay": 0.86,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.28,
+          "stroke": "pale",
+          "sw": 1.6,
+          "t": "line",
+          "x1": 272,
+          "x2": 336,
+          "y1": 92,
+          "y2": 92
+        },
+        {
+          "cap": "round",
+          "delay": 0.9,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.28,
+          "stroke": "pale",
+          "sw": 1.6,
+          "t": "line",
+          "x1": 272,
+          "x2": 358,
+          "y1": 102.5,
+          "y2": 102.5
+        },
+        {
+          "cap": "round",
+          "delay": 0.94,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.28,
+          "stroke": "pale",
+          "sw": 1.6,
+          "t": "line",
+          "x1": 272,
+          "x2": 362,
+          "y1": 113,
+          "y2": 113
+        },
+        {
+          "cap": "round",
+          "delay": 0.98,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.28,
+          "stroke": "pale",
+          "sw": 1.6,
+          "t": "line",
+          "x1": 272,
+          "x2": 348,
+          "y1": 123.5,
+          "y2": 123.5
+        },
+        {
+          "cap": "round",
+          "delay": 1.06,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.28,
+          "stroke": "pale",
+          "sw": 1.6,
+          "t": "line",
+          "x1": 272,
+          "x2": 332,
+          "y1": 144.5,
+          "y2": 144.5
+        },
+        {
+          "cap": "round",
+          "delay": 1.1,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.28,
+          "stroke": "pale",
+          "sw": 1.6,
+          "t": "line",
+          "x1": 272,
+          "x2": 364,
+          "y1": 155,
+          "y2": 155
+        },
+        {
+          "cap": "round",
+          "delay": 1.14,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.28,
+          "stroke": "pale",
+          "sw": 1.6,
+          "t": "line",
+          "x1": 272,
+          "x2": 354,
+          "y1": 165.5,
+          "y2": 165.5
+        },
+        {
+          "cap": "round",
+          "delay": 1.18,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.28,
+          "stroke": "pale",
+          "sw": 1.6,
+          "t": "line",
+          "x1": 272,
+          "x2": 346,
+          "y1": 176,
+          "y2": 176
+        },
+        {
+          "cap": "round",
+          "delay": 1.22,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.28,
+          "stroke": "pale",
+          "sw": 1.6,
+          "t": "line",
+          "x1": 272,
+          "x2": 360,
+          "y1": 186.5,
+          "y2": 186.5
+        },
+        {
+          "cap": "round",
+          "delay": 1.26,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.28,
+          "stroke": "pale",
+          "sw": 1.6,
+          "t": "line",
+          "x1": 272,
+          "x2": 338,
+          "y1": 197,
+          "y2": 197
+        },
+        {
+          "dash": "3 5",
+          "delay": 1.3,
+          "fx": [
+            "pop"
+          ],
+          "so": 0.55,
+          "stroke": "glow",
+          "sw": 1.1,
+          "t": "line",
+          "x1": 103,
+          "x2": 258,
+          "y1": 77,
+          "y2": 134
+        },
+        {
+          "cap": "round",
+          "delay": 1.6,
+          "fx": [
+            "draw",
+            "pulse"
+          ],
+          "stroke": "red",
+          "sw": 2.6,
+          "t": "line",
+          "x1": 272,
+          "x2": 356,
+          "y1": 134,
+          "y2": 134
+        }
+      ]
+    },
+    "series": "insight",
+    "topics": [
+      "parliament",
+      "eye care policy",
+      "10-year health plan",
+      "glaucoma",
+      "optometry"
+    ],
+    "sources": [
+      {
+        "date": "2025-07-09",
+        "publisher": "Hansard, House of Commons",
+        "read": "full",
+        "readFrom": "Parliament's Hansard API (hansard-api.parliament.uk), the same record by its id; hansard.parliament.uk answers scripts with HTTP 403",
+        "readVia": "page",
+        "title": "Glaucoma Awareness (Westminster Hall debate), HC Deb 9 July 2025, vol 770",
+        "url": "https://hansard.parliament.uk/Commons/2025-07-09/debates/340A789A-2649-4483-8C1E-ED76C8741812/GlaucomaAwareness"
+      },
+      {
+        "date": "2025-07-03",
+        "publisher": "Department of Health and Social Care",
+        "read": "full",
+        "readVia": "page",
+        "title": "Fit for the Future: 10 Year Health Plan for England (accessible version)",
+        "url": "https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future/fit-for-the-future-10-year-health-plan-for-england-accessible-version"
+      },
+      {
+        "date": "2025-05-06",
+        "publisher": "Hansard, House of Commons",
+        "read": "full",
+        "readFrom": "Parliament's Hansard API (hansard-api.parliament.uk), the same record by its id; hansard.parliament.uk answers scripts with HTTP 403",
+        "readVia": "page",
+        "title": "Eye Care: 10-year Health Plan (oral question), HC Deb 6 May 2025, vol 766",
+        "url": "https://hansard.parliament.uk/Commons/2025-05-06/debates/931C10C0-E7B9-45F3-9821-3143B54F6A91/EyeCare10-YearHealthPlan"
+      },
+      {
+        "date": "2026-01-20",
+        "publisher": "Hansard, House of Commons",
+        "read": "full",
+        "readFrom": "Parliament's Hansard API (hansard-api.parliament.uk), the same record by its id; hansard.parliament.uk answers scripts with HTTP 403",
+        "readVia": "page",
+        "title": "Glaucoma Care (England): motion for leave to bring in a Bill, HC Deb 20 January 2026, vol 779",
+        "url": "https://hansard.parliament.uk/Commons/2026-01-20/debates/239AC300-BCE7-4BDA-9470-04A65D52EF98/GlaucomaCareEngland"
+      },
+      {
+        "date": "2026-09-07",
+        "publisher": "Hansard, House of Commons",
+        "read": "full",
+        "readFrom": "Parliament's Hansard API (hansard-api.parliament.uk), the same record by its id; read whole (48,724 words); the source file holds the passages on eye care and the clauses named, marked by paragraph",
+        "readVia": "page",
+        "title": "Health Bill (report stage), HC Deb 7 September 2026, vol 790",
+        "url": "https://hansard.parliament.uk/Commons/2026-09-07/debates/AE40791E-684B-46AA-B812-4C9803FDB724/HealthBill"
+      },
+      {
+        "date": "2026-06-08",
+        "publisher": "Department of Health and Social Care, GOV.UK",
+        "read": "full",
+        "readVia": "page",
+        "title": "Millions to get faster eye care on the high street",
+        "url": "https://www.gov.uk/government/news/millions-to-get-faster-eye-care-on-the-high-street"
+      },
+      {
+        "date": "2025-05-01",
+        "publisher": "Optometry Today (AOP)",
+        "read": "full",
+        "readVia": "page",
+        "title": "“Missed opportunity” if eye health is not prioritised in 10-Year Health Plan, MP says",
+        "url": "https://www.aop.org.uk/ot/news/2025/05/01/missed-opportunity-if-eye-health-is-not-prioritised-in-10-year-health-plan-mp-says"
+      }
+    ],
+    "figure": {
+      "blocks": [
+        {
+          "kind": "flow",
+          "label": "From a question to the Health Bill",
+          "steps": [
+            {
+              "label": "6 May 2025: eye care question",
+              "note": "Minister: the strategy will be at the plan's heart"
+            },
+            {
+              "label": "3 July 2025: 10-Year Health Plan",
+              "note": "Optometrists named once"
+            },
+            {
+              "label": "9 July 2025: glaucoma debate",
+              "note": "Westminster Hall, led by Shockat Adam"
+            },
+            {
+              "label": "20 January 2026: glaucoma bill",
+              "note": "Ten MPs named with him"
+            },
+            {
+              "label": "7 September 2026: Health Bill",
+              "note": "Eye care raised at report stage"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "label": "mention of optometrists in the 10-Year Health Plan",
+              "value": "1"
+            },
+            {
+              "label": "hospital appointments a year, Shockat Adam's estimate",
+              "value": "300,000"
+            },
+            {
+              "label": "for e-referral in NHS optical practices",
+              "value": "£20m"
+            },
+            {
+              "label": "the aim for every NHS-contracted practice",
+              "value": "April 2028"
+            }
+          ],
+          "kind": "stats",
+          "label": "The numbers in play"
+        }
+      ],
+      "caption": "Commons proceedings on eye care in Hansard, May 2025 to September 2026, with the 10-Year Health Plan for England (July 2025) and the government's e-referral funding (June 2026).",
+      "source": "Hansard (House of Commons); DHSC, 10 Year Health Plan for England, 2025; DHSC, 8 June 2026",
+      "title": "Eye care in the Commons, May 2025 to September 2026"
+    },
+    "seo": {
+      "keyword": "eye health strategy",
+      "metaDescription": "England's 10-Year Health Plan names optometrists once. What MPs asked for since, from a glaucoma bill to an eye health strategy, and what changed.",
+      "metaTitle": "Eye health strategy and optometry: what MPs asked for"
+    },
+    "keyPoints": [
+      "England's 10-Year Health Plan, published in July 2025, mentions optometrists once and ophthalmology once, by my count. Glaucoma and cataract do not appear.",
+      "Since then MPs have debated glaucoma care, moved a Glaucoma Care (England) Bill and pressed for eye care in the government's Health Bill.",
+      "The government's main step is £20 million to give every NHS-contracted optical practice in England the NHS e-Referral Service, aiming for April 2028. Commissioning stays with ICBs."
+    ],
+    "faq": [
+      {
+        "a": "The government's answer, in the Commons on 6 May 2025, was that the 10-Year Health Plan would have \"that joined-up strategy at its heart\". The plan, published on 3 July 2025, mentions optometrists once and ophthalmology once, by my count. On 9 July 2025 the Liberal Democrat spokesperson, Helen Morgan, asked the government to \"produce a dedicated eye health strategy\".",
+        "q": "Does England have a national eye health strategy?"
+      },
+      {
+        "a": "It describes Gloucestershire, where hospital eye care records and images are shared with optometrists on the high street, which the plan says reduced unnecessary hospital referrals and led to a 14% reduction in waiting lists. The plan gives no period, baseline or source for the 14%. It lists ophthalmology among the specialties to prioritise for remote and digital care in the next few years. It does not mention glaucoma or cataract.",
+        "q": "What does the 10-Year Health Plan say about eye care?"
+      },
+      {
+        "a": "Shockat Adam, the independent MP for Leicester South, is a practising NHS optometrist and an officer of the All-Party Parliamentary Group on Eye Health and Visual Impairment. He led a debate on glaucoma in July 2025 and moved a Glaucoma Care (England) Bill in January 2026. Marsha de Cordova (Labour) chaired the APPG in 2025, and Helen Morgan (Liberal Democrat), Luke Evans (Conservative) and Jim Shannon (DUP) have also pressed on eye care.",
+        "q": "Who speaks for optometry in Parliament?"
+      },
+      {
+        "a": "Write as a constituent, with facts from your own practice: what your integrated care board commissions, such as community glaucoma monitoring or a minor eye conditions service, how long patients wait for hospital follow-up, and whether you can refer electronically yet. You can ask your MP to put a written question to the Department of Health and Social Care.",
+        "q": "How can an optometrist raise eye care with their MP?"
+      }
+    ],
+    "body": [
+      {
+        "text": "England's [10-Year Health Plan](https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future/fit-for-the-future-10-year-health-plan-for-england-accessible-version), published on 3 July 2025, mentions optometrists once, by my count. They appear in a paragraph on Gloucestershire, where hospital eye care records and images are shared with primary care optometrists. Ophthalmology is named once, among specialties the plan will prioritise for remote and digital care. Glaucoma and cataract do not appear.",
+        "type": "p"
+      },
+      {
+        "text": "Two months earlier, on 6 May 2025, Marsha de Cordova, Labour MP for Battersea, [asked in the Commons](https://hansard.parliament.uk/Commons/2025-05-06/debates/931C10C0-E7B9-45F3-9821-3143B54F6A91/EyeCare10-YearHealthPlan) whether eye care would be part of the plan. The Minister for Care, Stephen Kinnock, said that meant \"a joined-up eye health strategy\", and \"the 10-year plan will have that joined-up strategy at its heart.\" So who has made eye care's case since, and what changed?",
+        "type": "p"
+      },
+      {
+        "text": "What the record shows",
+        "type": "h2"
+      },
+      {
+        "text": "Four Commons proceedings in Hansard, Parliament's record, from 6 May 2025 to 7 September 2026, beside the plan and the government's June 2026 announcement. The piece takes no side.",
+        "type": "p"
+      },
+      {
+        "text": "What MPs asked for after the plan",
+        "type": "h2"
+      },
+      {
+        "text": "Six days after publication, Shockat Adam, the independent MP for Leicester South and a practising NHS optometrist, led a [Westminster Hall debate on glaucoma awareness](https://hansard.parliament.uk/Commons/2025-07-09/debates/340A789A-2649-4483-8C1E-ED76C8741812/GlaucomaAwareness). He called for \"a national roll-out of a statutory integrated glaucoma pathway\" and published waiting times for follow-up appointments. If a nationally regulated programme were put in place, he said, it \"could free up 300,000 hospital appointments a year\".",
+        "type": "p"
+      },
+      {
+        "text": "The Liberal Democrat spokesperson, Helen Morgan, asked the government to \"produce a dedicated eye health strategy\". The Conservative shadow minister, Luke Evans, asked whether the government would act on the Association of Optometrists' call for a national glaucoma pathway, and counted two mentions of eye care in the plan.",
+        "type": "p"
+      },
+      {
+        "text": "On 20 January 2026 Shockat Adam moved a motion to bring in a [Glaucoma Care (England) Bill](https://hansard.parliament.uk/Commons/2026-01-20/debates/239AC300-BCE7-4BDA-9470-04A65D52EF98/GlaucomaCareEngland), on glaucoma care by optometrists. Ten other MPs were named on it, among them Marsha de Cordova, Jim Shannon and Brian Leishman, and its second reading was set for 13 March 2026. The record read for this piece shows no second reading. He told the House that 21 integrated care boards (ICBs), half of them, did not commission community glaucoma monitoring.",
+        "type": "p"
+      },
+      {
+        "text": "On 7 September 2026, at the [Health Bill's report stage](https://hansard.parliament.uk/Commons/2026-09-07/debates/AE40791E-684B-46AA-B812-4C9803FDB724/HealthBill), he declared himself an officer of the All-Party Parliamentary Group on Eye Health and Visual Impairment and said optometrists \"have no guaranteed voice\" where ICBs make commissioning decisions. He asked for glaucoma monitoring and minor eye conditions services in every ICB, and for optometry in the single patient record. New clause 38, listed for the same debate, would have set a national specification, tariff and ring-fenced funding for General Ophthalmic Services. No member spoke to it, and it was not put to a vote. In April 2025 the APPG's chair, Marsha de Cordova, had told its meeting that leaving eye care out of the plan would be a \"missed opportunity\", [Optometry Today reported](https://www.aop.org.uk/ot/news/2025/05/01/missed-opportunity-if-eye-health-is-not-prioritised-in-10-year-health-plan-mp-says).",
+        "type": "p"
+      },
+      {
+        "text": "What the government has said and done",
+        "type": "h2"
+      },
+      {
+        "text": "In July 2025 the minister said more than 70% of ICBs had some glaucoma referral refinement, and that monitoring could move out of hospital where clinically appropriate. In June 2026 the government [put £20 million into digital referral](https://www.gov.uk/government/news/millions-to-get-faster-eye-care-on-the-high-street): every optical practice with an NHS contract in England is to get the NHS e-Referral Service and the National Care Records Service, aiming for 100% access by April 2028. NHS England also published Getting It Right First Time (GIRFT) glaucoma guidance, which the government called the first of its kind for England. In January Shockat Adam had warned that the draft was developed \"with minimal input from primary care optometry\". The College of Optometrists says it contributed to the final version.",
+        "type": "p"
+      },
+      {
+        "text": "A national eye health strategy, or local decisions?",
+        "type": "h2"
+      },
+      {
+        "text": "Winding up the September debate, the Minister for Secondary Care, Karin Smyth, said ICBs \"have the right knowledge of their areas to make commissioning decisions, and that includes on eye care.\" So community eye care stays a local decision, while Shockat Adam and others have asked for national direction.",
+        "type": "p"
+      },
+      {
+        "text": "Why it matters in practice",
+        "type": "h2"
+      },
+      {
+        "items": [
+          "Expect the NHS e-Referral Service and the National Care Records Service in NHS-contracted practices by April 2028, the government's aim.",
+          "Expect commissioning to stay local. Whether your area has community glaucoma monitoring or a minor eye conditions service is still your ICB's decision.",
+          "To tell your MP what your area lacks, write as a constituent with facts from your practice: what your ICB commissions, how long patients wait for follow-up, and whether you can refer electronically yet. Ask them to put a written question to the Department of Health and Social Care. [Our piece on England's sight loss statistics](/news/sight-loss-statistics-glaucoma) has figures you can use."
+        ],
+        "type": "ul"
+      },
+      {
+        "text": "The caveats",
+        "type": "h2"
+      },
+      {
+        "items": [
+          "The word counts are mine, from the plan's accessible web version, and match Luke Evans's count in the July 2025 debate.",
+          "Hansard records what members said, not whether it was right. The 300,000 appointments a year is Shockat Adam's estimate, and his ICB figures and the minister's describe different services.",
+          "Written questions, other debates, the Lords and the Health Bill's later stages are not covered.",
+          "The APPG's register entry could not be opened, so its 2025 meeting is reported from Optometry Today."
+        ],
+        "type": "ul"
+      }
+    ]
+  },
+  {
     "slug": "sight-test-fee-scotland-england",
     "title": "NHS sight test fees: £24.13 in England, and what Scotland pays",
     "date": "2026-11-30",
