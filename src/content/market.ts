@@ -23,7 +23,7 @@
  */
 
 /**
- * Participating optometry practices in the UK launch market by year five.
+ * Participating optometry practices by year five after CE marking (UK and EU).
  *
  * One constant, because the number is used three ways that have to agree: the
  * figure draws one dot per practice, the obtainable tier's readout names the
@@ -31,7 +31,7 @@
  * place it would drift the first time the forecast moved, and the one that
  * drifted would be an investor-facing number contradicting the dots beside it.
  */
-export const PRACTICES = 1895;
+export const PRACTICES = 1685;
 const practices = PRACTICES.toLocaleString("en-GB");
 
 export type Tier = {
@@ -77,12 +77,12 @@ export const tiers: Tier[] = [
     id: "som",
     abbr: "SOM",
     label: "Serviceable obtainable market",
-    people: "23,000 patients",
-    peopleShort: "23,000 patients a year",
-    peopleNote: `a year in the UK launch market by year five, across ${practices} participating optometry practices`,
-    value: "£14.8m",
-    valueNote: "annual recurring revenue, which is 2% of the serviceable market",
-    millions: 14.8,
+    people: "20,000 patients",
+    peopleShort: "20,000 patients a year",
+    peopleNote: `a year by year five after CE marking, across ${practices} participating optometry practices`,
+    value: "£13.1m",
+    valueNote: "annual recurring revenue, which is 1.7% of the serviceable market",
+    millions: 13.1,
   },
 ];
 

@@ -6,15 +6,15 @@ import { market, PRACTICES, tiers, type Tier } from "@/content/market";
 /**
  * TAM, SAM and SOM as a continuous zoom.
  *
- * The ratios here are brutal: £22.4bn to £753m to £14.8m, so the obtainable
- * market is 0.066% of the total by value. Every static form fails on that. A
+ * The ratios here are brutal: £22.4bn to £753m to £13.1m, so the obtainable
+ * market is 0.058% of the total by value. Every static form fails on that. A
  * bar chart is a full bar beside a hairline. A log scale flatters the small
  * number. Nested squares — which this was before — put a 2.5%-wide speck in
  * the middle of a big square and ask the reader to be impressed.
  *
  * So the figure does not compress the ratio, it travels through it. The three
  * markets are drawn once, concentric, at their true area-proportional sizes,
- * and the camera flies between them: about 39x from end to end. The viewer
+ * and the camera flies between them: about 41x from end to end. The viewer
  * does not read the scale drop off an axis, they watch it.
  *
  * Three things make that honest rather than merely showy:
