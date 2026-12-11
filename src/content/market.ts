@@ -77,12 +77,12 @@ export const tiers: Tier[] = [
     id: "som",
     abbr: "SOM",
     label: "Serviceable obtainable market",
-    people: "20,000 patients",
-    peopleShort: "20,000 patients a year",
-    peopleNote: `a year by year five after CE marking, across ${practices} participating optometry practices`,
-    value: "£13.1m",
-    valueNote: "annual recurring revenue, which is 1.7% of the serviceable market",
-    millions: 13.1,
+    people: "19,000 patients",
+    peopleShort: "19,000 patients a year",
+    peopleNote: `treated a year by year five after CE marking, across ${practices} participating optometry practices, with most returning for a further course every six months`,
+    value: "£19.7m",
+    valueNote: "annual recurring revenue by the end of year five (about £35m if practices average two new patients a month)",
+    millions: 19.7,
   },
 ];
 
