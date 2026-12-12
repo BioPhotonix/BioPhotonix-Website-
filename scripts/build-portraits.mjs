@@ -11,11 +11,13 @@
  * face visible, in colour, nobody shown in distress, and no one twice. Each is
  * cropped square on its most salient region, which on a portrait is the face.
  *
- * Writes one webp per sheet in src/content/portraits.json (its tiles in the
- * order of its ids, `cols` to a row) and public/images/portraits/centre.webp.
- * The first sheet has larger tiles because its faces are the ones drawn
- * round the opening face, at the largest sizes; the second only ever appears
- * further out, small. The JSON is the one place to change any of it.
+ * Writes two webps per sheet in src/content/portraits.json (its tiles in the
+ * order of its ids, `cols` to a row): the sheet itself and, at the tile size
+ * under `small`, the one a small frame such as a phone's fetches instead.
+ * Likewise public/images/portraits/centre.webp and centre-s.webp. The first
+ * sheet has larger tiles because its faces are the ones drawn round the
+ * opening face, at the largest sizes; the second only ever appears further
+ * out, small. The JSON is the one place to change any of it.
  */
 import fs from "node:fs";
 import sharp from "sharp";
@@ -34,19 +36,29 @@ const square = (buf, size) =>
 
 fs.mkdirSync(OUT, { recursive: true });
 
-for (const { file, tile, cols, ids } of PORTRAITS.sheets) {
+for (const { file, tile, cols, ids, small } of PORTRAITS.sheets) {
   const rows = Math.ceil(ids.length / cols);
-  const tiles = [];
-  for (const [i, id] of ids.entries()) {
-    tiles.push({ input: await square(await fetchPhoto(id, 900), tile), left: (i % cols) * tile, top: Math.floor(i / cols) * tile });
+  const photos = [];
+  for (const id of ids) {
+    photos.push(await fetchPhoto(id, 900));
     process.stdout.write(".");
   }
-  await sharp({ create: { width: cols * tile, height: rows * tile, channels: 3, background: "#080f12" } })
-    .composite(tiles)
-    .webp({ quality: 72 })
-    .toFile(`${OUT}/${file}`);
-  console.log(`\n${file}: ${ids.length} faces, ${(fs.statSync(`${OUT}/${file}`).size / 1024).toFixed(0)} KB`);
+  // Each sheet twice: full size, and the smaller one a small frame fetches.
+  for (const out of [{ file, tile }, small]) {
+    const tiles = [];
+    for (const [i, photo] of photos.entries()) {
+      tiles.push({ input: await square(photo, out.tile), left: (i % cols) * out.tile, top: Math.floor(i / cols) * out.tile });
+    }
+    await sharp({ create: { width: cols * out.tile, height: rows * out.tile, channels: 3, background: "#080f12" } })
+      .composite(tiles)
+      .webp({ quality: 72 })
+      .toFile(`${OUT}/${out.file}`);
+    console.log(`\n${out.file}: ${ids.length} faces, ${(fs.statSync(`${OUT}/${out.file}`).size / 1024).toFixed(0)} KB`);
+  }
 }
 
-await sharp(await square(await fetchPhoto(PORTRAITS.centre, 1800), 1200)).webp({ quality: 78 }).toFile(`${OUT}/centre.webp`);
-console.log(`centre.webp: ${(fs.statSync(`${OUT}/centre.webp`).size / 1024).toFixed(0)} KB`);
+const centre = await fetchPhoto(PORTRAITS.centre, 1800);
+for (const [file, size] of [["centre.webp", 1200], ["centre-s.webp", 640]]) {
+  await sharp(await square(centre, size)).webp({ quality: 78 }).toFile(`${OUT}/${file}`);
+  console.log(`${file}: ${(fs.statSync(`${OUT}/${file}`).size / 1024).toFixed(0)} KB`);
+}

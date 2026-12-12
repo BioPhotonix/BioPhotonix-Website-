@@ -11,6 +11,7 @@
     "typecheck": "tsc --noEmit",
     "build:images": "node scripts/build-images.mjs",
     "build:portraits": "node scripts/build-portraits.mjs",
+    "build:mechanism": "node scripts/build-mechanism-poster.mjs",
     "test:site": "node scripts/test/browser/site.mjs",
     "insight:add": "node scripts/add-insight.mjs",
     "insight:ping": "node scripts/indexnow.mjs"

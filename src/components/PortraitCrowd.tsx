@@ -30,7 +30,16 @@ import { burden } from "@/content/site";
  * view closes in on the first face again, and it plays from there. Under
  * reduced motion it shows the finished picture. The photographs only load as
  * the figure nears the screen.
+ *
+ * They come in two sizes, and a small frame fetches the small ones: on a
+ * phone the full-size sheets were 660 KB for a picture 600 pixels across.
+ * The small set is half that. Its far faces are still drawn at their own
+ * size or under; the eight round the opening face are a little softer for
+ * the first second or two, while they are fading in and shrinking.
  */
+
+/** A frame whose shorter side is at most this many device pixels fetches the small photographs. */
+const SMALL_FRAME = 800;
 
 /* About eight seconds end to end. The grey and scotoma stages match the
    transitions on .crowd-canvas and .crowd-scotoma in globals.css. */
@@ -106,7 +115,8 @@ const easeInOut = (x: number) => (x < 0.5 ? 4 * x * x * x : 1 - (-2 * x + 2) ** 
 export default function PortraitCrowd() {
   const frameRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
-  const imgs = useRef<{ sheets: HTMLImageElement[]; centre: HTMLImageElement } | null>(null);
+  /* `scale` is each sheet's tile size as fetched over the size FACES was laid out for. */
+  const imgs = useRef<{ sheets: HTMLImageElement[]; scale: number[]; centre: HTMLImageElement } | null>(null);
   const progress = useRef(0);
   const timers = useRef<number[]>([]);
   const raf = useRef(0);
@@ -159,7 +169,8 @@ export default function PortraitCrowd() {
         if (others <= 0) continue;
         const f = FACES[faceAt(i, j)];
         ctx.globalAlpha = others;
-        ctx.drawImage(img.sheets[f.sheet], f.sx, f.sy, f.tile, f.tile, x, y, s, s);
+        const k = img.scale[f.sheet];
+        ctx.drawImage(img.sheets[f.sheet], f.sx * k, f.sy * k, f.tile * k, f.tile * k, x, y, s, s);
       }
     }
     ctx.globalAlpha = 1;
@@ -180,9 +191,12 @@ export default function PortraitCrowd() {
             im.onerror = reject;
             im.src = src;
           });
-        Promise.all([load("/images/portraits/centre.webp"), ...PORTRAITS.sheets.map((sh) => load(`/images/portraits/${sh.file}`))])
+        const box = el.getBoundingClientRect();
+        const small = Math.min(box.width, box.height) * Math.min(window.devicePixelRatio || 1, 2) <= SMALL_FRAME;
+        const files = PORTRAITS.sheets.map((sh) => (small ? sh.small : sh));
+        Promise.all([load(`/images/portraits/${small ? "centre-s" : "centre"}.webp`), ...files.map((f) => load(`/images/portraits/${f.file}`))])
           .then(([centre, ...sheets]) => {
-            imgs.current = { sheets, centre };
+            imgs.current = { sheets, scale: files.map((f, n) => f.tile / PORTRAITS.sheets[n].tile), centre };
             setLoaded(true);
           })
           .catch(() => {});

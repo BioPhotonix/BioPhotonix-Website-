@@ -166,7 +166,8 @@ All in `src/components`:
   places of itself. It plays once when half on screen. Replay runs the
   ending backwards first (message, then scotoma, then colour, then the zoom
   back to the first face) and plays again from there. Under reduced motion
-  it shows the finished picture.
+  it shows the finished picture. A small frame, such as a phone's, fetches a
+  smaller set of the photographs (see Imagery).
 - **FactsGallery** shows the AMD facts that nothing else on the site says
   (four: the worldwide count, its growth and the share that is dry were taken
   out because the growth figure and the intro say them). It shows up to three
@@ -201,15 +202,28 @@ All in `src/components`:
   is chosen; a vertical list of full titles pushed it more than a screen down.
   The tabs keep their full title as their accessible name at every width.
 - **RetinaExplainer3D** is the mechanism graphic on the technology page: a
-  see-through eye in three.js that turns slowly while light crosses the pupil
-  and reaches the macula. three.js (pinned at 0.160.0; the bloom pass and
-  colour handling change between releases) is a chunk of about 160 KB that
-  only this page downloads, after it has loaded. **RetinaExplainer**, the 2D
-  cross-section it replaced, is what a visitor gets where the browser has no
-  WebGL 2 or reports that it could only draw it in software, where three.js
-  fails to load, and where the 3D set-up throws. With reduced motion the 3D graphic is one still
-  frame. Both carry the same labels and the same three steps from
-  `retina.steps`; change the wording there, not in either component.
+  see-through eye that turns slowly while light crosses the pupil and reaches
+  the macula. It is on the page from the first paint as a still (the
+  "poster"), with its labels as ordinary text over it. The moving version,
+  drawn with three.js by `retina-scene.ts`, is fetched only when the graphic
+  is within a screen of the viewport, starts on the very frame the poster
+  shows, and fades in over it, so the picture begins to move rather than
+  appearing. On a mid-range phone on slow 4G there is a picture about two
+  seconds into a visit; before the poster, the space stood empty for eight.
+  The poster is also the whole graphic with reduced motion (three.js is then
+  never fetched), without JavaScript, where the browser has no WebGL 2 or
+  reports that it could only draw in software, and if the 3D set-up fails.
+  The box is taller than wide on a phone so that the eye is about two thirds
+  of the screen's width there, and the labels are at least 14px.
+  three.js is pinned at 0.160.0 and is a chunk of about 118 KB that only this
+  page downloads; the scene imports the classes it uses by name so that the
+  bundler can drop the rest, and draws straight to the canvas with no
+  post-processing. **The posters and the label positions are made from the
+  scene**: after any change to `retina-scene.ts` or to the framing, run
+  `npm run build && npm start &`, then `npm run build:mechanism`, then build
+  again. It writes `public/images/mechanism/poster-*.webp` and
+  `src/content/mechanism.json`. The three steps under the graphic come from
+  `retina.steps` in `site.ts`.
 - **Roadmap** is the development stages with a rail that fills on scroll.
   Statuses are set in `roadmap.stages` in `site.ts`.
 - **RevenueCalculator** is the slider on the clinics page. Its numbers are
@@ -451,8 +465,11 @@ run it.
 The portraits in the landing page's growth figure are stock photographs from
 Pexels, built by `npm run build:portraits` into two sheets of 56 faces (256px
 tiles for the faces drawn largest, round the opening one, and 160px for the
-rest) and a 1200px copy of the opening face, about 680 KB in all, loaded only
-as the figure nears the screen. The ids and the sheet's layout are in
+rest) and a 1200px copy of the opening face, about 660 KB in all, loaded only
+as the figure nears the screen. The script also writes a smaller set (192px
+and 96px tiles, a 640px opening face, about 320 KB), which the figure fetches
+instead when its frame is at most 800 device pixels on its shorter side, as on
+a phone. The ids and the sheet's layout are in
 `src/content/portraits.json`, the one place to change them; the script fetches
 each by id, so nothing needs keeping outside the repo. They are illustrations,
 not people known to have AMD. The source line used to say so and, at the
