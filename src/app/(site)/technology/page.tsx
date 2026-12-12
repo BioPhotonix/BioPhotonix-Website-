@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import CardMark from "@/components/CardMark";
 import DevicePhotons from "@/components/DevicePhotons";
 import JsonLd from "@/components/JsonLd";
-import RetinaExplainer from "@/components/RetinaExplainer";
+import RetinaExplainer3D from "@/components/RetinaExplainer3D";
 import RevoluxAnatomy from "@/components/RevoluxAnatomy";
 import RevoluxDevice from "@/components/RevoluxDevice";
 import Reveal from "@/components/Reveal";
@@ -71,7 +71,7 @@ export default function TechnologyPage() {
             </Reveal>
           </div>
           <Reveal delay={0.1} className="lg:col-span-7">
-            <RetinaExplainer />
+            <RetinaExplainer3D />
           </Reveal>
         </div>
       </section>
