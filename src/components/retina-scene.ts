@@ -80,6 +80,19 @@ export type Framing = keyof typeof FRAMINGS;
 /** Where the labels go, as shares of the box's width and height, and how far the light has arrived (0 to 1). */
 export type Anchors = { retina: [number, number]; pupil: [number, number]; macula: [number, number]; arrive: number };
 
+/**
+ * The order things are painted in, lowest first. Without it three.js orders
+ * see-through objects by how far away each one's middle is, and the middle
+ * of a ray is further off than the iris: the iris, the one part that is not
+ * simply added to what is behind it, was painted over the incoming rays, so
+ * the light vanished behind it and reappeared at the pupil. The light is
+ * painted after the iris. The pupil's ring is solid and painted before the
+ * light, so a ray is hidden only where it really passes behind the ring: it
+ * goes in behind the near edge and comes out in front of the far one, which
+ * is what makes it read as passing through.
+ */
+const LAYER = { iris: 1, pupil: 2, light: 3, glow: 4, edge: 1000 } as const;
+
 /** From which side the camera looks: a little above, a little to the right. */
 const VIEW = new Vector3(0.04, 0.135, 0.99).normalize();
 
@@ -185,11 +198,13 @@ export function createRetinaScene(canvas: HTMLCanvasElement) {
     for (let i = 0; i < pos.count; i++) uv.setXY(i, 0.5 - pos.getZ(i) / 1.04, 0.5 + pos.getY(i) / 1.04);
     const iris = mesh(g, keep(new MeshBasicMaterial({ map: tex, transparent: true, opacity: 0.9, side: DoubleSide, depthWrite: false })));
     iris.position.x = -0.8;
+    iris.renderOrder = LAYER.iris;
     eye.add(iris);
     const rg = new TorusGeometry(0.17, 0.011, 12, 96);
     rg.rotateY(Math.PI / 2);
     const ring = mesh(rg, keep(new MeshBasicMaterial({ color: TEAL_300, transparent: true, opacity: 0.95 })));
     ring.position.x = -0.8;
+    ring.renderOrder = LAYER.pupil;
     eye.add(ring);
   }
 
@@ -292,7 +307,9 @@ export function createRetinaScene(canvas: HTMLCanvasElement) {
         uniforms: { uColor: { value: new Color(i % 2 ? EMBER_DEEP : EMBER) }, uTime: { value: 0 }, uPhase: { value: (i * 0.37) % 1 } },
       }),
     );
-    eye.add(mesh(g, m));
+    const ray = mesh(g, m);
+    ray.renderOrder = LAYER.light;
+    eye.add(ray);
     rays.push(m);
   }
   const beam = (x0: number, r0: number, x1: number, r1: number, amt: number, fx0: number, fx1: number) => {
@@ -315,7 +332,9 @@ export function createRetinaScene(canvas: HTMLCanvasElement) {
         uniforms: { uColor: { value: new Color(EMBER) }, uAmt: { value: amt }, uX0: { value: fx0 }, uX1: { value: fx1 } },
       }),
     );
-    eye.add(mesh(g, m));
+    const cone = mesh(g, m);
+    cone.renderOrder = LAYER.light;
+    eye.add(cone);
   };
   beam(srcX, srcR * 1.05, F.x, 0.006, 0.16, srcX, srcX + 1.0);
   beam(F.x, 0.006, 0.93, 0.4, 0.13, F.x - 0.2, F.x + 0.1);
@@ -337,9 +356,11 @@ export function createRetinaScene(canvas: HTMLCanvasElement) {
   const focus = glow("rgba(255,210,176,1)", "rgba(255,90,60,0.55)");
   focus.position.copy(F);
   focus.scale.set(0.5, 0.5, 1);
+  focus.renderOrder = LAYER.glow;
   eye.add(focus);
   const hit = glow("rgba(255,200,170,1)", "rgba(255,90,60,0.5)");
   hit.position.set(0.93, 0, 0);
+  hit.renderOrder = LAYER.glow;
   eye.add(hit);
 
   // ---- the edges of the picture, painted back to the section's colour ----------------
@@ -360,7 +381,7 @@ export function createRetinaScene(canvas: HTMLCanvasElement) {
     );
     const edge = mesh(new PlaneGeometry(2, 2), m);
     edge.frustumCulled = false;
-    edge.renderOrder = 1000;
+    edge.renderOrder = LAYER.edge;
     scene.add(edge);
   }
 
