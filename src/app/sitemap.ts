@@ -15,7 +15,7 @@ import { site } from "@/content/site";
  */
 const PAGES = [
   { path: "", priority: 1, updated: "2026-11-25" },
-  { path: "/technology", priority: 0.9, updated: "2026-11-25" },
+  { path: "/technology", priority: 0.9, updated: "2026-12-12" },
   { path: "/vision", priority: 0.8, updated: "2026-09-18" },
   { path: "/clinics", priority: 0.9, updated: "2026-11-25" },
   { path: "/investors", priority: 0.8, updated: "2026-11-25" },

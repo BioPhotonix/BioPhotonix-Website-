@@ -13,9 +13,12 @@ import { retina } from "@/content/site";
  * as the 2D RetinaExplainer, in the site's own colours (ink page, fog lines, teal
  * retina, ember light).
  *
- * three.js loads only on this page, after hydration. Where WebGL is missing the
- * 2D graphic is shown instead. With reduced motion one still frame is drawn. The
- * loop pauses while the graphic is off screen or the tab is hidden.
+ * three.js loads only on this page, after hydration. The 2D graphic is shown
+ * instead where the browser has no WebGL 2, or reports that it would draw it
+ * in software: without a graphics card the bloom ran at about 15 frames a second
+ * and kept the processor busy for as long as the section was on screen. With
+ * reduced motion one still frame is drawn. The loop pauses while the graphic is
+ * off screen or the tab is hidden.
  */
 
 // Site palette (globals.css @theme), as numbers for three.js.
@@ -54,11 +57,16 @@ export default function RetinaExplainer3D() {
       const canvas = canvasRef.current;
       const wrap = wrapRef.current;
       if (!canvas || !wrap) return;
-      const probe = document.createElement("canvas");
-      if (!(probe.getContext("webgl2") || probe.getContext("webgl"))) {
+      // WebGL 2, and not software-rendered: the composer draws to half-float
+      // targets, which WebGL 1 does not promise, and a software renderer is too
+      // slow for the bloom. Anything else gets the 2D graphic.
+      const probe = document.createElement("canvas").getContext("webgl2", { failIfMajorPerformanceCaveat: true });
+      if (!probe) {
         setFailed(true);
         return;
       }
+      // Browsers allow about sixteen live contexts a page; hand this one back.
+      probe.getExtension("WEBGL_lose_context")?.loseContext();
 
       const THREE = await import("three");
       const { EffectComposer } = await import("three/examples/jsm/postprocessing/EffectComposer.js");
@@ -342,25 +350,14 @@ export default function RetinaExplainer3D() {
       const bloom = new UnrealBloomPass(new THREE.Vector2(W, H), 0.55, 0.45, 0.3);
       composer.addPass(bloom);
 
-      const resize = () => {
-        const w = wrap.clientWidth;
-        const h = (w * H) / W;
-        const dpr = Math.min(window.devicePixelRatio || 1, 2);
-        renderer.setPixelRatio(dpr);
-        renderer.setSize(w, h, false);
-        composer.setPixelRatio(dpr);
-        composer.setSize(w, h);
-      };
-      resize();
-      const ro = new ResizeObserver(resize);
-      ro.observe(wrap);
-
       // ---- one frame at time t (seconds) --------------------------------------------
       const toView = (p: InstanceType<typeof THREE.Vector3>) => {
         const q = p.clone().applyMatrix4(eye.matrixWorld).project(camera);
         return [(q.x * 0.5 + 0.5) * W, (-q.y * 0.5 + 0.5) * H];
       };
+      let last: number | null = null; // the time of the frame now on the canvas
       const draw = (t: number) => {
+        last = t;
         const ph = (t % LOOP) / LOOP;
         eye.rotation.y = -0.62 + 0.26 * Math.sin(ph * Math.PI * 2);
         eye.rotation.x = 0.06 * Math.sin(ph * Math.PI * 2 + 1.1);
@@ -385,6 +382,23 @@ export default function RetinaExplainer3D() {
         leaderDot.current?.setAttribute("cy", my.toFixed(1));
         cells.current?.setAttribute("opacity", (0.55 + 0.45 * arrive).toFixed(3));
       };
+
+      // Resizing empties the canvas. The loop would fill it again on its next
+      // frame, but with reduced motion, or while the loop is paused, nothing
+      // would: the eye vanished and left its labels behind. So redraw at once.
+      const resize = () => {
+        const w = wrap.clientWidth;
+        const h = (w * H) / W;
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        renderer.setPixelRatio(dpr);
+        renderer.setSize(w, h, false);
+        composer.setPixelRatio(dpr);
+        composer.setSize(w, h);
+        if (last !== null) draw(last);
+      };
+      resize();
+      const ro = new ResizeObserver(resize);
+      ro.observe(wrap);
 
       let visible = true;
       const io = new IntersectionObserver(([e]) => {
@@ -414,8 +428,12 @@ export default function RetinaExplainer3D() {
         io.disconnect();
         document.removeEventListener("visibilitychange", onVis);
         composer.dispose();
+        bloom.dispose();
         disposables.forEach((d) => d.dispose());
         renderer.dispose();
+        // dispose() keeps the context alive until the canvas is collected; after
+        // a few visits to this page the browser warned of too many contexts.
+        renderer.forceContextLoss();
       };
     })().catch(() => setFailed(true));
 
@@ -446,7 +464,14 @@ export default function RetinaExplainer3D() {
             WebkitMaskImage: "radial-gradient(ellipse 70% 68% at 54% 46%, #000 58%, transparent 100%)",
           }}
         />
-        <svg viewBox={`0 0 ${W} ${H}`} className="pointer-events-none absolute inset-0 h-full w-full" aria-hidden="true">
+        {/* Hidden until the eye is drawn: while three.js was still downloading,
+            the box of mitochondria and two labels stood alone in an empty space. */}
+        <svg
+          viewBox={`0 0 ${W} ${H}`}
+          className="pointer-events-none absolute inset-0 h-full w-full transition-opacity duration-700"
+          style={{ opacity: ready ? 1 : 0 }}
+          aria-hidden="true"
+        >
           <path ref={leader} d="" fill="none" stroke="#6fe3ea" strokeWidth="2" strokeDasharray="6 7" opacity="0.5" />
           <circle ref={leaderDot} r="7" fill="#6fe3ea" opacity={ready ? 1 : 0} />
           <g transform="translate(730, 668)">

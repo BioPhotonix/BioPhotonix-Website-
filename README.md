@@ -200,8 +200,16 @@ All in `src/components`:
   short labels above the diagram, so the drawing is on screen as soon as a tab
   is chosen; a vertical list of full titles pushed it more than a screen down.
   The tabs keep their full title as their accessible name at every width.
-- **RetinaExplainer** is the eye cross-section, with light reaching the
-  mitochondria.
+- **RetinaExplainer3D** is the mechanism graphic on the technology page: a
+  see-through eye in three.js that turns slowly while light crosses the pupil
+  and reaches the macula. three.js (pinned at 0.160.0; the bloom pass and
+  colour handling change between releases) is a chunk of about 160 KB that
+  only this page downloads, after it has loaded. **RetinaExplainer**, the 2D
+  cross-section it replaced, is what a visitor gets where the browser has no
+  WebGL 2 or reports that it could only draw it in software, where three.js
+  fails to load, and where the 3D set-up throws. With reduced motion the 3D graphic is one still
+  frame. Both carry the same labels and the same three steps from
+  `retina.steps`; change the wording there, not in either component.
 - **Roadmap** is the development stages with a rail that fills on scroll.
   Statuses are set in `roadmap.stages` in `site.ts`.
 - **RevenueCalculator** is the slider on the clinics page. Its numbers are
