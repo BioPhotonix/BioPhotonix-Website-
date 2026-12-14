@@ -347,7 +347,9 @@ npm run test:site
 `prefers-reduced-motion`, scrolling three different ways, and fails on a
 section left invisible by a reveal animation that never fired, sideways
 scroll, a skipped heading level, an image with no alt text, text under 14px,
-a second `<main>` or `<h1>`, or anything in the console. It needs Playwright,
+a second `<main>` or `<h1>`, or anything in the console. It also checks that
+every page in the sitemap has a social card and that the card was drawn when
+the site was built (see "Social cards" below). It needs Playwright,
 which is deliberately not a dependency: `npm i -g playwright && npx playwright
 install chromium`.
 
@@ -413,7 +415,18 @@ BlogPosting on each article.
 **Social cards.** `src/app/_og/card.tsx` draws the 1200x630 image every page
 shares, and the line of copy on each one is in `ogCards` in
 `src/content/site.ts`. They are generated at build time, so they cost nothing
-at runtime. The two TrueType faces beside the component are committed
+at runtime. **They have to be**: a card is drawn from files in the repo (the
+two faces, the mark, an article's photograph), the function Vercel would run
+to draw one on request does not carry those files, and the result is a server
+error that never shows locally. Each news article's card was being drawn on
+request for that reason, because its address has two parts that vary (the
+article and the image's id) and `generateStaticParams` named only one: every
+article's link preview was broken, and Google Search Console reported the
+cards as "Server error (5xx)". A new card route under a `[param]` folder must
+list every address in `generateStaticParams`, with `dynamicParams = false`;
+the build's route table should show each one under it, and `npm run
+test:site` fails if any page's card is not among the prerendered routes. The
+two TrueType faces beside the component are committed
 deliberately: the generator cannot use the woff2 that `next/font` emits, and a
 build that phones Google Fonts to draw an image is a build that breaks when
 that call fails. Both are SIL OFL 1.1, which permits redistribution.

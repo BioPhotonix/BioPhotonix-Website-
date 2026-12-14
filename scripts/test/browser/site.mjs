@@ -15,6 +15,7 @@
  * scroll gently can strand a section when someone jumps to the bottom.
  */
 
+import fs from "node:fs";
 import { launch, reporter } from "./launch.mjs";
 
 const BASE = process.env.BASE ?? "http://127.0.0.1:3000";
@@ -172,5 +173,33 @@ for (const gpc of [false, true]) {
 }
 console.log("  done  analytics, with and without Global Privacy Control");
 
+/* Social cards: every page in the sitemap names one, it is an image, and it
+   was drawn when the site was built. The last part is the one that matters.
+   A card drawn on request works here, where the fonts and photographs it is
+   drawn from are on disk, and is a server error on Vercel, where the function
+   does not carry them: every news article's link preview was broken that way,
+   and it was Google that reported it. So a card has to be among the routes
+   the build prerendered. (That list is only read when the suite is run from
+   the repo against its own build.) */
+{
+  const built = fs.existsSync(".next/prerender-manifest.json") ? JSON.parse(fs.readFileSync(".next/prerender-manifest.json", "utf8")).routes : null;
+  const sitemap = await (await fetch(`${BASE}/sitemap.xml`)).text();
+  const paths = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname);
+  if (paths.length === 0) fail("cards", "the sitemap lists no pages");
+  for (const path of paths) {
+    const html = await (await fetch(BASE + path)).text();
+    const card = html.match(/<meta property="og:image" content="([^"]+)"/)?.[1];
+    if (!card) {
+      fail(`cards${path}`, "the page names no social card");
+      continue;
+    }
+    const url = new URL(card.replaceAll("&amp;", "&"));
+    const res = await fetch(BASE + url.pathname + url.search);
+    if (res.status !== 200 || !(res.headers.get("content-type") ?? "").startsWith("image/")) fail(`cards${path}`, `its card answers ${res.status} ${res.headers.get("content-type")}`);
+    if (built && !(url.pathname in built)) fail(`cards${path}`, `its card is drawn on request, not when the site is built (${url.pathname})`);
+  }
+  console.log(`  done  social cards for ${paths.length} pages`);
+}
+
 await browser.close();
-finish(`All ${PAGES.length * VIEWPORTS.length * MOTION.length * 3 + 2} page checks passed.`);
+finish(`All ${PAGES.length * VIEWPORTS.length * MOTION.length * 3 + 3} page checks passed.`);
