@@ -136,6 +136,28 @@ for (const [vpName, width, height] of VIEWPORTS) {
           return out;
         });
 
+        /* Text part way through a cross-fade is invisible for a moment, and
+           that is not what this is looking for: the explainer on /technology
+           changes tab every 5.2s and fades its caption out and in, and when
+           the page's length put this reading on a tab change the suite failed
+           on a page with nothing wrong. A reveal that never fired is still
+           invisible a second later; a cross-fade is not. So anything found
+           invisible is looked at once more before it counts. */
+        if (report.invisible.length) {
+          await page.waitForTimeout(1000);
+          const still = await page.evaluate(() => {
+            const out = [];
+            for (const el of document.querySelectorAll("section, article, [data-reveal], h1, h2, h3, p, li")) {
+              const cs = getComputedStyle(el);
+              const text = (el.textContent ?? "").trim();
+              const rect = el.getBoundingClientRect();
+              if (!text || (rect.width === 0 && rect.height === 0) || el.closest("[aria-hidden='true']")) continue;
+              if (parseFloat(cs.opacity) < 0.05 || cs.visibility === "hidden") out.push(text.slice(0, 50));
+            }
+            return out;
+          });
+          report.invisible = report.invisible.filter((text) => still.includes(text));
+        }
         if (report.invisible.length) fail(where, `invisible: ${report.invisible.slice(0, 2).join(" | ")}`);
         if (report.overflow > 1) fail(where, `horizontal overflow of ${report.overflow}px`);
         if (report.headings.length) fail(where, `heading skip ${report.headings[0]}`);
