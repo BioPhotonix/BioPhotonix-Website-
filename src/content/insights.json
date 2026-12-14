@@ -1149,6 +1149,15 @@
         "readVia": "publisher",
         "title": "Public perceptions research 2026 (DJS Research for the General Optical Council)",
         "url": "https://optical.org/resource/public-perceptions-research-2026.html"
+      },
+      {
+        "date": "2026-11-27",
+        "pmcid": "PMC13822687",
+        "publisher": "Clinical Optometry",
+        "read": "full",
+        "readVia": "europepmc",
+        "title": "Three-Month Effects of Blue-Light Filtering Spectacle Lenses on Digital Eye Strain Symptoms and Visual Function: A Randomized Double-Blind Clinical Trial",
+        "url": "https://doi.org/10.2147/OPTO.S655502"
       }
     ],
     "figure": {
@@ -1212,14 +1221,14 @@
       "metaTitle": "Blue light glasses evidence: what the trials found"
     },
     "keyPoints": [
-      "Of 17 trials in a Cochrane review, three measured eye strain from screens, and the review found blue light glasses may make no difference to it, on low-certainty evidence.",
+      "Three of 17 trials in a Cochrane review measured screen eye strain, and the review found the glasses may make no difference. A newer three-month trial found some improvement.",
       "Six trials looked at sleep. That evidence is very uncertain and comes mostly from amber, orange or red lenses in people with insomnia or mood disorders, not near-clear lenses.",
       "The College of Optometrists says anyone selling these lenses should make sure patients know there is no strong evidence for them.",
       "For tired eyes at a screen, full refractive correction for the working distance comes first. Breaks may help."
     ],
     "faq": [
       {
-        "a": "They may make no difference in the short term, on low-certainty evidence. Three trials in a Cochrane review measured eye strain from computer use, over five days or less, and none found a significant difference. A 2026 narrative review, drawing on the Cochrane review, reached the same conclusion for near-clear lenses. Full refractive correction for the screen distance is the usual first step.",
+        "a": "They may make no difference in the short term, on low-certainty evidence. Three trials in a Cochrane review measured eye strain from computer use, over five days or less, and none found a significant difference. A 2026 narrative review, drawing on the Cochrane review, reached the same conclusion for near-clear lenses. A three-month trial of 96 young adults, published in November 2026, found eye strain scores fell with blue light lenses, a result its authors say adds to the Cochrane review rather than contradicting it. Full refractive correction for the screen distance is the usual first step.",
         "q": "Do blue light glasses work for eye strain?"
       },
       {
@@ -1233,7 +1242,7 @@
     ],
     "body": [
       {
-        "text": "Patients will unwrap blue light glasses this Christmas and ask in January whether they work. For blue light glasses, evidence from randomised trials is thin. A [Cochrane review](https://pmc.ncbi.nlm.nih.gov/articles/PMC10436683/) by researchers in Melbourne and London gathered 17 trials. Only three measured eye strain from screens, and the review found the glasses may make no difference to it. Six looked at sleep, without a clear answer. Later reviews, drawing on the same trials, agree.",
+        "text": "Patients will unwrap blue light glasses this Christmas and ask in January whether they work. For blue light glasses, evidence from randomised trials is thin. A [Cochrane review](https://pmc.ncbi.nlm.nih.gov/articles/PMC10436683/) by researchers in Melbourne and London gathered 17 trials. Only three measured eye strain from screens, and the review found the glasses may make no difference to it. Six looked at sleep, without a clear answer. Later reviews, drawing on the same trials, agree. A newer three-month trial, below, found some improvement.",
         "type": "p"
       },
       {
@@ -1273,6 +1282,10 @@
         "type": "p"
       },
       {
+        "text": "One newer trial ran longer. In a [randomised, double-blind trial](https://doi.org/10.2147/OPTO.S655502) published in November 2026, researchers in Tehran gave 96 healthy students, average age 21, a blue light filtering, UV-filtering or clear lens to wear all day for three months. In the blue light group, scores fell on three symptom questionnaires, by about one point on the Computer Vision Syndrome Questionnaire from an average of 7.2, and tear break-up time rose by 1.3 seconds. Neither comparison group changed significantly, and focusing, vergence and sleep scores showed no difference. The authors call it complementary to the Cochrane review, not a contradiction, and suggest the lenses may be an add-on for people with symptoms, particularly with an unstable tear film, not a stand-alone answer.",
+        "type": "p"
+      },
+      {
         "text": "Why it matters in practice: what to say in the chair",
         "type": "h2"
       },
@@ -1302,13 +1315,14 @@
       },
       {
         "items": [
-          "Low certainty is not proof of no effect: the trials were too few, small and short to show one, and say nothing about years of wear.",
-          "Lenses differ: the eye-strain trial's coating filtered 10% to 30% of blue light, and lenses that look alike can filter differently.",
+          "Low certainty is not proof of no effect: the review's trials were too few, small and short to show one, and no trial yet says anything about years of wear.",
+          "Lenses differ: the eye-strain trial's coating filtered 10% to 30% of blue light, and lenses that look alike can filter differently. The three-month trial's lens filtered mainly around 415 to 420 nm.",
           "Two of the review's authors ran the eye-strain trial it leans on most, though other co-authors judged its risk of bias."
         ],
         "type": "ul"
       }
-    ]
+    ],
+    "updated": "2026-12-14"
   },
   {
     "slug": "dupilumab-eye-side-effects",
