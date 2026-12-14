@@ -1,5 +1,1316 @@
 [
   {
+    "slug": "vision-loss-dementia-risk",
+    "title": "Moderate sight loss, 42% higher dementia risk: 16 years in Hong Kong",
+    "date": "2026-12-14",
+    "readingMinutes": 4,
+    "excerpt": "Vision loss and dementia: in a 16-year Hong Kong study, moderate and severe sight loss in people's own glasses went with 42% and 57% higher risk.",
+    "cover": {
+      "about": "The head seen from above: everyday glasses in front of two eyes, one lens clouded, and the visual pathway running back through the chiasm to the cortex at the back of the brain. The memory regions either side of it are drawn in red and pulse: the study measured vision in people's own glasses and followed them for 16 years for dementia.",
+      "name": "glasses-to-memory",
+      "shapes": [
+        {
+          "d": "M 146 120 C 147.7 112, 147.7 85.3, 156 72 C 164.3 58.7, 178.3 46.8, 196 40 C 213.7 33.2, 240.3 30.5, 262 31 C 283.7 31.5, 309 34.8, 326 43 C 343 51.2, 356.2 67.2, 364 80 C 371.8 92.8, 373 106.7, 373 120 C 373 133.3, 371.8 147.2, 364 160 C 356.2 172.8, 343 188.8, 326 197 C 309 205.2, 283.7 208.5, 262 209 C 240.3 209.5, 213.7 206.8, 196 200 C 178.3 193.2, 164.3 181.3, 156 168 C 147.7 154.7, 147.7 128, 146 120 Z",
+          "delay": 0,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.45,
+          "stroke": "pale",
+          "sw": 1.4,
+          "t": "path"
+        },
+        {
+          "dash": "3 5",
+          "delay": 0.2,
+          "fx": [
+            "pop"
+          ],
+          "so": 0.22,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "line",
+          "x1": 168,
+          "x2": 366,
+          "y1": 120,
+          "y2": 120
+        },
+        {
+          "cx": 96,
+          "cy": 88,
+          "delay": 0.15,
+          "fill": "ink",
+          "fx": [
+            "draw"
+          ],
+          "r": 13,
+          "so": 0.8,
+          "stroke": "pale",
+          "sw": 1.5,
+          "t": "circle"
+        },
+        {
+          "cx": 86,
+          "cy": 88,
+          "delay": 0.3,
+          "fill": "teal",
+          "fo": 0.3,
+          "fx": [
+            "pop"
+          ],
+          "r": 5,
+          "stroke": "teal",
+          "sw": 1.2,
+          "t": "circle"
+        },
+        {
+          "cx": 84,
+          "cy": 88,
+          "delay": 0.35,
+          "fill": "ink",
+          "fx": [
+            "pop"
+          ],
+          "r": 2,
+          "t": "circle"
+        },
+        {
+          "cx": 96,
+          "cy": 152,
+          "delay": 0.2,
+          "fill": "ink",
+          "fx": [
+            "draw"
+          ],
+          "r": 13,
+          "so": 0.8,
+          "stroke": "pale",
+          "sw": 1.5,
+          "t": "circle"
+        },
+        {
+          "cx": 86,
+          "cy": 152,
+          "delay": 0.35,
+          "fill": "teal",
+          "fo": 0.3,
+          "fx": [
+            "pop"
+          ],
+          "r": 5,
+          "stroke": "teal",
+          "sw": 1.2,
+          "t": "circle"
+        },
+        {
+          "cx": 84,
+          "cy": 152,
+          "delay": 0.4,
+          "fill": "ink",
+          "fx": [
+            "pop"
+          ],
+          "r": 2,
+          "t": "circle"
+        },
+        {
+          "cx": 58,
+          "cy": 88,
+          "delay": 0.4,
+          "fx": [
+            "draw"
+          ],
+          "rx": 6,
+          "ry": 21,
+          "so": 0.9,
+          "stroke": "teal",
+          "sw": 1.6,
+          "t": "ellipse"
+        },
+        {
+          "cx": 58,
+          "cy": 152,
+          "dash": "3 3",
+          "delay": 0.45,
+          "fill": "pale",
+          "fo": 0.3,
+          "fx": [
+            "pop"
+          ],
+          "rx": 6,
+          "ry": 21,
+          "so": 0.7,
+          "stroke": "pale",
+          "sw": 1.4,
+          "t": "ellipse"
+        },
+        {
+          "cap": "round",
+          "d": "M 60 109 C 61.2 110.8, 67 116.3, 67 120 C 67 123.7, 61.2 129.2, 60 131",
+          "delay": 0.5,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.6,
+          "stroke": "pale",
+          "sw": 1.4,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "delay": 0.5,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.35,
+          "stroke": "pale",
+          "sw": 1.2,
+          "t": "line",
+          "x1": 62,
+          "x2": 146,
+          "y1": 68,
+          "y2": 54
+        },
+        {
+          "cap": "round",
+          "delay": 0.5,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.35,
+          "stroke": "pale",
+          "sw": 1.2,
+          "t": "line",
+          "x1": 62,
+          "x2": 146,
+          "y1": 172,
+          "y2": 186
+        },
+        {
+          "cap": "round",
+          "d": "M 109 88 C 113.5 89.5, 127.2 91.7, 136 97 C 144.8 102.3, 157.7 116.2, 162 120",
+          "delay": 0.6,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.85,
+          "stroke": "teal",
+          "sw": 1.6,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "d": "M 109 152 C 113.5 150.5, 127.2 148.3, 136 143 C 144.8 137.7, 157.7 123.8, 162 120",
+          "dash": "3 4",
+          "delay": 0.65,
+          "fx": [
+            "pop"
+          ],
+          "so": 0.4,
+          "stroke": "teal",
+          "sw": 1.4,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "d": "M 162 120 C 166.7 117.3, 181 107.8, 190 104 C 199 100.2, 211.7 98.2, 216 97",
+          "delay": 0.8,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.75,
+          "stroke": "teal",
+          "sw": 1.5,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "d": "M 162 120 C 166.7 122.7, 181 132.2, 190 136 C 199 139.8, 211.7 141.8, 216 143",
+          "delay": 0.85,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.75,
+          "stroke": "teal",
+          "sw": 1.5,
+          "t": "path"
+        },
+        {
+          "cx": 218,
+          "cy": 97,
+          "delay": 0.95,
+          "fill": "teal",
+          "fo": 0.6,
+          "fx": [
+            "pop"
+          ],
+          "r": 3.5,
+          "t": "circle"
+        },
+        {
+          "cx": 218,
+          "cy": 143,
+          "delay": 0.95,
+          "fill": "teal",
+          "fo": 0.6,
+          "fx": [
+            "pop"
+          ],
+          "r": 3.5,
+          "t": "circle"
+        },
+        {
+          "cap": "round",
+          "d": "M 218 97 C 225.3 95.5, 246.7 90.8, 262 88 C 277.3 85.2, 295.3 81, 310 80 C 324.7 79, 343.3 81.7, 350 82",
+          "delay": 1,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.5,
+          "stroke": "teal",
+          "sw": 1.1,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "d": "M 218 97 C 226 97.2, 250 97.8, 266 98 C 282 98.2, 299 97.7, 314 98 C 329 98.3, 349 99.7, 356 100",
+          "delay": 1.04,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.5,
+          "stroke": "teal",
+          "sw": 1.1,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "d": "M 218 97 C 225.7 98.5, 248.3 103.8, 264 106 C 279.7 108.2, 296.7 108.8, 312 110 C 327.3 111.2, 348.7 112.5, 356 113",
+          "delay": 1.08,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.5,
+          "stroke": "teal",
+          "sw": 1.1,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "d": "M 218 143 C 225.3 144.5, 246.7 149.2, 262 152 C 277.3 154.8, 295.3 159, 310 160 C 324.7 161, 343.3 158.3, 350 158",
+          "delay": 1.12,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.5,
+          "stroke": "teal",
+          "sw": 1.1,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "d": "M 218 143 C 226 142.8, 250 142.2, 266 142 C 282 141.8, 299 142.3, 314 142 C 329 141.7, 349 140.3, 356 140",
+          "delay": 1.16,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.5,
+          "stroke": "teal",
+          "sw": 1.1,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "d": "M 218 143 C 225.7 141.5, 248.3 136.2, 264 134 C 279.7 131.8, 296.7 131.2, 312 130 C 327.3 128.8, 348.7 127.5, 356 127",
+          "delay": 1.2,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.5,
+          "stroke": "teal",
+          "sw": 1.1,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "d": "M 348 70 C 350.7 74.2, 360.8 86.7, 364 95 C 367.2 103.3, 367 111.7, 367 120 C 367 128.3, 367.2 136.7, 364 145 C 360.8 153.3, 350.7 165.8, 348 170",
+          "delay": 1.3,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.75,
+          "stroke": "teal",
+          "sw": 2.2,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "d": "M 226 64 C 229 62.7, 237.7 56.8, 244 56 C 250.3 55.2, 258.2 56.7, 264 59 C 269.8 61.3, 277.7 66.5, 279 70 C 280.3 73.5, 275.5 79, 272 80 C 268.5 81, 260.3 76.7, 258 76",
+          "delay": 1.5,
+          "fx": [
+            "draw",
+            "pulse"
+          ],
+          "stroke": "red",
+          "sw": 2.4,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "d": "M 226 176 C 229 177.3, 237.7 183.2, 244 184 C 250.3 184.8, 258.2 183.3, 264 181 C 269.8 178.7, 277.7 173.5, 279 170 C 280.3 166.5, 275.5 161, 272 160 C 268.5 159, 260.3 163.3, 258 164",
+          "delay": 1.55,
+          "fx": [
+            "draw",
+            "pulse"
+          ],
+          "stroke": "red",
+          "sw": 2.4,
+          "t": "path"
+        },
+        {
+          "cx": 226,
+          "cy": 64,
+          "delay": 1.6,
+          "fill": "red",
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "t": "circle"
+        },
+        {
+          "cx": 226,
+          "cy": 176,
+          "delay": 1.65,
+          "fill": "red",
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 3.6,
+          "t": "circle"
+        }
+      ]
+    },
+    "series": "insight",
+    "topics": [
+      "dementia",
+      "visual impairment",
+      "visual acuity",
+      "older adults",
+      "sight test"
+    ],
+    "sources": [
+      {
+        "date": "2026-07-01",
+        "pmcid": "PMC13615333",
+        "publisher": "Alzheimer's & Dementia: Diagnosis, Assessment & Disease Monitoring",
+        "read": "full",
+        "readVia": "europepmc",
+        "title": "Severity and progression of visual impairment and risk of dementia",
+        "url": "https://doi.org/10.1002/dad2.70499"
+      },
+      {
+        "date": "2024-07-31",
+        "publisher": "Alzheimer Europe",
+        "read": "full",
+        "readVia": "page",
+        "title": "2024 Lancet Commission underscores potential dementia risk reduction, identifying 14 modifiable risk factors",
+        "url": "https://www.alzheimer-europe.org/news/2024-lancet-commission-underscores-potential-dementia-risk-reduction-identifying-14-modifiable"
+      },
+      {
+        "date": "2023-07-19",
+        "publisher": "NHS",
+        "read": "full",
+        "readVia": "page",
+        "title": "Free NHS eye tests and optical vouchers",
+        "url": "https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/"
+      }
+    ],
+    "figure": {
+      "blocks": [
+        {
+          "decimals": 1,
+          "items": [
+            {
+              "label": "Normal, better than 6/12",
+              "value": 16.6
+            },
+            {
+              "label": "Mild, 6/12 to 6/18",
+              "value": 22.6
+            },
+            {
+              "emphasis": true,
+              "label": "Moderate, worse than 6/18",
+              "value": 26.5
+            },
+            {
+              "label": "Severe, 6/60 or worse",
+              "value": 28.6
+            }
+          ],
+          "kind": "bars",
+          "label": "% with dementia within 16 years, by vision at the start",
+          "unit": "%"
+        },
+        {
+          "items": [
+            {
+              "label": "people aged 65 or over, without dementia in 2005",
+              "value": "15,576"
+            },
+            {
+              "label": "of follow-up",
+              "value": "16 years"
+            },
+            {
+              "label": "higher hazard with moderate impairment, adjusted",
+              "value": "42%"
+            },
+            {
+              "label": "higher hazard with severe impairment, adjusted",
+              "value": "57%"
+            }
+          ],
+          "kind": "stats",
+          "label": "The Hong Kong cohort"
+        }
+      ],
+      "caption": "15,576 adults aged 65+ at Hong Kong Elderly Health Centres in 2005, followed 16 years; vision in usual glasses, ICD-11 bands. The percentages are crude, before allowing for age; the 42% and 57% are adjusted and leave out years 1 to 6.",
+      "source": "Lee et al., Alzheimer's & Dementia: Diagnosis, Assessment & Disease Monitoring 2026",
+      "title": "Vision at the start, and dementia over the next 16 years"
+    },
+    "seo": {
+      "keyword": "vision loss and dementia",
+      "metaDescription": "Vision loss and dementia: in 15,576 older adults over 16 years, moderate sight loss meant a 42% higher dementia risk. What it means at the sight test.",
+      "metaTitle": "Vision loss and dementia: what 16 years of data show"
+    },
+    "keyPoints": [
+      "In a 16-year Hong Kong study of 15,576 people aged 65 or over, moderately and severely impaired everyday vision carried 42% and 57% higher hazards of dementia, after adjustment.",
+      "Before any allowance, 26.5% and 28.6% of those groups developed dementia, against 16.6% of people who saw better than 6/12.",
+      "Vision was measured in people's own glasses; the study did not look at what caused the impairment.",
+      "It cannot show that correcting vision prevents dementia, but a patient seeing worse than 6/18 in their own glasses has reason enough to have it corrected."
+    ],
+    "faq": [
+      {
+        "a": "That has not been shown. In a 16-year study of 15,576 older adults in Hong Kong, moderate and severe visual impairment, measured in people's own glasses, carried a 42% and a 57% higher hazard of dementia after the first 6 years of diagnoses were left out. That points to vision loss as a risk factor rather than only an early sign, but an observational study cannot prove cause. The 2024 Lancet Commission counts untreated vision loss among 14 modifiable risk factors for dementia.",
+        "q": "Can vision loss cause dementia?"
+      },
+      {
+        "a": "No trial has shown it yet. In the Hong Kong study, risk rose more steeply with poorer acuity when vision was getting worse than when it was stable or improving, which fits the idea but does not prove it. The authors say long-term trials are needed. Correcting vision with glasses or cataract surgery is worthwhile for its own sake.",
+        "q": "Does correcting eyesight reduce the risk of dementia?"
+      },
+      {
+        "a": "In England, everyone aged 60 or over can, along with others including people diagnosed with diabetes or glaucoma and people registered as partially sighted or blind. People who are eligible and cannot leave home unaccompanied because of illness or disability may be able to have the test at home.",
+        "q": "Who can get a free NHS eye test?"
+      }
+    ],
+    "body": [
+      {
+        "text": "In a [16-year study in Hong Kong](https://doi.org/10.1002/dad2.70499), published in July in Alzheimer's & Dementia: Diagnosis, Assessment & Disease Monitoring, older adults whose everyday vision was moderately impaired had a 42% higher risk of dementia, after allowing for age, health and lifestyle. Its authors call it among the largest and longest community-based studies of vision loss and dementia, and it measured vision the way a UK optometrist first records it: in the patient's own glasses.",
+        "type": "p"
+      },
+      {
+        "text": "That makes the habitual acuity on the record card more than a starting point for the refraction. The risk was significantly higher in the study's moderate band, worse than 6/18, and higher again in the severe band. The [2024 Lancet Commission on dementia](https://www.alzheimer-europe.org/news/2024-lancet-commission-underscores-potential-dementia-risk-reduction-identifying-14-modifiable) already counts untreated vision loss among 14 modifiable risk factors.",
+        "type": "p"
+      },
+      {
+        "text": "What the study did",
+        "type": "h2"
+      },
+      {
+        "text": "Researchers in Hong Kong followed 15,576 people aged 65 or over who attended the territory's 18 government Elderly Health Centres in the first half of 2005 and did not have dementia. Vision was measured on a 6-metre Snellen E chart in whatever glasses each person usually wore, and converted to logMAR.",
+        "type": "p"
+      },
+      {
+        "text": "Doctors diagnosed dementia from history-taking and memory tests that do not depend on sight, and geriatric psychiatrists reviewed every diagnosis. It is an observational cohort study: it shows what went with what, not what caused what.",
+        "type": "p"
+      },
+      {
+        "text": "Dementia begins years before it is diagnosed, and its early changes can affect vision. So the main analysis left out anyone diagnosed in the first 6 years, or whose status by then was unknown, and counted dementia in years 7 to 16. It also allowed for age, sex, education, eye disease, other illness and lifestyle.",
+        "type": "p"
+      },
+      {
+        "text": "Vision loss and dementia: what was found",
+        "type": "h2"
+      },
+      {
+        "text": "Over 16 years, 3,643 people (23.4%) developed dementia. Before any allowance, that was 16.6% of those with normal vision at the start (better than 6/12), against 22.6% with mild (6/12 to 6/18), 26.5% with moderate (worse than 6/18) and 28.6% with severe impairment (6/60 or worse), in the ICD-11 bands.",
+        "type": "p"
+      },
+      {
+        "text": "After the adjustments and the 6-year exclusion, moderate impairment carried a 42% higher hazard of dementia than normal vision (hazard ratio 1.42, 95% CI 1.16 to 1.74) and severe impairment a 57% higher hazard (1.57, 1.12 to 2.21). Mild impairment was borderline (1.20, 0.99 to 1.46).",
+        "type": "p"
+      },
+      {
+        "text": "The paper's headline figure, 2.1 fewer dementia-free years with severe impairment, comes from unadjusted survival curves, and the severe group was on average 5.6 years older than the normal group, so much of that gap may be age.",
+        "type": "p"
+      },
+      {
+        "text": "Once acuity was accounted for, having a cataract or glaucoma was not linked to dementia on its own, though both were recorded only as present or absent. And risk rose more steeply with poorer acuity when vision was getting worse (24% per 0.1 logMAR) than when it was improving (14%), close to the figure for stable vision: the clearer finding is that worsening vision added risk.",
+        "type": "p"
+      },
+      {
+        "text": "Why it matters in practice",
+        "type": "h2"
+      },
+      {
+        "text": "The study used habitual acuity, not best-corrected acuity, so the vision that went with the risk is the vision a patient walks in with: in a UK sight test, the acuity in their own glasses. The paper does not say whether the better eye or both eyes were tested, or what caused the impairment. But a patient over 65 who sees worse than 6/18 in their own glasses would sit in its moderate or severe band, whether the reason is an old prescription, a cataract not yet referred or eye disease.",
+        "type": "p"
+      },
+      {
+        "text": "What the study cannot say is whether correcting that vision changes dementia risk; the authors call for long-term trials. A new prescription or a cataract referral is worth making for its own sake, and the evidence on vision loss and dementia gives one more reason not to leave it. The Lancet Commission estimated that untreated vision loss accounts for 2% of future dementia, and that 45% could potentially be prevented if all 14 risk factors were removed.",
+        "type": "p"
+      },
+      {
+        "text": "In England, an [NHS sight test is free](https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/) for everyone aged 60 or over, and people who are eligible but cannot leave home unaccompanied because of illness or disability may be able to have one at home. Christmas, when families see older relatives, is a good time to ask.",
+        "type": "p"
+      },
+      {
+        "text": "The caveats",
+        "type": "h2"
+      },
+      {
+        "items": [
+          "It is observational, so it cannot show that poor vision causes dementia. Vision loss may partly reflect frailty, vascular disease or shared ageing processes.",
+          "Habitual acuity cannot separate uncorrected refractive error from eye disease, and [a letter chart is only one measure of vision](/news/number-plate-test-night-driving): near vision, contrast and fields were not tested.",
+          "The cohort was ethnic Chinese adults in Hong Kong with a relatively low burden of other illness, and fewer than 10% had normal vision at the start (1,486 of 15,576).",
+          "The link was clear at 65 to 74 and not statistically significant at 75 or over.",
+          "Cataract and glaucoma were recorded only as present or absent, AMD and diabetic retinopathy were not examined, and some dementia among people lost to follow-up may have been missed.",
+          "It was funded by Hong Kong's Health and Medical Research Fund, and the authors declare no conflicts of interest."
+        ],
+        "type": "ul"
+      }
+    ]
+  },
+  {
+    "slug": "blue-light-glasses-evidence",
+    "title": "Blue light glasses and eye strain: Cochrane finds no clear benefit",
+    "date": "2026-12-14",
+    "readingMinutes": 4,
+    "excerpt": "Blue light glasses evidence: three of 17 Cochrane trials tested screen eye strain, with no clear benefit. Sleep is very uncertain. What to tell patients.",
+    "cover": {
+      "about": "A screen's light on its way to an eye, through a near-clear blue light spectacle lens in profile. The sliver the coating turns back, the faint reflection seen on these lenses, is drawn in red and keeps pulsing: it is all the lens takes out, and in the one eye-strain trial with usable numbers it made no significant difference. The rest of the light goes on through to the back of the eye.",
+      "name": "screen-lens-blue-sliver",
+      "shapes": [
+        {
+          "delay": 0,
+          "fill": "ink",
+          "fx": [
+            "pop"
+          ],
+          "h": 50,
+          "rx": 4,
+          "so": 0.8,
+          "stroke": "pale",
+          "sw": 1.6,
+          "t": "rect",
+          "w": 74,
+          "x": 20,
+          "y": 74
+        },
+        {
+          "cap": "round",
+          "delay": 0.12,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.35,
+          "stroke": "pale",
+          "sw": 1.2,
+          "t": "line",
+          "x1": 28,
+          "x2": 70,
+          "y1": 86,
+          "y2": 86
+        },
+        {
+          "cap": "round",
+          "delay": 0.17,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.35,
+          "stroke": "pale",
+          "sw": 1.2,
+          "t": "line",
+          "x1": 28,
+          "x2": 82,
+          "y1": 96,
+          "y2": 96
+        },
+        {
+          "cap": "round",
+          "delay": 0.22,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.35,
+          "stroke": "pale",
+          "sw": 1.2,
+          "t": "line",
+          "x1": 28,
+          "x2": 62,
+          "y1": 106,
+          "y2": 106
+        },
+        {
+          "cap": "round",
+          "delay": 0.27,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.35,
+          "stroke": "pale",
+          "sw": 1.2,
+          "t": "line",
+          "x1": 28,
+          "x2": 76,
+          "y1": 114,
+          "y2": 114
+        },
+        {
+          "cap": "round",
+          "delay": 0.1,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.6,
+          "stroke": "pale",
+          "sw": 1.6,
+          "t": "line",
+          "x1": 57,
+          "x2": 57,
+          "y1": 124,
+          "y2": 138
+        },
+        {
+          "cap": "round",
+          "delay": 0.15,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.6,
+          "stroke": "pale",
+          "sw": 1.6,
+          "t": "line",
+          "x1": 42,
+          "x2": 72,
+          "y1": 138,
+          "y2": 138
+        },
+        {
+          "cap": "round",
+          "delay": 0.32,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.6,
+          "stroke": "teal",
+          "sw": 1.4,
+          "t": "line",
+          "x1": 102,
+          "x2": 197,
+          "y1": 94,
+          "y2": 94
+        },
+        {
+          "cap": "round",
+          "delay": 0.37,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.6,
+          "stroke": "teal",
+          "sw": 1.4,
+          "t": "line",
+          "x1": 102,
+          "x2": 197,
+          "y1": 106,
+          "y2": 106
+        },
+        {
+          "cap": "round",
+          "delay": 0.42,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.6,
+          "stroke": "teal",
+          "sw": 1.4,
+          "t": "line",
+          "x1": 102,
+          "x2": 197,
+          "y1": 118,
+          "y2": 118
+        },
+        {
+          "cap": "round",
+          "delay": 0.47,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.6,
+          "stroke": "teal",
+          "sw": 1.4,
+          "t": "line",
+          "x1": 102,
+          "x2": 197,
+          "y1": 130,
+          "y2": 130
+        },
+        {
+          "d": "M 204 58 Q 192 112 204 166 L 211 166 Q 200 112 211 58 Z",
+          "delay": 0.5,
+          "fill": "pale",
+          "fo": 0.12,
+          "fx": [
+            "pop"
+          ],
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "d": "M 204 58 Q 192 112 204 166",
+          "delay": 0.5,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.9,
+          "stroke": "pale",
+          "sw": 1.8,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "d": "M 211 58 Q 200 112 211 166",
+          "delay": 0.55,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.7,
+          "stroke": "pale",
+          "sw": 1.4,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "d": "M 207 57 L 232 50 L 340 46 Q 366 46 372 66",
+          "delay": 0.6,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.55,
+          "stroke": "pale",
+          "sw": 1.6,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "delay": 0.72,
+          "fx": [
+            "draw",
+            "pulse"
+          ],
+          "so": 0.95,
+          "stroke": "red",
+          "sw": 2.2,
+          "t": "line",
+          "x1": 197,
+          "x2": 172,
+          "y1": 94,
+          "y2": 78
+        },
+        {
+          "cap": "round",
+          "delay": 0.78,
+          "fx": [
+            "draw",
+            "pulse"
+          ],
+          "so": 0.95,
+          "stroke": "red",
+          "sw": 2.2,
+          "t": "line",
+          "x1": 197,
+          "x2": 171,
+          "y1": 118,
+          "y2": 101
+        },
+        {
+          "cx": 300,
+          "cy": 112,
+          "delay": 0.62,
+          "fx": [
+            "draw"
+          ],
+          "r": 52,
+          "so": 0.8,
+          "stroke": "pale",
+          "sw": 1.8,
+          "t": "circle"
+        },
+        {
+          "cap": "round",
+          "d": "M 255 86 Q 233 112 255 138",
+          "delay": 0.68,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.85,
+          "stroke": "pale",
+          "sw": 1.6,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "delay": 0.74,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.7,
+          "stroke": "teal",
+          "sw": 2.2,
+          "t": "line",
+          "x1": 259,
+          "x2": 259,
+          "y1": 83,
+          "y2": 93
+        },
+        {
+          "cap": "round",
+          "delay": 0.76,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.7,
+          "stroke": "teal",
+          "sw": 2.2,
+          "t": "line",
+          "x1": 259,
+          "x2": 259,
+          "y1": 131,
+          "y2": 141
+        },
+        {
+          "cx": 267,
+          "cy": 112,
+          "delay": 0.8,
+          "fx": [
+            "pop"
+          ],
+          "rx": 6,
+          "ry": 16,
+          "so": 0.75,
+          "stroke": "pale",
+          "sw": 1.4,
+          "t": "ellipse"
+        },
+        {
+          "d": "M 316.4 66.9 A 48 48 0 0 1 316.4 157.1",
+          "delay": 0.85,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.4,
+          "stroke": "teal",
+          "sw": 1.2,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "delay": 0.9,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.6,
+          "stroke": "pale",
+          "sw": 1.6,
+          "t": "line",
+          "x1": 346,
+          "x2": 378,
+          "y1": 128,
+          "y2": 138
+        },
+        {
+          "cap": "round",
+          "delay": 0.92,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.6,
+          "stroke": "pale",
+          "sw": 1.6,
+          "t": "line",
+          "x1": 341,
+          "x2": 372,
+          "y1": 139,
+          "y2": 150
+        },
+        {
+          "cap": "round",
+          "delay": 0.95,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.45,
+          "stroke": "teal",
+          "sw": 1.3,
+          "t": "line",
+          "x1": 212,
+          "x2": 244,
+          "y1": 94,
+          "y2": 94
+        },
+        {
+          "cap": "round",
+          "delay": 1.1,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.4,
+          "stroke": "teal",
+          "sw": 1.1,
+          "t": "line",
+          "x1": 245,
+          "x2": 347,
+          "y1": 94,
+          "y2": 112
+        },
+        {
+          "cap": "round",
+          "delay": 0.99,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.45,
+          "stroke": "teal",
+          "sw": 1.3,
+          "t": "line",
+          "x1": 212,
+          "x2": 244,
+          "y1": 106,
+          "y2": 106
+        },
+        {
+          "cap": "round",
+          "delay": 1.15,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.4,
+          "stroke": "teal",
+          "sw": 1.1,
+          "t": "line",
+          "x1": 245,
+          "x2": 347,
+          "y1": 106,
+          "y2": 112
+        },
+        {
+          "cap": "round",
+          "delay": 1.03,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.45,
+          "stroke": "teal",
+          "sw": 1.3,
+          "t": "line",
+          "x1": 212,
+          "x2": 244,
+          "y1": 118,
+          "y2": 118
+        },
+        {
+          "cap": "round",
+          "delay": 1.2,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.4,
+          "stroke": "teal",
+          "sw": 1.1,
+          "t": "line",
+          "x1": 245,
+          "x2": 347,
+          "y1": 118,
+          "y2": 112
+        },
+        {
+          "cap": "round",
+          "delay": 1.07,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.45,
+          "stroke": "teal",
+          "sw": 1.3,
+          "t": "line",
+          "x1": 212,
+          "x2": 244,
+          "y1": 130,
+          "y2": 130
+        },
+        {
+          "cap": "round",
+          "delay": 1.25,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.4,
+          "stroke": "teal",
+          "sw": 1.1,
+          "t": "line",
+          "x1": 245,
+          "x2": 347,
+          "y1": 130,
+          "y2": 112
+        },
+        {
+          "cx": 348,
+          "cy": 112,
+          "delay": 1.4,
+          "fill": "glow",
+          "fo": 0.8,
+          "fx": [
+            "pop"
+          ],
+          "r": 3.5,
+          "t": "circle"
+        }
+      ]
+    },
+    "series": "insight",
+    "topics": [
+      "blue light",
+      "spectacle lenses",
+      "digital eye strain",
+      "sleep",
+      "cochrane review"
+    ],
+    "sources": [
+      {
+        "date": "2023-08-18",
+        "publisher": "Cochrane Database of Systematic Reviews",
+        "read": "full",
+        "readVia": "page",
+        "title": "Blue-light filtering spectacle lenses for visual performance, sleep, and macular health in adults",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10436683/"
+      },
+      {
+        "date": "2023-09-06",
+        "publisher": "College of Optometrists",
+        "read": "full",
+        "readVia": "page",
+        "title": "Review finds there may be no benefit using blue-light filtering spectacles",
+        "url": "https://www.college-optometrists.org/news/2023/september/review-of-blue-light-filtering-blocking-lenses"
+      },
+      {
+        "date": "2026-08-30",
+        "pmcid": "PMC13609573",
+        "publisher": "Medical Sciences (MDPI)",
+        "read": "full",
+        "readVia": "europepmc",
+        "title": "Blue-Light Filters in Eye Care: A State-of-the-Art Review",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13609573/"
+      },
+      {
+        "date": "2025-11-18",
+        "pmcid": "PMC12668929",
+        "publisher": "Frontiers in Neurology",
+        "read": "full",
+        "readVia": "europepmc",
+        "title": "Efficacy of blue-light blocking glasses on actigraphic sleep outcomes: a systematic review and meta-analysis of randomized controlled crossover trials",
+        "url": "https://doi.org/10.3389/fneur.2025.1699303"
+      },
+      {
+        "date": "2023-04-14",
+        "publisher": "The Ocular Surface",
+        "read": "full",
+        "readVia": "publisher",
+        "title": "TFOS Lifestyle: Impact of the digital environment on the ocular surface",
+        "url": "https://doi.org/10.1016/j.jtos.2023.04.004"
+      },
+      {
+        "date": "2022-08-11",
+        "publisher": "Contact Lens and Anterior Eye",
+        "read": "full",
+        "readVia": "publisher",
+        "title": "The effects of breaks on digital eye strain, dry eye and binocular vision: Testing the 20-20-20 rule",
+        "url": "https://doi.org/10.1016/j.clae.2022.101744"
+      },
+      {
+        "date": "2026-06-30",
+        "publisher": "General Optical Council",
+        "read": "full",
+        "readVia": "publisher",
+        "title": "Public perceptions research 2026 (DJS Research for the General Optical Council)",
+        "url": "https://optical.org/resource/public-perceptions-research-2026.html"
+      }
+    ],
+    "figure": {
+      "blocks": [
+        {
+          "items": [
+            {
+              "label": "randomised trials, 619 adults",
+              "value": "17"
+            },
+            {
+              "label": "measured eye strain, with 120, 36 and 10 people",
+              "value": "3"
+            },
+            {
+              "label": "measured sleep, with 148 people",
+              "value": "6"
+            },
+            {
+              "label": "of blue light cut by the largest eye-strain trial's lens",
+              "value": "10% to 30%"
+            }
+          ],
+          "kind": "stats",
+          "label": "The Cochrane review"
+        },
+        {
+          "kind": "share",
+          "label": "Short trials",
+          "text": "of the 17 trials followed people for less than two weeks",
+          "value": 65
+        },
+        {
+          "kind": "flow",
+          "label": "For tired eyes at a screen, check",
+          "steps": [
+            {
+              "label": "Refraction at the screen distance",
+              "note": "0.50 to 1.00 D uncorrected astigmatism counts"
+            },
+            {
+              "label": "Binocular vision"
+            },
+            {
+              "label": "Tear film and blinking"
+            },
+            {
+              "label": "Breaks and the workspace",
+              "note": "may help, not yet established"
+            }
+          ]
+        }
+      ],
+      "caption": "Cochrane review, searched to March 2022: follow-up from under a day to five weeks in its abstract, unreported in three trials. Refraction first is from the TFOS Lifestyle report (2023). The order of the other checks is our own suggestion.",
+      "source": "Singh et al., Cochrane Database of Systematic Reviews 2023; Wolffsohn et al., The Ocular Surface 2023",
+      "title": "Blue light glasses: what the trials covered, and what to check"
+    },
+    "seo": {
+      "keyword": "blue light glasses evidence",
+      "metaDescription": "Blue light glasses evidence: 3 of 17 Cochrane trials tested eye strain and 6 tested sleep. What to tell patients, and what helps tired eyes at a screen.",
+      "metaTitle": "Blue light glasses evidence: what the trials found"
+    },
+    "keyPoints": [
+      "Of 17 trials in a Cochrane review, three measured eye strain from screens, and the review found blue light glasses may make no difference to it, on low-certainty evidence.",
+      "Six trials looked at sleep. That evidence is very uncertain and comes mostly from amber, orange or red lenses in people with insomnia or mood disorders, not near-clear lenses.",
+      "The College of Optometrists says anyone selling these lenses should make sure patients know there is no strong evidence for them.",
+      "For tired eyes at a screen, full refractive correction for the working distance comes first. Breaks may help."
+    ],
+    "faq": [
+      {
+        "a": "They may make no difference in the short term, on low-certainty evidence. Three trials in a Cochrane review measured eye strain from computer use, over five days or less, and none found a significant difference. A 2026 narrative review, drawing on the Cochrane review, reached the same conclusion for near-clear lenses. Full refractive correction for the screen distance is the usual first step.",
+        "q": "Do blue light glasses work for eye strain?"
+      },
+      {
+        "a": "The evidence is very uncertain. In the Cochrane review, six trials split evenly between some improvement and none, mostly in people with insomnia, depression or bipolar disorder wearing amber, orange or red lenses. A 2025 meta-analysis that re-pooled three trials from the Cochrane review, 49 adults, found no significant effect on sleep measured with wrist actigraphy.",
+        "q": "Do blue light glasses help you sleep?"
+      },
+      {
+        "a": "On current evidence it is unlikely. The Cochrane review notes that screens emit at least 100-fold less blue light than the level considered able to damage the eye, and much less than daylight. None of its 17 trials looked at whether blue light glasses protect the macula, and a 2026 review found no clinical evidence that they prevent retinal disease.",
+        "q": "Can blue light from screens damage your eyes?"
+      }
+    ],
+    "body": [
+      {
+        "text": "Patients will unwrap blue light glasses this Christmas and ask in January whether they work. For blue light glasses, evidence from randomised trials is thin. A [Cochrane review](https://pmc.ncbi.nlm.nih.gov/articles/PMC10436683/) by researchers in Melbourne and London gathered 17 trials. Only three measured eye strain from screens, and the review found the glasses may make no difference to it. Six looked at sleep, without a clear answer. Later reviews, drawing on the same trials, agree.",
+        "type": "p"
+      },
+      {
+        "text": "What the Cochrane review did",
+        "type": "h2"
+      },
+      {
+        "text": "Sumeer Singh and colleagues searched to March 2022 for randomised trials in adults comparing blue-light filtering with clear spectacle lenses. They found 17, with 619 participants in at least six countries: one trial was in the UK, and five did not say where. The trials had five to 156 people each. The abstract gives follow-up from under a day to five weeks, three trials did not report it, and 65% lasted less than two weeks. None was at low risk of bias in every domain.",
+        "type": "p"
+      },
+      {
+        "text": "Blue light glasses: evidence on eye strain and sleep",
+        "type": "h2"
+      },
+      {
+        "text": "Three trials, of 120, 36 and 10 people, measured visual fatigue over five days or less, and none found a significant difference. Only the largest gave usable numbers: 120 symptomatic computer users did a two-hour task wearing a clear lens or a coated lens filtering 10% to 30% of light between 400 and 500 nm. Fatigue scores rose 9.76 units more with the filtering lens, with a 95% confidence interval from 33.95 lower to 53.47 higher. The review calls this low-certainty evidence that they may make no difference.",
+        "type": "p"
+      },
+      {
+        "text": "One trial measured best-corrected acuity, in 156 people with lens implants: the mean difference was 0.00 logMAR (95% CI -0.02 to 0.02). Only 9 of the 17 trials looked for adverse events. Those reported were headache and discomfort wearing the glasses, and increased depressive symptoms and lower mood in two bipolar disorder trials, with similar complaints in some control groups.",
+        "type": "p"
+      },
+      {
+        "text": "Sleep is less clear. Six trials with 148 people split three and three, at very low certainty, mostly in people with insomnia, depression or bipolar disorder wearing amber, orange or red lenses, a far stronger filter than near-clear screen lenses. A 2025 meta-analysis re-pooled three of the Cochrane trials, 49 adults, mostly good sleepers, and found no significant difference in sleep measured with wrist actigraphy.",
+        "type": "p"
+      },
+      {
+        "text": "None of the 17 trials looked at the macula, and a trial able to answer that would need very large numbers followed for years. The review adds that screens emit at least 100-fold less blue light than the level considered able to damage the eye, and much less than daylight.",
+        "type": "p"
+      },
+      {
+        "text": "Has anything changed since 2022?",
+        "type": "h2"
+      },
+      {
+        "text": "A [2026 narrative review](https://pmc.ncbi.nlm.nih.gov/articles/PMC13609573/) by researchers in Cambridge and Liverpool, current to 17 July 2026, leans on the Cochrane review and finds no clinically meaningful average reduction in short-term eye strain with near-clear filters. It warns against applying results from strongly tinted evening glasses to lightly filtering daytime lenses. Near-clear filters can also reduce colour contrast for blue targets in low light, which can matter for low-light driving and colour-critical work.",
+        "type": "p"
+      },
+      {
+        "text": "Why it matters in practice: what to say in the chair",
+        "type": "h2"
+      },
+      {
+        "text": "The [College of Optometrists](https://www.college-optometrists.org/news/2023/september/review-of-blue-light-filtering-blocking-lenses) responded to the review:",
+        "type": "p"
+      },
+      {
+        "text": "If you are selling blue-blocking spectacle lenses, you should ensure patients are aware that there is no strong evidence that blue-blocking spectacle lenses will improve visual performance, alleviate the symptoms of eye fatigue or visual discomfort, improve sleep quality or conserve macular health.",
+        "type": "quote"
+      },
+      {
+        "text": "It adds that confusing information could invalidate a patient's consent and lead to claims of mis-selling. In the [GOC's 2026 public survey](https://optical.org/resource/public-perceptions-research-2026.html), an online panel, one in five who had bought glasses or contact lenses felt pressure to buy particular brands or types, down from 24% in 2025. It did not ask about blue light lenses. [Our September write-up](/news/patient-satisfaction-with-opticians-uk) has the rest.",
+        "type": "p"
+      },
+      {
+        "text": "A patient who likes their pair has no reason from the trials to stop wearing it: the review found no clear evidence of harm, from few, short trials. What the evidence does not support is telling them the glasses protect their eyes.",
+        "type": "p"
+      },
+      {
+        "text": "For tired eyes at a screen, the answer is an eye examination. The TFOS Lifestyle report on the digital environment puts full refractive correction for the working distance first: as little as 0.50 to 1.00 D of uncorrected astigmatism can significantly increase symptoms. Binocular vision disorders and tear film dysfunction can cause similar symptoms, the Cochrane authors note. Blinking, the workspace and breaks may help but are not yet established: in an uncontrolled study of 29 symptomatic computer users in Spain, symptoms fell with two weeks of 20-20-20 break reminders, but the improvement was not maintained a week later.",
+        "type": "p"
+      },
+      {
+        "text": "The caveats",
+        "type": "h2"
+      },
+      {
+        "items": [
+          "Low certainty is not proof of no effect: the trials were too few, small and short to show one, and say nothing about years of wear.",
+          "Lenses differ: the eye-strain trial's coating filtered 10% to 30% of blue light, and lenses that look alike can filter differently.",
+          "Two of the review's authors ran the eye-strain trial it leans on most, though other co-authors judged its risk of bias."
+        ],
+        "type": "ul"
+      }
+    ]
+  },
+  {
     "slug": "dupilumab-eye-side-effects",
     "title": "Dupilumab eye side effects: eye surface worse in 30.7%, Dutch study",
     "date": "2026-12-07",
