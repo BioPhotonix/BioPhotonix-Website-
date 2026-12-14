@@ -99,7 +99,12 @@ export default async function NewsPost({ params }: Params) {
       logo: { "@type": "ImageObject", url: `${site.url}/images/mark.png` },
     },
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
-    image: [...(post.image ? [`${site.url}${post.image.src}`] : []), `${url}/opengraph-image`],
+    /* The article's own photograph, or the site's card where it has none.
+       This used to add `${url}/opengraph-image` as well, which is not where
+       an article's card lives (its address carries a suffix and an id that
+       Next.js generates), so every article told Google about an image that
+       was a 404, and Search Console listed them under "Not found". */
+    image: [post.image ? `${site.url}${post.image.src}` : `${site.url}/opengraph-image`],
     ...(post.series === "insight" ? { articleSection: news.insightLabel } : {}),
     ...(post.topics?.length ? { keywords: post.topics.join(", "), about: post.topics.map((t) => ({ "@type": "Thing", name: t })) } : {}),
     ...(post.sources?.length

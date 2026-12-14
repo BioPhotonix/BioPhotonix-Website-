@@ -219,8 +219,36 @@ console.log("  done  analytics, with and without Global Privacy Control");
     const res = await fetch(BASE + url.pathname + url.search);
     if (res.status !== 200 || !(res.headers.get("content-type") ?? "").startsWith("image/")) fail(`cards${path}`, `its card answers ${res.status} ${res.headers.get("content-type")}`);
     if (built && !(url.pathname in built)) fail(`cards${path}`, `its card is drawn on request, not when the site is built (${url.pathname})`);
+
+    /* Every image the page's structured data names has to exist too. Each
+       article named a card address that was a 404, which nothing on the
+       page showed: only a crawler asks for it. */
+    const named = new Set();
+    const collect = (node, key) => {
+      if (typeof node === "string") {
+        if ((key === "image" || key === "logo" || key === "url:image") && node.startsWith("http")) named.add(node);
+      } else if (Array.isArray(node)) {
+        for (const item of node) collect(item, key);
+      } else if (node && typeof node === "object") {
+        const isImage = node["@type"] === "ImageObject";
+        for (const [k, v] of Object.entries(node)) collect(v, isImage && k === "url" ? "url:image" : k);
+      }
+    };
+    for (const m of html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)) {
+      try {
+        collect(JSON.parse(m[1]), "");
+      } catch {
+        fail(`cards${path}`, "structured data that is not valid JSON");
+      }
+    }
+    for (const image of named) {
+      const at = new URL(image);
+      if (at.hostname !== url.hostname) continue;
+      const got = await fetch(BASE + at.pathname + at.search);
+      if (got.status !== 200 || !(got.headers.get("content-type") ?? "").startsWith("image/")) fail(`cards${path}`, `its structured data names an image that answers ${got.status}: ${at.pathname}`);
+    }
   }
-  console.log(`  done  social cards for ${paths.length} pages`);
+  console.log(`  done  social cards and structured-data images for ${paths.length} pages`);
 }
 
 await browser.close();
