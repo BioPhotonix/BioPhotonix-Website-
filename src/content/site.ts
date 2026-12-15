@@ -740,7 +740,7 @@ export const team = {
     {
       title: "Engineering and optics",
       people: [
-        { name: "Dr Tamer Cosgun", role: "Future Technology Director", image: "/images/team/tamer-cosgun.jpg" },
+        { name: "Dr Tamer Cosgun", role: "Usability and electronic engineer", image: "/images/team/tamer-cosgun.jpg" },
         { name: "Dr Nicholas Smith", role: "Optics, Fraunhofer CAP", image: "/images/team/nicholas-smith.jpg" },
       ],
     },
