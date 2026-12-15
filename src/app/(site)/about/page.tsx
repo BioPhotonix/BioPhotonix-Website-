@@ -17,10 +17,12 @@ export const metadata: Metadata = {
   alternates: { canonical: "/about" },
 };
 
-/* On a laptop the team's groups share one row of seven columns: a group takes
-   as many columns as it has people, and lays them out that many across. */
-const GROUP_SPAN: Record<number, string> = { 1: "lg:col-span-1", 2: "lg:col-span-2", 3: "lg:col-span-3", 4: "lg:col-span-4" };
-const GROUP_COLS: Record<number, string> = { 1: "lg:grid-cols-1", 2: "lg:grid-cols-2", 3: "lg:grid-cols-3", 4: "lg:grid-cols-4" };
+/* On a wide screen the team's groups share one row of seven columns: a group
+   takes as many columns as it has people, and lays them out that many across.
+   Below 1280px a seventh of the row is too narrow for a group's heading or a
+   two-line role, so the groups stack and people sit four across. */
+const GROUP_SPAN: Record<number, string> = { 1: "xl:col-span-1", 2: "xl:col-span-2", 3: "xl:col-span-3", 4: "xl:col-span-4" };
+const GROUP_COLS: Record<number, string> = { 1: "xl:grid-cols-1", 2: "xl:grid-cols-2", 3: "xl:grid-cols-3", 4: "xl:grid-cols-4" };
 
 export default function AboutPage() {
   return (
@@ -103,17 +105,17 @@ export default function AboutPage() {
       </section>
 
       {/* The team: people grouped by what they work on, a row across on a
-          laptop as on the company's own chart, each group as wide as it has
-          people. Round portraits at a modest size: the photographs the
+          wide screen as on the company's own chart, each group as wide as it
+          has people. Round portraits at a modest size: the photographs the
           company has are small, and there is a line about each person, not
           a paragraph. */}
       <section className="shell py-20 md:py-28">
         <SectionHeading eyebrow={team.eyebrow} title={team.title} intro={team.intro} />
-        <div className="mt-14 grid gap-x-8 gap-y-12 lg:grid-cols-7">
+        <div className="mt-14 grid gap-x-8 gap-y-12 xl:grid-cols-7">
           {team.groups.map((g, i) => (
-            <Reveal key={g.title} delay={i * 0.08} className={GROUP_SPAN[g.people.length] ?? "lg:col-span-7"}>
+            <Reveal key={g.title} delay={i * 0.08} className={GROUP_SPAN[g.people.length] ?? "xl:col-span-7"}>
               <h3 className="eyebrow border-b border-line pb-3">{g.title}</h3>
-              <ul className={`mt-8 grid grid-cols-2 gap-x-4 gap-y-10 sm:grid-cols-4 ${GROUP_COLS[g.people.length] ?? "lg:grid-cols-7"}`}>
+              <ul className={`mt-8 grid grid-cols-2 gap-x-4 gap-y-10 sm:grid-cols-4 ${GROUP_COLS[g.people.length] ?? "xl:grid-cols-7"}`}>
                 {g.people.map((p) => (
                   <li key={p.name} className="flex flex-col items-center text-center">
                     <Image
@@ -125,6 +127,7 @@ export default function AboutPage() {
                     />
                     <p className="mt-4 font-display text-lg font-semibold leading-snug text-fog">{p.name}</p>
                     <p className="mt-1 text-sm leading-snug text-fog">{p.role}</p>
+                    {"detail" in p && <p className="mt-1 text-sm leading-snug text-fog">{p.detail}</p>}
                   </li>
                 ))}
               </ul>

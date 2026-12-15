@@ -724,6 +724,13 @@ export const founder = {
  * it and it is not ours to write. Before adding anyone, the company confirms
  * that they have agreed to be named and pictured.
  *
+ * Where the company's fact register has approved wording for a person or an
+ * organisation, that wording is used as written: the four Principal
+ * Investigators (TEAM-08, -09, -10, -12), Fraunhofer's full name (TEAM-02)
+ * and "Med Design Ltd" (TEAM-03). Dr Cosgun's line is the company's own;
+ * the register's entry on a future role for him (TEAM-13) is not settled and
+ * is not stated here.
+ *
  * The photographs in public/images/team/ were cut from the deck's team slide
  * and are small (256px); replace them with originals when the company has
  * them.
@@ -741,16 +748,18 @@ export const team = {
       title: "Engineering and optics",
       people: [
         { name: "Dr Tamer Cosgun", role: "Usability and electronic engineer", image: "/images/team/tamer-cosgun.jpg" },
-        { name: "Dr Nicholas Smith", role: "Optics, Fraunhofer CAP", image: "/images/team/nicholas-smith.jpg" },
+        { name: "Dr Nicholas Smith", role: "Optics, Fraunhofer Centre for Applied Photonics", image: "/images/team/nicholas-smith.jpg" },
       ],
     },
     {
       title: "Clinical study: IMPROVE-AMD",
       people: [
-        { name: "Mr Raj Mukherjee", role: "Ophthalmologist, Leeds", image: "/images/team/raj-mukherjee.jpg" },
-        { name: "Dr Hani Hasan", role: "Ophthalmologist, Newcastle", image: "/images/team/hani-hasan.jpg" },
-        { name: "Sergio Pagliarini", role: "Ophthalmologist, UHCW", image: "/images/team/sergio-pagliarini.jpg" },
-        { name: "Dr Vasileios Konidaris", role: "Ophthalmologist, Leicester", image: "/images/team/vasileios-konidaris.jpg" },
+        /* Names, titles and both lines are the fact register's approved wording
+           (TEAM-09, TEAM-08, TEAM-10, TEAM-12), split at its comma. */
+        { name: "Mr Raj Mukherjee", role: "Consultant Ophthalmologist", detail: "Principal Investigator for the Leeds site", image: "/images/team/raj-mukherjee.jpg" },
+        { name: "Dr Hani Hasan", role: "Consultant Ophthalmologist", detail: "Principal Investigator for the Newcastle NHS site", image: "/images/team/hani-hasan.jpg" },
+        { name: "Sergio Pagliarini", role: "Consultant Ophthalmologist", detail: "Principal Investigator for the UHCW site", image: "/images/team/sergio-pagliarini.jpg" },
+        { name: "Dr Vasileios Konidaris", role: "Consultant Ophthalmologist", detail: "Principal Investigator for the Leicester site", image: "/images/team/vasileios-konidaris.jpg" },
       ],
     },
   ],
@@ -760,7 +769,7 @@ export const team = {
 export const partners = {
   title: "Partners",
   names: [
-    { name: "Med Design", role: "Functional prototypes and ergonomics" },
+    { name: "Med Design Ltd", role: "Functional prototypes and ergonomics" },
     { name: "JCCA", role: "Financial partner" },
   ],
 };
