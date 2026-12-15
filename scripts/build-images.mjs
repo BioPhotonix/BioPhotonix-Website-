@@ -14,9 +14,6 @@ const jobs = [
   // Portraits. Square crops, so the team grid lines up.
   ["adail-portrait.jpg", "adail-portrait.jpg", { width: 1200, height: 1400, fit: "cover", position: "top" }],
   ["adail-clinic.png", "adail-clinic.jpg", { width: 1400 }],
-  ["nikola-krstajic.jpg", "nikola-krstajic.jpg", { width: 800, height: 800, fit: "cover" }],
-  ["edwin-lindsay.jpg", "edwin-lindsay.jpg", { width: 800, height: 800, fit: "cover" }],
-  ["martin-pacitti.jpg", "martin-pacitti.jpg", { width: 800, height: 800, fit: "cover" }],
 ];
 
 for (const [src, dest, resize] of jobs) {

@@ -7,7 +7,7 @@ import CardMark from "@/components/CardMark";
 import Reveal from "@/components/Reveal";
 import SectionHeading from "@/components/SectionHeading";
 import TechCard from "@/components/TechCard";
-import { about, advisors, founder, partners } from "@/content/site";
+import { about, founder, partners, team } from "@/content/site";
 
 export const metadata: Metadata = {
   /* Absolute: the site template would otherwise make this "About BioPhotonix | BioPhotonix". */
@@ -16,6 +16,11 @@ export const metadata: Metadata = {
     "A Glasgow medical technology company founded by an optometrist and orthoptist, developing clinician-led dry AMD treatment for use anywhere.",
   alternates: { canonical: "/about" },
 };
+
+/* On a laptop the team's groups share one row of seven columns: a group takes
+   as many columns as it has people, and lays them out that many across. */
+const GROUP_SPAN: Record<number, string> = { 1: "lg:col-span-1", 2: "lg:col-span-2", 3: "lg:col-span-3", 4: "lg:col-span-4" };
+const GROUP_COLS: Record<number, string> = { 1: "lg:grid-cols-1", 2: "lg:grid-cols-2", 3: "lg:grid-cols-3", 4: "lg:grid-cols-4" };
 
 export default function AboutPage() {
   return (
@@ -97,25 +102,32 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Advisors */}
+      {/* The team: people grouped by what they work on, a row across on a
+          laptop as on the company's own chart, each group as wide as it has
+          people. Round portraits at a modest size: the photographs the
+          company has are small, and there is a line about each person, not
+          a paragraph. */}
       <section className="shell py-20 md:py-28">
-        <SectionHeading eyebrow={advisors.eyebrow} title={advisors.title} intro={advisors.intro} />
-        <div className="mt-14 grid gap-4 md:grid-cols-3">
-          {advisors.people.map((p, i) => (
-            <Reveal key={p.name} delay={i * 0.08}>
-              <TechCard className="h-full overflow-hidden">
-                <div className="relative aspect-square border-b border-line">
-                  <Image src={p.image} alt={p.alt} fill sizes="(max-width: 768px) 100vw, 30vw" className="object-cover" />
-                </div>
-                <div className="p-6">
-                  <p className="eyebrow">{p.area}</p>
-                  <h3 className="mt-3 font-display text-xl font-semibold text-fog">{p.name}</h3>
-                  <p className="mt-1 text-sm text-fog">
-                    {p.role}, {p.org}
-                  </p>
-                  <p className="mt-4 text-sm leading-relaxed text-fog">{p.body}</p>
-                </div>
-              </TechCard>
+        <SectionHeading eyebrow={team.eyebrow} title={team.title} intro={team.intro} />
+        <div className="mt-14 grid gap-x-8 gap-y-12 lg:grid-cols-7">
+          {team.groups.map((g, i) => (
+            <Reveal key={g.title} delay={i * 0.08} className={GROUP_SPAN[g.people.length] ?? "lg:col-span-7"}>
+              <h3 className="eyebrow border-b border-line pb-3">{g.title}</h3>
+              <ul className={`mt-8 grid grid-cols-2 gap-x-4 gap-y-10 sm:grid-cols-4 ${GROUP_COLS[g.people.length] ?? "lg:grid-cols-7"}`}>
+                {g.people.map((p) => (
+                  <li key={p.name} className="flex flex-col items-center text-center">
+                    <Image
+                      src={p.image}
+                      alt={`Portrait of ${p.name}`}
+                      width={112}
+                      height={112}
+                      className="h-24 w-24 rounded-full border-2 border-teal-400/70 object-cover sm:h-28 sm:w-28"
+                    />
+                    <p className="mt-4 font-display text-lg font-semibold leading-snug text-fog">{p.name}</p>
+                    <p className="mt-1 text-sm leading-snug text-fog">{p.role}</p>
+                  </li>
+                ))}
+              </ul>
             </Reveal>
           ))}
         </div>

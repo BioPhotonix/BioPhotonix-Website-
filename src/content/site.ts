@@ -119,7 +119,7 @@ export const home = {
       {
         eyebrow: "About us",
         title: "The people behind it",
-        body: "The clinician who founded BioPhotonix, the advisers working with us, and the partners behind the device.",
+        body: "The clinician who founded BioPhotonix, the team working with us, and the partners behind the device.",
         cta: { label: "About the company", href: "/about" },
       },
     ],
@@ -636,7 +636,7 @@ export const roadmap = {
       tag: "TRL 5",
       title: "Design freeze",
       status: "current" as StageStatus,
-      body: "Locking the hardware configuration: optical arrays, power subsystems and safety interlocks, with optical engineering input from Fraunhofer and WideBlue.",
+      body: "Locking the hardware configuration: optical arrays, power subsystems and safety interlocks, with optical engineering input from Fraunhofer.",
     },
     {
       tag: "Next",
@@ -716,49 +716,52 @@ export const founder = {
   linkedin: site.founderLinkedin,
 };
 
-export const advisors = {
-  eyebrow: "Strategic advisors and development partners",
+/**
+ * The people working with the founder, as the company presents them (its
+ * investor deck of December 2026), grouped by what they work on. Each has a
+ * name, a line saying who they are, and a photograph: nothing here describes
+ * what a person does beyond that line, because the company has not supplied
+ * it and it is not ours to write. Before adding anyone, the company confirms
+ * that they have agreed to be named and pictured.
+ *
+ * The photographs in public/images/team/ were cut from the deck's team slide
+ * and are small (256px); replace them with originals when the company has
+ * them.
+ */
+export const team = {
+  eyebrow: "The team",
   title: "Built with world-class allies.",
-  intro: "No medical innovation is built in isolation. Our scientific, regulatory and engineering partners keep Revolux grounded in evidence and built to standard.",
-  people: [
+  intro: "No medical innovation is built in isolation. Regulatory, engineering and clinical specialists work with us to keep Revolux grounded in evidence and built to standard.",
+  groups: [
     {
-      name: "Dr Nikola Krstajic",
-      role: "PhD, Lecturer in Medical Physics",
-      org: "University of Dundee",
-      area: "Scientific and clinical advisory",
-      body: "Ensures our device parameters are grounded in the latest photobiological research and retinal safety standards.",
-      image: "/images/nikola-krstajic.jpg",
-      alt: "Portrait of Dr Nikola Krstajic",
+      title: "Regulatory",
+      people: [{ name: "Colin Rylett", role: "MD Compliance", image: "/images/team/colin-rylett.jpg" }],
     },
     {
-      name: "Edwin Lindsay",
-      role: "Managing Director",
-      org: "Compliance Solutions Life Sciences",
-      area: "Regulatory and compliance",
-      body: "Strategic guidance on our ISO 13485 quality management system and our UKCA and CE regulatory pathways.",
-      image: "/images/edwin-lindsay.jpg",
-      alt: "Portrait of Edwin Lindsay",
+      title: "Engineering and optics",
+      people: [
+        { name: "Dr Tamer Cosgun", role: "Future Technology Director", image: "/images/team/tamer-cosgun.jpg" },
+        { name: "Dr Nicholas Smith", role: "Optics, Fraunhofer CAP", image: "/images/team/nicholas-smith.jpg" },
+      ],
     },
     {
-      name: "Martin Pacitti",
-      role: "Project Manager",
-      org: "WideBlue",
-      area: "Engineering partner",
-      body: "Our development roadmap is executed with leading medical design houses, so Revolux is built to rigorous industrial and ergonomic standards.",
-      image: "/images/martin-pacitti.jpg",
-      alt: "Portrait of Martin Pacitti",
+      title: "Clinical study: IMPROVE-AMD",
+      people: [
+        { name: "Mr Raj Mukherjee", role: "Ophthalmologist, Leeds", image: "/images/team/raj-mukherjee.jpg" },
+        { name: "Dr Hani Hasan", role: "Ophthalmologist, Newcastle", image: "/images/team/hani-hasan.jpg" },
+        { name: "Sergio Pagliarini", role: "Ophthalmologist, UHCW", image: "/images/team/sergio-pagliarini.jpg" },
+        { name: "Dr Vasileios Konidaris", role: "Ophthalmologist, Leicester", image: "/images/team/vasileios-konidaris.jpg" },
+      ],
     },
   ],
 };
 
+/** Organisations working with the company that are not already shown through a person above. */
 export const partners = {
-  title: "Development partners",
+  title: "Partners",
   names: [
     { name: "Med Design", role: "Functional prototypes and ergonomics" },
-    { name: "Fraunhofer", role: "Optical engineering" },
-    { name: "WideBlue", role: "Product development" },
-    { name: "Compliance Solutions", role: "Quality and regulatory" },
-    { name: "University of Dundee", role: "Medical physics advisory" },
+    { name: "JCCA", role: "Financial partner" },
   ],
 };
 
@@ -800,7 +803,7 @@ export const investors = {
   team: {
     eyebrow: "Team and partners",
     title: "A clinician founder, with the specialists a medical device needs.",
-    intro: "The founder, the advisers working with us and our development partners are introduced on the About page.",
+    intro: "The founder, the team working with us and our partners are introduced on the About page.",
     cta: "Meet the team",
   },
   dataRoom: {

@@ -97,7 +97,7 @@ export default function InvestorsPage() {
         </div>
       </section>
 
-      {/* Team: the founder, advisers and partners are introduced on About. */}
+      {/* Team: the founder, the team and the partners are introduced on About. */}
       <section className="border-y border-line bg-ink-900 py-20 md:py-28">
         <div className="shell flex flex-wrap items-end justify-between gap-8">
           <SectionHeading eyebrow={investors.team.eyebrow} title={investors.team.title} intro={investors.team.intro} />

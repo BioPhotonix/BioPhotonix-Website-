@@ -139,7 +139,7 @@ change.
 | `/technology` | Four sections in reading order: the mechanism (retina diagram), delivery (the five-tab explainer), the device part by part, and safety and regulation (three cards). Carries the MedicalDevice structured data |
 | `/vision` | The vision simulator: what a patient sees at each stage of dry AMD. First item in the main nav |
 | `/clinics` | Three value cards, the five-step clinical pathway, the treatment course, practice economics (the revenue calculator), a four-question FAQ with its FAQPage structured data, and registration, which opens the contact form as a practice enquiry |
-| `/about` | The belief and origin, four values, the founder, advisors and partners |
+| `/about` | The belief and origin, four values, the founder, the team and partners |
 | `/investors` | The thesis and market funnel, business model and regulatory strategy, the roadmap. Points to the team on `/about` and to safety and regulation on `/technology`; the data-room request opens the contact form as an investor enquiry |
 | `/news`, `/news/[slug]` | The four articles from the Wix blog and the weekly insights |
 | `/feed.xml` | RSS of every article |
@@ -464,8 +464,15 @@ numbers align in columns. Both faces load through `next/font` in
 
 `public/images/` holds web-sized copies made by `npm run build:images` from
 originals in `source-images/`, which is not committed. The originals are the
-founder portrait and clinic photograph, the three advisor portraits, the brand
+founder portrait and clinic photograph, the brand
 mark, and the five Revolux V2 renders.
+
+The team's portraits in `public/images/team/` are the exception: they were cut
+from the team slide of the company's investor deck (December 2026), the only
+copies it supplied, and are 256px across, which is why the About page shows
+them small and round. Replace each with an original of the same file name when
+the company has one. People are added to `team` in `site.ts` only once the
+company has confirmed that they agree to be named and pictured.
 
 The V2 renders arrive on a transparent background inside a fixed landscape
 frame, so sharp's `trim` cannot find the device: it compares RGB and the
