@@ -726,8 +726,9 @@ export const founder = {
  *
  * Where the company's fact register has approved wording for a person or an
  * organisation, that wording is used as written: the four Principal
- * Investigators (TEAM-08, -09, -10, -12), Fraunhofer's full name (TEAM-02)
- * and "Med Design Ltd" (TEAM-03). Dr Cosgun's line is the company's own;
+ * Investigators (TEAM-08, -09, -10, -12; their titles are the company's own,
+ * see below), Fraunhofer's full name (TEAM-02) and "Med Design Ltd"
+ * (TEAM-03). Dr Cosgun's line is the company's own;
  * the register's entry on a future role for him (TEAM-13) is not settled and
  * is not stated here.
  *
@@ -754,11 +755,13 @@ export const team = {
     {
       title: "Clinical study: IMPROVE-AMD",
       people: [
-        /* Names, titles and both lines are the fact register's approved wording
-           (TEAM-09, TEAM-08, TEAM-10, TEAM-12), split at its comma. */
-        { name: "Mr Raj Mukherjee", role: "Consultant Ophthalmologist", detail: "Principal Investigator for the Leeds site", image: "/images/team/raj-mukherjee.jpg" },
+        /* Both lines are the fact register's approved wording (TEAM-09,
+           TEAM-08, TEAM-10, TEAM-12), split at its comma. All four are "Dr":
+           the company's instruction of 15 December 2026, which overrides the
+           register's "Mr Raj Mukherjee" and its untitled "Sergio Pagliarini". */
+        { name: "Dr Raj Mukherjee", role: "Consultant Ophthalmologist", detail: "Principal Investigator for the Leeds site", image: "/images/team/raj-mukherjee.jpg" },
         { name: "Dr Hani Hasan", role: "Consultant Ophthalmologist", detail: "Principal Investigator for the Newcastle NHS site", image: "/images/team/hani-hasan.jpg" },
-        { name: "Sergio Pagliarini", role: "Consultant Ophthalmologist", detail: "Principal Investigator for the UHCW site", image: "/images/team/sergio-pagliarini.jpg" },
+        { name: "Dr Sergio Pagliarini", role: "Consultant Ophthalmologist", detail: "Principal Investigator for the UHCW site", image: "/images/team/sergio-pagliarini.jpg" },
         { name: "Dr Vasileios Konidaris", role: "Consultant Ophthalmologist", detail: "Principal Investigator for the Leicester site", image: "/images/team/vasileios-konidaris.jpg" },
       ],
     },

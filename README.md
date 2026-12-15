@@ -473,8 +473,9 @@ copies it supplied, and are 256px across, which is why the About page shows
 them small and round. Replace each with an original of the same file name when
 the company has one. People are added to `team` in `site.ts` only once the
 company has confirmed that they agree to be named and pictured, and where the
-company's fact register has approved wording for someone, their name, title
-and line are that wording as written.
+company's fact register has approved wording for someone, their line is that
+wording as written. The four study clinicians are all titled "Dr", on the
+company's instruction (December 2026).
 
 The V2 renders arrive on a transparent background inside a fixed landscape
 frame, so sharp's `trim` cannot find the device: it compares RGB and the
