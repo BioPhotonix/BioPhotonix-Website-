@@ -110,7 +110,7 @@ says it, and prefer a link or a sentence to a second full telling.
 | How Revolux is kept safe and regulated | `/technology#safety` |
 | Who it is for, the course, supervision, what a practice pays and earns, the FAQ | `/clinics` |
 | The market, how the company earns, the roadmap | `/investors` |
-| The belief, the founder, advisers and partners | `/about` |
+| The belief, the founder, the team and partners | `/about` |
 | Awards (two-time Scottish EDGE winner) | `/`, one line under the hero's buttons, linking to Scottish EDGE; amounts are not stated |
 | The contact form | `/contact` (the footer carries the phone, email and address on every page, as is standard) |
 

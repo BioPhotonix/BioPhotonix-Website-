@@ -630,7 +630,7 @@ export const roadmap = {
       tag: "TRL 4",
       title: "Lab validation",
       status: "complete" as StageStatus,
-      body: "Functional prototypes fabricated with Med Design validated the ergonomic assumptions. Thermal limits, output stability and software logic tested.",
+      body: "Functional prototypes validated the ergonomic assumptions. Thermal limits, output stability and software logic tested.",
     },
     {
       tag: "TRL 5",
@@ -727,8 +727,7 @@ export const founder = {
  * Where the company's fact register has approved wording for a person or an
  * organisation, that wording is used as written: the four Principal
  * Investigators (TEAM-08, -09, -10, -12; their titles are the company's own,
- * see below), Fraunhofer's full name (TEAM-02) and "Med Design Ltd"
- * (TEAM-03). Dr Cosgun's line is the company's own;
+ * see below) and Fraunhofer's full name (TEAM-02). Dr Cosgun's line is the company's own;
  * the register's entry on a future role for him (TEAM-13) is not settled and
  * is not stated here.
  *
@@ -768,11 +767,14 @@ export const team = {
   ],
 };
 
-/** Organisations working with the company that are not already shown through a person above. */
+/**
+ * Organisations working with the company that are not already shown through a
+ * person above. Med Design is not named here or in the roadmap: the company
+ * asked for it to be removed (December 2026).
+ */
 export const partners = {
   title: "Partners",
   names: [
-    { name: "Med Design Ltd", role: "Functional prototypes and ergonomics" },
     { name: "JCCA", role: "Financial partner" },
   ],
 };
