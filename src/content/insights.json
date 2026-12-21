@@ -1,5 +1,1266 @@
 [
   {
+    "slug": "screen-time-myopia-children",
+    "title": "Screen time and myopia: linked when 45 studies are pooled, not proven",
+    "date": "2026-12-21",
+    "readingMinutes": 4,
+    "excerpt": "Pooled across 45 studies, each extra hour of screen time a day is linked to 21% higher odds of myopia, but not shown to cause it. Trials tested daylight.",
+    "cover": {
+      "about": "A sitting room in the Christmas holidays: a tablet glowing on the arm of the sofa, and through the window the low, short arc of a December sun. The screen is what parents ask about; the daylight outside is what the trials tested, so the sun is the part that pulses.",
+      "name": "tablet-and-winter-sun",
+      "shapes": [
+        {
+          "delay": 0,
+          "fill": "pale",
+          "fo": 0.05,
+          "fx": [
+            "pop"
+          ],
+          "h": 168,
+          "rx": 3,
+          "so": 0.75,
+          "stroke": "pale",
+          "sw": 1.8,
+          "t": "rect",
+          "w": 206,
+          "x": 168,
+          "y": 26
+        },
+        {
+          "cap": "round",
+          "delay": 0.1,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.5,
+          "stroke": "pale",
+          "sw": 1.4,
+          "t": "line",
+          "x1": 271,
+          "x2": 271,
+          "y1": 26,
+          "y2": 194
+        },
+        {
+          "cap": "round",
+          "delay": 0.14,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.5,
+          "stroke": "pale",
+          "sw": 1.4,
+          "t": "line",
+          "x1": 168,
+          "x2": 374,
+          "y1": 92,
+          "y2": 92
+        },
+        {
+          "cap": "round",
+          "delay": 0.18,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.7,
+          "stroke": "pale",
+          "sw": 2.2,
+          "t": "line",
+          "x1": 160,
+          "x2": 382,
+          "y1": 200,
+          "y2": 200
+        },
+        {
+          "delay": 0.3,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.55,
+          "stroke": "teal",
+          "sw": 1.4,
+          "t": "line",
+          "x1": 168,
+          "x2": 374,
+          "y1": 168,
+          "y2": 168
+        },
+        {
+          "d": "M 168 176 C 172.7 175.2, 186 171.2, 196 171 C 206 170.8, 217 175.2, 228 175 C 239 174.8, 250 170.2, 262 170 C 274 169.8, 287.3 174, 300 174 C 312.7 174, 325.7 170, 338 170 C 350.3 170, 368 173.3, 374 174",
+          "delay": 0.36,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.35,
+          "stroke": "teal",
+          "sw": 1.2,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "delay": 0.42,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.6,
+          "stroke": "teal",
+          "sw": 1.6,
+          "t": "line",
+          "x1": 200,
+          "x2": 200,
+          "y1": 168,
+          "y2": 128
+        },
+        {
+          "cap": "round",
+          "delay": 0.47,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.5,
+          "stroke": "teal",
+          "sw": 1.2,
+          "t": "line",
+          "x1": 200,
+          "x2": 189,
+          "y1": 142,
+          "y2": 130
+        },
+        {
+          "cap": "round",
+          "delay": 0.49,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.5,
+          "stroke": "teal",
+          "sw": 1.2,
+          "t": "line",
+          "x1": 200,
+          "x2": 210,
+          "y1": 136,
+          "y2": 125
+        },
+        {
+          "cap": "round",
+          "delay": 0.51,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.45,
+          "stroke": "teal",
+          "sw": 1.1,
+          "t": "line",
+          "x1": 200,
+          "x2": 209,
+          "y1": 150,
+          "y2": 143
+        },
+        {
+          "cap": "round",
+          "delay": 0.5,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.6,
+          "stroke": "teal",
+          "sw": 1.6,
+          "t": "line",
+          "x1": 344,
+          "x2": 344,
+          "y1": 168,
+          "y2": 140
+        },
+        {
+          "cap": "round",
+          "delay": 0.55,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.5,
+          "stroke": "teal",
+          "sw": 1.2,
+          "t": "line",
+          "x1": 344,
+          "x2": 333,
+          "y1": 154,
+          "y2": 142
+        },
+        {
+          "cap": "round",
+          "delay": 0.57,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.5,
+          "stroke": "teal",
+          "sw": 1.2,
+          "t": "line",
+          "x1": 344,
+          "x2": 354,
+          "y1": 148,
+          "y2": 137
+        },
+        {
+          "cap": "round",
+          "delay": 0.59,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.45,
+          "stroke": "teal",
+          "sw": 1.1,
+          "t": "line",
+          "x1": 344,
+          "x2": 353,
+          "y1": 162,
+          "y2": 155
+        },
+        {
+          "d": "M 184 168 C 189.7 162.6, 210.3 139.8, 222 132 C 233.7 124.2, 250 117.5, 262 116 C 274 114.5, 290.6 117.5, 302 122 C 313.4 126.5, 329.6 139.1, 338 146 C 346.4 152.9, 355 164.7, 358 168",
+          "dash": "3 5",
+          "delay": 0.55,
+          "fx": [
+            "pop"
+          ],
+          "so": 0.55,
+          "stroke": "glow",
+          "sw": 1.3,
+          "t": "path"
+        },
+        {
+          "cx": 234,
+          "cy": 127,
+          "delay": 0.8,
+          "fill": "red",
+          "fo": 1,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 13,
+          "so": 0.95,
+          "stroke": "red",
+          "sw": 1.6,
+          "t": "circle"
+        },
+        {
+          "cap": "round",
+          "delay": 0.9,
+          "fx": [
+            "draw",
+            "pulse"
+          ],
+          "so": 0.8,
+          "stroke": "red",
+          "sw": 1.8,
+          "t": "line",
+          "x1": 253,
+          "x2": 262,
+          "y1": 127,
+          "y2": 127
+        },
+        {
+          "cap": "round",
+          "delay": 0.93,
+          "fx": [
+            "draw",
+            "pulse"
+          ],
+          "so": 0.8,
+          "stroke": "red",
+          "sw": 1.8,
+          "t": "line",
+          "x1": 247.4,
+          "x2": 253.8,
+          "y1": 140.4,
+          "y2": 146.8
+        },
+        {
+          "cap": "round",
+          "delay": 0.96,
+          "fx": [
+            "draw",
+            "pulse"
+          ],
+          "so": 0.8,
+          "stroke": "red",
+          "sw": 1.8,
+          "t": "line",
+          "x1": 234,
+          "x2": 234,
+          "y1": 146,
+          "y2": 155
+        },
+        {
+          "cap": "round",
+          "delay": 0.99,
+          "fx": [
+            "draw",
+            "pulse"
+          ],
+          "so": 0.8,
+          "stroke": "red",
+          "sw": 1.8,
+          "t": "line",
+          "x1": 220.6,
+          "x2": 214.2,
+          "y1": 140.4,
+          "y2": 146.8
+        },
+        {
+          "cap": "round",
+          "delay": 1.02,
+          "fx": [
+            "draw",
+            "pulse"
+          ],
+          "so": 0.8,
+          "stroke": "red",
+          "sw": 1.8,
+          "t": "line",
+          "x1": 215,
+          "x2": 206,
+          "y1": 127,
+          "y2": 127
+        },
+        {
+          "cap": "round",
+          "delay": 1.05,
+          "fx": [
+            "draw",
+            "pulse"
+          ],
+          "so": 0.8,
+          "stroke": "red",
+          "sw": 1.8,
+          "t": "line",
+          "x1": 220.6,
+          "x2": 214.2,
+          "y1": 113.6,
+          "y2": 107.2
+        },
+        {
+          "cap": "round",
+          "delay": 1.08,
+          "fx": [
+            "draw",
+            "pulse"
+          ],
+          "so": 0.8,
+          "stroke": "red",
+          "sw": 1.8,
+          "t": "line",
+          "x1": 234,
+          "x2": 234,
+          "y1": 108,
+          "y2": 99
+        },
+        {
+          "cap": "round",
+          "delay": 1.11,
+          "fx": [
+            "draw",
+            "pulse"
+          ],
+          "so": 0.8,
+          "stroke": "red",
+          "sw": 1.8,
+          "t": "line",
+          "x1": 247.4,
+          "x2": 253.8,
+          "y1": 113.6,
+          "y2": 107.2
+        },
+        {
+          "cap": "round",
+          "d": "M 18 214 L 18 176 Q 18 162 32 162 L 136 162 Q 150 162 150 176 L 150 214",
+          "delay": 0.2,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.6,
+          "stroke": "pale",
+          "sw": 1.8,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "delay": 0.24,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.4,
+          "stroke": "pale",
+          "sw": 1.4,
+          "t": "line",
+          "x1": 10,
+          "x2": 158,
+          "y1": 214,
+          "y2": 214
+        },
+        {
+          "d": "M 44 160 L 58 104 L 124 112 L 114 162 Z",
+          "delay": 1.2,
+          "fill": "ink",
+          "fx": [
+            "pop"
+          ],
+          "so": 0.85,
+          "stroke": "pale",
+          "sw": 1.8,
+          "t": "path"
+        },
+        {
+          "d": "M 52 154 L 63 111 L 117 118 L 109 155 Z",
+          "delay": 1.32,
+          "fill": "teal",
+          "fo": 0.22,
+          "fx": [
+            "pop"
+          ],
+          "so": 0.6,
+          "stroke": "teal",
+          "sw": 1,
+          "t": "path"
+        },
+        {
+          "d": "M 56 146 C 58.7 144.3, 66.7 137, 72 136 C 77.3 135, 82.3 140.7, 88 140 C 93.7 139.3, 103 133.3, 106 132",
+          "delay": 1.45,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.7,
+          "stroke": "teal",
+          "sw": 1.2,
+          "t": "path"
+        },
+        {
+          "cx": 96,
+          "cy": 124,
+          "delay": 1.5,
+          "fx": [
+            "pop"
+          ],
+          "r": 4,
+          "so": 0.75,
+          "stroke": "teal",
+          "sw": 1.2,
+          "t": "circle"
+        },
+        {
+          "cap": "round",
+          "d": "M 40 170 Q 84 180 120 170",
+          "delay": 1.6,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "teal",
+          "sw": 1.2,
+          "t": "path"
+        }
+      ]
+    },
+    "series": "insight",
+    "topics": [
+      "myopia",
+      "screen time",
+      "children",
+      "time outdoors"
+    ],
+    "sources": [
+      {
+        "date": "2025-02-21",
+        "publisher": "JAMA Network Open",
+        "read": "full",
+        "readVia": "europepmc",
+        "title": "Digital Screen Time and Myopia: A Systematic Review and Dose-Response Meta-Analysis",
+        "url": "https://doi.org/10.1001/jamanetworkopen.2024.60026"
+      },
+      {
+        "date": "2026-07-13",
+        "publisher": "Vision (MDPI)",
+        "read": "full",
+        "readVia": "europepmc",
+        "title": "Screen Time and Myopia-Related Outcomes in European Children: A Systematic Review",
+        "url": "https://doi.org/10.3390/vision10030043"
+      },
+      {
+        "date": "2025-10-01",
+        "publisher": "Acta Ophthalmologica",
+        "read": "full",
+        "readVia": "europepmc",
+        "title": "The longitudinal associations of reading, writing and screen time with myopia at age 9 years among children from the GUSTO birth cohort",
+        "url": "https://doi.org/10.1111/aos.70009"
+      },
+      {
+        "date": "2015-09-15",
+        "publisher": "JAMA",
+        "read": "abstract",
+        "readVia": "europepmc",
+        "title": "Effect of Time Spent Outdoors at School on the Development of Myopia Among Children in China: A Randomized Clinical Trial",
+        "url": "https://doi.org/10.1001/jama.2015.10803"
+      },
+      {
+        "date": "2024-06-12",
+        "publisher": "Cochrane Database of Systematic Reviews (PubMed Central copy)",
+        "read": "full",
+        "readVia": "page",
+        "title": "Interventions to increase time spent outdoors for preventing incidence and progression of myopia in children",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11167692/"
+      },
+      {
+        "date": "2025-09-11",
+        "publisher": "Investigative Ophthalmology & Visual Science",
+        "read": "full",
+        "readVia": "europepmc",
+        "title": "IMI-2025 Digest",
+        "url": "https://doi.org/10.1167/iovs.66.12.27"
+      },
+      {
+        "publisher": "College of Optometrists (Look After Your Eyes)",
+        "read": "full",
+        "readVia": "page",
+        "title": "Myopia management: eye care for children who are short-sighted",
+        "url": "https://lookafteryoureyes.org/eye-care/myopia-management-control-eye-care-for-children-who-are-short-sighted/"
+      }
+    ],
+    "figure": {
+      "blocks": [
+        {
+          "decimals": 2,
+          "items": [
+            {
+              "label": "1 hour a day",
+              "value": 1.05
+            },
+            {
+              "label": "2 hours a day",
+              "value": 1.29
+            },
+            {
+              "emphasis": true,
+              "label": "4 hours a day",
+              "value": 1.97
+            }
+          ],
+          "kind": "bars",
+          "label": "Odds ratio for myopia by daily screen time, against none"
+        },
+        {
+          "after": {
+            "label": "Outdoor class and encouragement",
+            "value": 30.4
+          },
+          "before": {
+            "label": "Usual school day",
+            "value": 39.5
+          },
+          "decimals": 1,
+          "kind": "before-after",
+          "label": "Became myopic over 3 years, Guangzhou trial",
+          "unit": "%"
+        },
+        {
+          "items": [
+            {
+              "label": "studies pooled on screen time, all observational",
+              "value": "45"
+            },
+            {
+              "label": "European studies, none of them a trial",
+              "value": "14"
+            },
+            {
+              "label": "randomised trials of time outdoors",
+              "value": "5"
+            }
+          ],
+          "kind": "stats",
+          "label": "What the evidence is made of"
+        }
+      ],
+      "caption": "Odds ratios are modelled from 34 observational studies (314,910 people) against no screen time. Incidence is over 3 years in the 853 and 726 children not myopic at the start, of 1,903 recruited in 12 Guangzhou schools randomised in 2010.",
+      "source": "Ha et al., JAMA Network Open, 2025; He et al., JAMA, 2015; Khalid et al., Vision, 2026; Kido et al., Cochrane, 2024",
+      "title": "Screen time's link with myopia, and what outdoor time did in a trial"
+    },
+    "seo": {
+      "keyword": "screen time and myopia",
+      "metaDescription": "Screen time and myopia: pooled, 45 studies link each daily hour to 21% higher odds, not cause. What outdoor trials found, and what to tell parents.",
+      "metaTitle": "Screen time and myopia: what the evidence shows"
+    },
+    "keyPoints": [
+      "Pooled across 45 studies, mostly of children, each extra hour of screen time a day was linked to 21% higher odds of myopia; most measured screens and eyes at the same moment.",
+      "A July 2026 review of 14 European studies, none of them trials, rated the evidence low to very low certainty: a link, not proof of cause.",
+      "Time outdoors is what trials tested: in Guangzhou, a daily 40-minute outdoor class with encouragement to parents was followed by 30.4% against 39.5% incidence over 3 years.",
+      "The trials can't yet say whether outdoor time slows myopia once it has started, so a child who is already myopic needs a treatment conversation too."
+    ],
+    "faq": [
+      {
+        "a": "The studies show a link, not a cause. When 45 studies were pooled, each extra hour of daily screen time went with 21% higher odds of myopia, but most measured screens and myopia at the same moment, and studies of new cases showed no significant link. A July 2026 review of 14 European studies, none of them trials, reached the same view.",
+        "q": "Does screen time cause myopia in children?"
+      },
+      {
+        "a": "In a trial in Guangzhou, a 40-minute outdoor class each school day, with parents encouraged to take children outside, was followed by 30.4% of 6-year-olds becoming myopic over 3 years against 39.5%. A Cochrane review of 5 trials found, in the 3 with 2-year data, 22.5% against 26.7%. All were in China and Taiwan. The College of Optometrists says time outdoors appears to help prevent or delay myopia in children at higher risk of it, and gives no number of hours.",
+        "q": "How much time outdoors helps prevent myopia?"
+      },
+      {
+        "a": "In a pooled curve from 34 studies, mostly of children, 4 hours a day went with odds of myopia 1.97 times those with no screen time, and the curve rose more slowly after that. That comes from mostly cross-sectional studies. The authors note that screens are mostly used indoors, so less time outside may explain part of the link.",
+        "q": "Is 4 hours of screen time a day bad for children's eyes?"
+      },
+      {
+        "a": "There is no good evidence that books are safer. In Singapore's GUSTO cohort, more than 3 hours a day of reading and writing at age 9 carried 76% higher odds of myopia, while screen time was not significantly linked, but the study was not designed to compare them and may have been too small to see a small effect. The 45-study meta-analysis authors say swapping screens for traditional close work may not prevent myopia.",
+        "q": "Is reading books better than screens for children's eyes?"
+      }
+    ],
+    "body": [
+      {
+        "text": "Each extra hour of screen time a day is linked to 21% higher odds of myopia when 45 studies and 335,524 people, mostly children, are pooled in [a dose-response meta-analysis in JAMA Network Open](https://doi.org/10.1001/jamanetworkopen.2024.60026). Most of those studies measured screens and eyes at the same moment, so the evidence on screen time and myopia shows that the two go together. It cannot show whether screens cause myopia, myopia draws children to screens, or time indoors explains both.",
+        "type": "p"
+      },
+      {
+        "text": "That matters in December, when parents ask whether the tablet is making their child short-sighted. The College of Optometrists tells them: \"It is not clear whether near activities (such as reading or using a screen or mobile device) are associated with myopia development.\" Randomised trials have tested time outdoors.",
+        "type": "p"
+      },
+      {
+        "text": "What the studies of screen time and myopia did",
+        "type": "h2"
+      },
+      {
+        "text": "Ha and colleagues found 45 studies to November 2024, from China to Ireland, mean age 9.3. Most were cross-sectional, 12 used questionnaires, and they rated the certainty low.",
+        "type": "p"
+      },
+      {
+        "text": "A [July 2026 review of European children](https://doi.org/10.3390/vision10030043) in the journal Vision found 14 studies, 11 cross-sectional and 3 cohorts. None was a UK study of screen time, several measured stand-ins such as lockdown, and it rated the certainty low to very low.",
+        "type": "p"
+      },
+      {
+        "text": "The GUSTO birth cohort in Singapore followed 471 children, with parents reporting reading, writing and screen time at ages 2 to 9, and cycloplegic refraction at 9.",
+        "type": "p"
+      },
+      {
+        "text": "What they found",
+        "type": "h2"
+      },
+      {
+        "text": "The 21% is an average slope. A separate curve from 34 studies (314,910 people) barely moved in the first hour (odds ratio 1.05), then rose to 1.29 at two hours and 1.97 at four. Studies of new cases showed no significant link (odds ratio 1.40, 0.84 to 2.33).",
+        "type": "p"
+      },
+      {
+        "text": "Danish teenagers on screens for 2 hours a day or more had about 1.9 times the odds of myopia, no higher above 6 hours, in an analysis not adjusted for time outdoors. In 2,489 Madrid schoolchildren, screen time was not linked once parental myopia, outdoor activity and other factors were allowed for.",
+        "type": "p"
+      },
+      {
+        "text": "In GUSTO, 37.3% of eyes were myopic at 9. Computer and handheld screen time (television excluded) was not significantly linked at any age, though the study may have been too small to show a small effect. Over 3 hours a day of reading and writing at 9 carried 76% higher odds, and each daily hour outdoors lower odds (0.86). It was not designed to compare books with screens.",
+        "type": "p"
+      },
+      {
+        "text": "What the outdoor trials found",
+        "type": "h2"
+      },
+      {
+        "text": "In Guangzhou, 12 schools were randomised and 1,903 six-year-olds recruited. A 40-minute outdoor class each school day, with parents encouraged to take children outside, was followed by [3-year incidence of 30.4% against 39.5%](https://doi.org/10.1001/jama.2015.10803) among the 853 and 726 children not myopic at the start. Cochrane's re-analysis, adjusted for randomising by school, gave a risk ratio of 0.77 (0.59 to 1.01).",
+        "type": "p"
+      },
+      {
+        "text": "That review found 5 trials with 10,733 children. In the 3 with 2-year data (2,104 children analysed), 22.5% given an outdoor programme became myopic against 26.7% without, on moderate-certainty evidence. At 1 and 3 years the intervals included no effect, and any effect on progression was uncertain.",
+        "type": "p"
+      },
+      {
+        "text": "What the evidence does not say",
+        "type": "h2"
+      },
+      {
+        "items": [
+          "That screens explain the rise. The International Myopia Institute's 2025 digest notes that myopia rose in East Asia before devices were widespread.",
+          "That under an hour a day is safe. The threshold is modelled, and the meta-analysis authors say caution is warranted.",
+          "That a book is a safe swap. The meta-analysis authors say swapping screens for traditional close work may not prevent myopia, and the digest finds a causal role for education increasingly accepted, though whether through close work or less time outdoors is unclear.",
+          "That daylight works through vitamin D. Genetic studies cited in the digest found higher vitamin D does not lead to less myopia.",
+          "That one fortnight decides it. The studies asked about usual daily habits, and most measured them only once."
+        ],
+        "type": "ul"
+      },
+      {
+        "text": "Why it matters in practice",
+        "type": "h2"
+      },
+      {
+        "text": "The answer the evidence supports: screens are linked with myopia but not proven to cause it, and daylight is what trials tested, in China and Taiwan. Over the holidays that means daylight every day. Breaks from long spells of close work, books included, are sensible but untested in these trials.",
+        "type": "p"
+      },
+      {
+        "text": "Delay is worth having: the digest links each year of later onset with 0.68 to 0.97 D less final myopia, less in children who are not East Asian. So daylight matters most for children not yet myopic, especially with a myopic parent (odds ratio 1.75 in GUSTO).",
+        "type": "p"
+      },
+      {
+        "text": "For a child already myopic, the trials can't yet say whether daylight slows it, and [the treatments shown to slow it](/news/myopia-atropine-orthok-lenses), privately funded in the UK, are a separate conversation.",
+        "type": "p"
+      },
+      {
+        "text": "The caveats",
+        "type": "h2"
+      },
+      {
+        "items": [
+          "Every screen-time finding here is observational, much of it cross-sectional, with hours mostly reported by parents or children.",
+          "All five outdoor trials were school programmes in China and Taiwan, mostly at ages 6 to 9, and the Cochrane authors cannot conclude whether the results apply to other countries.",
+          "The European review was not registered and covered English-language studies only. The Guangzhou trial could be read only as an abstract."
+        ],
+        "type": "ul"
+      }
+    ]
+  },
+  {
+    "slug": "high-blood-sugar-blurred-vision",
+    "title": "When very high glucose comes down, the prescription moves for weeks",
+    "date": "2026-12-21",
+    "readingMinutes": 4,
+    "excerpt": "High blood sugar and blurred vision: as very high glucose was treated, all 28 eyes in a Japanese study shifted, for 2 to 12 weeks or longer.",
+    "cover": {
+      "about": "A glucose meter whose trace is falling, beside an eye in cross-section. Parallel light passes the cornea and the lens and used to focus on the retina, marked by a faint dashed ring; now it comes to a point behind the retina, which is red and keeps pulsing: as very high glucose comes down, the eye goes long-sighted for weeks.",
+      "name": "glucose-falls-focus-moves",
+      "shapes": [
+        {
+          "delay": 0,
+          "fill": "ink",
+          "fo": 1,
+          "fx": [
+            "pop"
+          ],
+          "h": 48,
+          "rx": 8,
+          "so": 0.75,
+          "stroke": "pale",
+          "sw": 1.6,
+          "t": "rect",
+          "w": 66,
+          "x": 30,
+          "y": 18
+        },
+        {
+          "delay": 0.1,
+          "fx": [
+            "pop"
+          ],
+          "h": 24,
+          "rx": 3,
+          "so": 0.6,
+          "stroke": "teal",
+          "sw": 1.2,
+          "t": "rect",
+          "w": 48,
+          "x": 39,
+          "y": 26
+        },
+        {
+          "delay": 0.15,
+          "fx": [
+            "pop"
+          ],
+          "h": 16,
+          "rx": 1.5,
+          "so": 0.55,
+          "stroke": "pale",
+          "sw": 1.2,
+          "t": "rect",
+          "w": 10,
+          "x": 58,
+          "y": 66
+        },
+        {
+          "cap": "round",
+          "d": "M 43 31 C 44.5 31.1, 49.2 30.7, 52 31.5 C 54.8 32.3, 57.2 34.3, 60 36 C 62.8 37.8, 65.3 40.5, 69 42 C 72.7 43.5, 79.8 44.5, 82 45",
+          "delay": 0.3,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.9,
+          "stroke": "glow",
+          "sw": 1.6,
+          "t": "path"
+        },
+        {
+          "cx": 52,
+          "cy": 58,
+          "delay": 0.2,
+          "fx": [
+            "pop"
+          ],
+          "r": 2.5,
+          "so": 0.5,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "circle"
+        },
+        {
+          "cx": 74,
+          "cy": 58,
+          "delay": 0.2,
+          "fx": [
+            "pop"
+          ],
+          "r": 2.5,
+          "so": 0.5,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "circle"
+        },
+        {
+          "d": "M 187.8 102 A 80 80 0 1 1 187.8 162",
+          "delay": 0.25,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.8,
+          "stroke": "pale",
+          "sw": 2,
+          "t": "path"
+        },
+        {
+          "d": "M 186.8 161.6 A 46 46 0 0 1 186.8 102.4",
+          "delay": 0.35,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.85,
+          "stroke": "pale",
+          "sw": 2,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "delay": 0.45,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.6,
+          "stroke": "teal",
+          "sw": 2,
+          "t": "line",
+          "x1": 196,
+          "x2": 196,
+          "y1": 96,
+          "y2": 104
+        },
+        {
+          "cap": "round",
+          "delay": 0.45,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.6,
+          "stroke": "teal",
+          "sw": 2,
+          "t": "line",
+          "x1": 196,
+          "x2": 196,
+          "y1": 160,
+          "y2": 168
+        },
+        {
+          "cx": 200,
+          "cy": 132,
+          "delay": 0.5,
+          "fill": "glow",
+          "fo": 0.12,
+          "fx": [
+            "pop"
+          ],
+          "rx": 10,
+          "ry": 26,
+          "so": 0.85,
+          "stroke": "teal",
+          "sw": 1.8,
+          "t": "ellipse"
+        },
+        {
+          "cap": "round",
+          "d": "M 319.2 80.5 A 77 77 0 0 1 319.2 183.5",
+          "delay": 0.6,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.7,
+          "stroke": "teal",
+          "sw": 2.4,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "delay": 0.8,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.45,
+          "stroke": "pale",
+          "sw": 1.2,
+          "t": "line",
+          "x1": 20,
+          "x2": 200,
+          "y1": 112,
+          "y2": 112
+        },
+        {
+          "cap": "round",
+          "delay": 1,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.75,
+          "stroke": "teal",
+          "sw": 1.4,
+          "t": "line",
+          "x1": 200,
+          "x2": 339,
+          "y1": 112,
+          "y2": 128.5
+        },
+        {
+          "cap": "round",
+          "dash": "3 3",
+          "delay": 1.3,
+          "fx": [
+            "pop"
+          ],
+          "so": 0.6,
+          "stroke": "red",
+          "sw": 1.2,
+          "t": "line",
+          "x1": 339,
+          "x2": 368,
+          "y1": 128.5,
+          "y2": 132
+        },
+        {
+          "cap": "round",
+          "delay": 0.8,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.45,
+          "stroke": "pale",
+          "sw": 1.2,
+          "t": "line",
+          "x1": 20,
+          "x2": 200,
+          "y1": 132,
+          "y2": 132
+        },
+        {
+          "cap": "round",
+          "delay": 1.1,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.75,
+          "stroke": "teal",
+          "sw": 1.4,
+          "t": "line",
+          "x1": 200,
+          "x2": 339,
+          "y1": 132,
+          "y2": 132
+        },
+        {
+          "cap": "round",
+          "delay": 0.9,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.45,
+          "stroke": "pale",
+          "sw": 1.2,
+          "t": "line",
+          "x1": 20,
+          "x2": 200,
+          "y1": 152,
+          "y2": 152
+        },
+        {
+          "cap": "round",
+          "delay": 1.2,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.75,
+          "stroke": "teal",
+          "sw": 1.4,
+          "t": "line",
+          "x1": 200,
+          "x2": 339,
+          "y1": 152,
+          "y2": 135.5
+        },
+        {
+          "cap": "round",
+          "dash": "3 3",
+          "delay": 1.3,
+          "fx": [
+            "pop"
+          ],
+          "so": 0.6,
+          "stroke": "red",
+          "sw": 1.2,
+          "t": "line",
+          "x1": 339,
+          "x2": 368,
+          "y1": 135.5,
+          "y2": 132
+        },
+        {
+          "cx": 339,
+          "cy": 132,
+          "dash": "2 3",
+          "delay": 1.35,
+          "fx": [
+            "pop"
+          ],
+          "r": 6,
+          "so": 0.55,
+          "stroke": "pale",
+          "sw": 1.2,
+          "t": "circle"
+        },
+        {
+          "cx": 368,
+          "cy": 132,
+          "delay": 1.55,
+          "fill": "red",
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 4.5,
+          "t": "circle"
+        },
+        {
+          "cx": 368,
+          "cy": 132,
+          "delay": 1.65,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 11,
+          "so": 0.5,
+          "stroke": "red",
+          "sw": 1.3,
+          "t": "circle"
+        }
+      ]
+    },
+    "series": "insight",
+    "topics": [
+      "diabetes",
+      "refraction",
+      "blurred vision",
+      "prescribing"
+    ],
+    "sources": [
+      {
+        "date": "2000-10-01",
+        "pmcid": "PMC1723257",
+        "publisher": "British Journal of Ophthalmology",
+        "read": "full",
+        "readFrom": "the publisher's PDF as archived in PubMed Central, https://pmc.ncbi.nlm.nih.gov/articles/PMC1723257/pdf/v084p01097.pdf",
+        "readVia": "publisher",
+        "title": "Refractive changes in diabetic patients during intensive glycaemic control",
+        "url": "https://doi.org/10.1136/bjo.84.10.1097"
+      },
+      {
+        "date": "2012-12-28",
+        "pmcid": "PMC3532445",
+        "publisher": "PLOS One",
+        "read": "full",
+        "readVia": "europepmc",
+        "title": "Short-term stability in refractive status despite large fluctuations in glucose levels in diabetes mellitus type 1 and 2",
+        "url": "https://doi.org/10.1371/journal.pone.0052947"
+      },
+      {
+        "date": "2010-06-18",
+        "publisher": "International Journal of Ophthalmology",
+        "read": "full",
+        "readVia": "page",
+        "title": "Effects of glycemic control on refraction in diabetic patients",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3340779/"
+      },
+      {
+        "date": "2011-03-01",
+        "publisher": "Acta Ophthalmologica",
+        "read": "abstract",
+        "readVia": "europepmc",
+        "title": "Stable refraction and visual acuity in diabetic patients with variable glucose levels under routine care",
+        "url": "https://doi.org/10.1111/j.1755-3768.2009.01664.x"
+      },
+      {
+        "publisher": "College of Optometrists",
+        "read": "full",
+        "readVia": "page",
+        "title": "Examining patients with diabetes mellitus (Guidance for Professional Practice, A239 to A250)",
+        "url": "https://www.college-optometrists.org/clinical-guidance/guidance/knowledge,-skills-and-performance/examining-patients-with-diabetes-mellitus"
+      },
+      {
+        "publisher": "College of Optometrists",
+        "read": "full",
+        "readVia": "page",
+        "title": "The routine eye examination or sight test: clinical reasons for earlier recall (A68 to A69)",
+        "url": "https://www.college-optometrists.org/clinical-guidance/guidance/knowledge,-skills-and-performance/the-routine-eye-examination/clinical-reasons-for-earlier-recall"
+      },
+      {
+        "date": "2025-02-20",
+        "publisher": "Diabetes UK",
+        "read": "full",
+        "readVia": "page",
+        "title": "Diabetic retinopathy: diabetes and eye problems",
+        "url": "https://www.diabetes.org.uk/about-diabetes/looking-after-diabetes/complications/retinopathy"
+      }
+    ],
+    "figure": {
+      "blocks": [
+        {
+          "kind": "flow",
+          "label": "After treatment starts (Japan): 28 of 28 eyes shifted",
+          "steps": [
+            {
+              "label": "Treatment starts",
+              "note": "Diet, insulin or a sulfonylurea, in hospital"
+            },
+            {
+              "label": "The shift towards plus begins",
+              "note": "3.4 days in on average (range 1 to 7)"
+            },
+            {
+              "label": "Peak: 1.47 D on average",
+              "note": "10.3 days in on average (range 4 to 28)"
+            },
+            {
+              "label": "Back to the old refraction",
+              "note": "14 to 84 days, in 13 of 14 patients"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "label": "Mean change in refraction over a 12-hour day (Birmingham)",
+              "value": "<0.25 D"
+            },
+            {
+              "label": "Completely stable refraction over a month (Sweden)",
+              "value": "43 of 53"
+            }
+          ],
+          "kind": "stats",
+          "label": "Ordinary days, in two other studies"
+        }
+      ],
+      "caption": "Okamoto et al: 28 eyes of 14 patients admitted in 1998 with severe hyperglycaemia, Japan. Huntjens et al: 41 people with diabetes refracted every two hours for 12 hours, Birmingham. Agardh et al: 53 patients, four visits in a month.",
+      "source": "Okamoto et al, Br J Ophthalmol 2000; Huntjens et al, PLOS One 2012; Agardh et al, Acta Ophthalmol 2011 (abstract)",
+      "title": "What the refraction did when very high glucose was brought down"
+    },
+    "seo": {
+      "keyword": "high blood sugar and blurred vision",
+      "metaDescription": "High blood sugar and blurred vision: why refraction can shift for 2 to 12 weeks or more as very high glucose comes down, and what to ask first.",
+      "metaTitle": "High blood sugar and blurred vision: when to prescribe"
+    },
+    "keyPoints": [
+      "In a Japanese study, all 28 eyes shifted towards hypermetropia as severe hyperglycaemia was treated, by 1.47 D on average, settling over 2 to 12 weeks or longer.",
+      "In Birmingham, average glucose changes of up to about 6 mmol/l over a normal day came with a mean refraction change under 0.25 D. No study has looked at the festive period.",
+      "After treatment starts for very high glucose, delay a new prescription if possible, warn the patient if glasses cannot wait, and examine the fundus either way."
+    ],
+    "faq": [
+      {
+        "a": "It can. Diabetes UK says blur from high blood sugar is temporary and should go once sugars are back in the target range. In a Birmingham study, average glucose changes of up to about 6 mmol/l over a normal day came with a mean change in refraction under 0.25 D. After very high glucose is brought down, though, the refraction can shift for weeks while sugars are already in range.",
+        "q": "Does high blood sugar cause blurred vision?"
+      },
+      {
+        "a": "In a Japanese study of 14 patients treated in hospital for very high glucose, the shift towards long sight began 1 to 7 days into treatment and peaked at around 10 days. Recovery was recorded in 13 of the 14 patients, between 14 and 84 days after treatment began, and the paper's case report puts one patient at about 14 weeks. A slightly larger study from China, with only four weeks of follow-up, found 19 of 20 patients back to their old refraction by week 4.",
+        "q": "How long does blurred vision last after starting diabetes treatment?"
+      },
+      {
+        "a": "Sometimes, but the timing matters. When very high glucose is brought down, the refraction can shift towards long sight for weeks and then return, so the Japanese authors advised waiting for it to settle before prescribing, if possible. If glasses cannot wait, they advised telling the patient that the prescription may need changing again.",
+        "q": "Can blurred vision from diabetes be corrected with glasses?"
+      },
+      {
+        "a": "It can be. Diabetes UK says temporary blur from high blood sugar is more common in people who have diabetes but have not yet been diagnosed, and untreated high glucose has been reported to shift refraction in either direction. In practice, an unexplained change in refraction is worth raising with the patient's GP.",
+        "q": "Is blurred vision a sign of diabetes?"
+      }
+    ],
+    "body": [
+      {
+        "text": "The link between high blood sugar and blurred vision is real, and the clearest evidence on refraction is about the weeks after very high glucose is brought down. In a Japanese study in the British Journal of Ophthalmology, all 28 eyes of 14 patients treated in hospital for severe hyperglycaemia shifted towards hypermetropia, by 1.47 D on average at the peak, and in the 13 patients with a recorded recovery it took between 14 and 84 days.",
+        "type": "p"
+      },
+      {
+        "text": "Christmas week is when the question comes up, but no study has looked at refraction over the festive period. One UK study found that a normal day of meals did not measurably change the mean refraction of people with diabetes.",
+        "type": "p"
+      },
+      {
+        "text": "What the studies did",
+        "type": "h2"
+      },
+      {
+        "text": "[Okamoto and colleagues](https://doi.org/10.1136/bjo.84.10.1097) followed 14 consecutive patients admitted to Tsuchiura Kyodo Hospital in 1998 with a plasma glucose of 400 mg/dl (about 22 mmol/l) or more, or an HbA1c of 12.0% (108 mmol/mol) or more. They were treated with diet, insulin or a sulfonylurea, and refracted on days 1, 3 and 7, then every week or two until the hypermetropia had gone. It is a prospective case series with no comparison group. [A similar, shorter study from Shenzhen, China](https://pmc.ncbi.nlm.nih.gov/articles/PMC3340779/) refracted 20 newly diagnosed patients started on insulin weekly for four weeks.",
+        "type": "p"
+      },
+      {
+        "text": "[Huntjens and colleagues](https://doi.org/10.1371/journal.pone.0052947) refracted 20 people with type 1 diabetes, 21 with type 2 and 20 without diabetes in Birmingham about every two hours across a 12-hour day of normal meals and medicines. A Swedish study saw 53 patients four times within a month under routine care.",
+        "type": "p"
+      },
+      {
+        "text": "High blood sugar and blurred vision: what the numbers show",
+        "type": "h2"
+      },
+      {
+        "text": "In Japan, the shift began 3.4 days into treatment on average and peaked at 10.3 days, at 1.47 D on average (range 0.50 to 3.75 D). Recovery was recorded in 13 of the 14 patients, between 14 and 84 days in the paper's table, and its case report puts one patient at about 14 weeks. The shift was bigger with a higher HbA1c on admission and a faster fall in glucose over the first 7 days, and more myopic eyes tended to shift more. Corneal curvature, axial length and lens thickness did not change, and the authors suggest, without having measured it, a fall in refractive index, especially in the lens. In Shenzhen, all 40 eyes shifted, by 1.60 D on average, and 19 of the 20 patients were back to their old refraction by week 4, the last being lost to follow-up.",
+        "type": "p"
+      },
+      {
+        "text": "In Birmingham, the type 1 group's average glucose changed by up to about 6 mmol/l over the day, but the mean change in refraction was under 0.25 D, similar to the people without diabetes. In Sweden, readings across patients ranged from 2.8 to more than 22.2 mmol/l, and refraction was completely stable in 43 of the 53 and changed by 0.4 D on average in the other 10.",
+        "type": "p"
+      },
+      {
+        "text": "Why it matters in practice",
+        "type": "h2"
+      },
+      {
+        "text": "Before refracting a patient with diabetes who reports new blur, ask:",
+        "type": "p"
+      },
+      {
+        "items": [
+          "Has diabetes just been diagnosed, or treatment just started after very high readings? The evidence is for these patients.",
+          "How high were the readings or HbA1c, and for how long?",
+          "Is the blur new through their own glasses, and when did it start?",
+          "When were they last screened? The College of Optometrists' guidance asks this, and asks you to tell them if you believe their screening is overdue."
+        ],
+        "type": "ul"
+      },
+      {
+        "text": "The Japanese authors advised delaying spectacles until the refraction is stable if possible, and telling the patient the prescription may need changing where glasses cannot wait. The College gives patients \"newly diagnosed with diabetes whose condition you have decided to manage, rather than refer\" as an example of refractive error that may be changing rapidly, a clinical reason for earlier recall, and asks you to record the reason.",
+        "type": "p"
+      },
+      {
+        "text": "The College also asks you to look for changes related to diabetes and unrelated to it, so examine the fundus whatever the refraction does. Diabetes UK advises bringing long-high sugars down gradually, because a quick fall may increase the risk of retinopathy. In the Japanese study three patients developed background retinopathy, with no loss of acuity and no comparison group. Untreated high glucose has also been reported to shift refraction in either direction, and Diabetes UK says blur from high sugars is more common in people not yet diagnosed, so an unexplained change is worth raising with the GP. Diabetes UK calls diabetes one of the main causes of preventable sight loss in the UK. An earlier piece here looked at [England's sight loss certificates](/news/sight-loss-statistics-glaucoma).",
+        "type": "p"
+      },
+      {
+        "text": "The caveats",
+        "type": "h2"
+      },
+      {
+        "items": [
+          "The studies are small (14, 20, 41 and 53 patients with diabetes), and the newest is from 2012.",
+          "The patients who shifted had severe hyperglycaemia and were starting treatment. Dose changes and newer diabetes medicines were not studied.",
+          "The Birmingham volunteers had no blur, and the authors say patients chosen because of blur might have shown changes. Their autorefractor's repeatability was 0.7 to 0.8 D, and a PhD scholarship from Lein Applied Diagnostics funded the study.",
+          "Only the abstract of the Swedish study could be read."
+        ],
+        "type": "ul"
+      }
+    ]
+  },
+  {
     "slug": "vision-loss-dementia-risk",
     "title": "Moderate sight loss, 42% higher dementia risk: 16 years in Hong Kong",
     "date": "2026-12-14",
