@@ -1,5 +1,640 @@
 [
   {
+    "slug": "wet-amd-treatment-england",
+    "title": "Wet AMD in England: a similar number of injections, unequal outcomes",
+    "date": "2026-12-28",
+    "readingMinutes": 4,
+    "excerpt": "35.9% of eyes in England's most deprived 10% of areas had 6/12 a year into wet AMD treatment, against 45.5% in the least deprived 10%.",
+    "cover": {
+      "about": "Two retinas of one patient with wet AMD. The second eye, right, is caught small on a hospital OCT line while the first is being treated. The first eye, left, comes in from the high street with a wide red lesion that keeps pulsing: in England's national audit only first eyes started treatment with worse vision in the most deprived areas.",
+      "name": "first-eye-second-eye",
+      "shapes": [
+        {
+          "cx": 292,
+          "cy": 118,
+          "delay": 0.2,
+          "fill": "ink",
+          "fx": [
+            "draw"
+          ],
+          "r": 76,
+          "so": 0.75,
+          "stroke": "teal",
+          "sw": 1.8,
+          "t": "circle"
+        },
+        {
+          "cx": 292,
+          "cy": 118,
+          "delay": 0.3,
+          "fx": [
+            "draw"
+          ],
+          "r": 70,
+          "so": 0.12,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "circle"
+        },
+        {
+          "cap": "round",
+          "d": "M 260 104 C 263 100.3, 270.3 87.3, 278 82 C 285.7 76.7, 296.3 72.3, 306 72 C 315.7 71.7, 327.7 76, 336 80 C 344.3 84, 352.7 93.3, 356 96",
+          "delay": 0.4,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.55,
+          "stroke": "pale",
+          "sw": 1.6,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "d": "M 260 116 C 263 119.7, 270.3 132, 278 138 C 285.7 144, 296.3 151, 306 152 C 315.7 153, 327.7 148, 336 144 C 344.3 140, 352.7 130.7, 356 128",
+          "delay": 0.4,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.55,
+          "stroke": "pale",
+          "sw": 1.6,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "d": "M 306 72 C 307.3 69.3, 313.3 61, 314 56 C 314.7 51, 310.7 44.3, 310 42",
+          "delay": 0.5,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "d": "M 306 152 C 307.3 154.7, 313.3 163, 314 168 C 314.7 173, 310.7 179.7, 310 182",
+          "delay": 0.6,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "d": "M 336 80 C 337.3 77.3, 343.3 69, 344 64 C 344.7 59, 340.7 52.3, 340 50",
+          "delay": 0.6,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "d": "M 336 144 C 337.3 146.7, 343.3 155, 344 160 C 344.7 165, 340.7 171.7, 340 174",
+          "delay": 0.7,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "path"
+        },
+        {
+          "cx": 258,
+          "cy": 110,
+          "delay": 0.5,
+          "fill": "ink",
+          "fx": [
+            "pop"
+          ],
+          "r": 11,
+          "so": 0.8,
+          "stroke": "glow",
+          "sw": 1.6,
+          "t": "circle"
+        },
+        {
+          "cx": 258,
+          "cy": 110,
+          "delay": 0.6,
+          "fill": "pale",
+          "fo": 0.35,
+          "fx": [
+            "pop"
+          ],
+          "r": 4.5,
+          "t": "circle"
+        },
+        {
+          "cx": 306,
+          "cy": 124,
+          "delay": 0.8,
+          "fx": [
+            "pop"
+          ],
+          "r": 10,
+          "so": 0.35,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "circle"
+        },
+        {
+          "cx": 306,
+          "cy": 124,
+          "delay": 1.05,
+          "fill": "red",
+          "fo": 0.45,
+          "fx": [
+            "pop"
+          ],
+          "r": 4,
+          "so": 0.8,
+          "stroke": "red",
+          "sw": 1.2,
+          "t": "circle"
+        },
+        {
+          "cap": "round",
+          "dash": "5 4",
+          "delay": 1.2,
+          "fx": [
+            "pop"
+          ],
+          "so": 0.9,
+          "stroke": "teal",
+          "sw": 1.6,
+          "t": "line",
+          "x1": 254,
+          "x2": 358,
+          "y1": 124,
+          "y2": 124
+        },
+        {
+          "cap": "round",
+          "delay": 1.25,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.9,
+          "stroke": "teal",
+          "sw": 1.6,
+          "t": "line",
+          "x1": 358,
+          "x2": 358,
+          "y1": 119,
+          "y2": 129
+        },
+        {
+          "cx": 108,
+          "cy": 118,
+          "delay": 0,
+          "fill": "ink",
+          "fx": [
+            "draw"
+          ],
+          "r": 76,
+          "so": 0.75,
+          "stroke": "teal",
+          "sw": 1.8,
+          "t": "circle"
+        },
+        {
+          "cx": 108,
+          "cy": 118,
+          "delay": 0.1,
+          "fx": [
+            "draw"
+          ],
+          "r": 70,
+          "so": 0.12,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "circle"
+        },
+        {
+          "cap": "round",
+          "d": "M 140 104 C 137 100.3, 129.7 87.3, 122 82 C 114.3 76.7, 103.7 72.3, 94 72 C 84.3 71.7, 72.3 76, 64 80 C 55.7 84, 47.3 93.3, 44 96",
+          "delay": 0.2,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.55,
+          "stroke": "pale",
+          "sw": 1.6,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "d": "M 140 116 C 137 119.7, 129.7 132, 122 138 C 114.3 144, 103.7 151, 94 152 C 84.3 153, 72.3 148, 64 144 C 55.7 140, 47.3 130.7, 44 128",
+          "delay": 0.3,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.55,
+          "stroke": "pale",
+          "sw": 1.6,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "d": "M 94 72 C 92.7 69.3, 86.7 61, 86 56 C 85.3 51, 89.3 44.3, 90 42",
+          "delay": 0.4,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "d": "M 94 152 C 92.7 154.7, 86.7 163, 86 168 C 85.3 173, 89.3 179.7, 90 182",
+          "delay": 0.4,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "d": "M 64 80 C 62.7 77.3, 56.7 69, 56 64 C 55.3 59, 59.3 52.3, 60 50",
+          "delay": 0.5,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "path"
+        },
+        {
+          "cap": "round",
+          "d": "M 64 144 C 62.7 146.7, 56.7 155, 56 160 C 55.3 165, 59.3 171.7, 60 174",
+          "delay": 0.5,
+          "fx": [
+            "draw"
+          ],
+          "so": 0.3,
+          "stroke": "pale",
+          "sw": 1,
+          "t": "path"
+        },
+        {
+          "cx": 142,
+          "cy": 110,
+          "delay": 0.3,
+          "fill": "ink",
+          "fx": [
+            "pop"
+          ],
+          "r": 11,
+          "so": 0.8,
+          "stroke": "glow",
+          "sw": 1.6,
+          "t": "circle"
+        },
+        {
+          "cx": 142,
+          "cy": 110,
+          "delay": 0.4,
+          "fill": "pale",
+          "fo": 0.35,
+          "fx": [
+            "pop"
+          ],
+          "r": 4.5,
+          "t": "circle"
+        },
+        {
+          "d": "M 118 124 C 116.2 125.8, 110.4 131.5, 107 134.9 C 103.6 138.4, 101.8 143, 97.6 144.7 C 93.5 146.3, 85.3 147.3, 82 144.8 C 78.7 142.3, 79.3 134.5, 78 129.8 C 76.7 125.2, 73.6 121.3, 74.3 116.8 C 74.9 112.4, 78.2 104.8, 82 103.2 C 85.8 101.6, 92.3 106, 97 107.3 C 101.6 108.5, 106.6 107.7, 110.1 110.5 C 113.6 113.3, 116.7 121.8, 118 124 Z",
+          "delay": 1.4,
+          "fill": "red",
+          "fo": 0.3,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "so": 0.9,
+          "stroke": "red",
+          "sw": 1.8,
+          "t": "path"
+        },
+        {
+          "cx": 94,
+          "cy": 124,
+          "delay": 1.5,
+          "fill": "red",
+          "fo": 0.55,
+          "fx": [
+            "pop",
+            "pulse"
+          ],
+          "r": 7,
+          "t": "circle"
+        },
+        {
+          "cx": 68,
+          "cy": 110,
+          "delay": 1.6,
+          "fill": "red",
+          "fo": 0.6,
+          "fx": [
+            "pop"
+          ],
+          "r": 2.6,
+          "t": "circle"
+        },
+        {
+          "cx": 118,
+          "cy": 139,
+          "delay": 1.6,
+          "fill": "red",
+          "fo": 0.6,
+          "fx": [
+            "pop"
+          ],
+          "r": 2.2,
+          "t": "circle"
+        },
+        {
+          "cx": 74,
+          "cy": 146,
+          "delay": 1.7,
+          "fill": "red",
+          "fo": 0.6,
+          "fx": [
+            "pop"
+          ],
+          "r": 1.8,
+          "t": "circle"
+        },
+        {
+          "cx": 121,
+          "cy": 106,
+          "delay": 1.7,
+          "fill": "red",
+          "fo": 0.6,
+          "fx": [
+            "pop"
+          ],
+          "r": 1.6,
+          "t": "circle"
+        }
+      ]
+    },
+    "series": "insight",
+    "topics": [
+      "wet amd",
+      "anti-vegf",
+      "referral",
+      "health inequalities",
+      "nhs"
+    ],
+    "sources": [
+      {
+        "date": "2026-03-24",
+        "pmcid": "PMC13161383",
+        "publisher": "Eye (Royal College of Ophthalmologists)",
+        "read": "full",
+        "readVia": "europepmc",
+        "title": "The Royal College of Ophthalmologists National Ophthalmology Database age-related macular degeneration (AMD) audit: report 1, associations with socio-economic deprivation in neovascular AMD",
+        "url": "https://doi.org/10.1038/s41433-026-04382-8"
+      },
+      {
+        "date": "2026-06-11",
+        "publisher": "The Royal College of Ophthalmologists, National Ophthalmology Database",
+        "read": "full",
+        "readVia": "publisher",
+        "title": "National Ophthalmology Database Audit: the fourth report of the Age-related Macular Degeneration Audit (patients starting treatment in the 2023 NHS year)",
+        "url": "https://nodaudit.org.uk/sites/default/files/2026-06/NOD%20AMD%20Audit%20Full%20Annual%20Report%202026.pdf"
+      },
+      {
+        "date": "2018-01-23",
+        "publisher": "NICE",
+        "read": "full",
+        "readVia": "page",
+        "title": "Age-related macular degeneration (NICE guideline NG82): recommendations",
+        "url": "https://www.nice.org.uk/guidance/ng82/chapter/Recommendations"
+      },
+      {
+        "date": "2026-02-03",
+        "publisher": "NHS Specialist Pharmacy Service",
+        "read": "full",
+        "readVia": "page",
+        "title": "Preparing to use aflibercept 2mg biosimilar",
+        "url": "https://www.sps.nhs.uk/articles/preparing-to-use-aflibercept-2mg-biosimilar/"
+      },
+      {
+        "date": "2025-10-14",
+        "publisher": "NHS Bath and North East Somerset, Swindon and Wiltshire Integrated Care Board",
+        "read": "full",
+        "readVia": "publisher",
+        "title": "Treatment pathway for wet age-related macular degeneration (adapted from NHS England's national pathway)",
+        "url": "https://bswtogether.org.uk/medicines/wp-content/uploads/sites/3/2026/04/BSW-wet-AMD-Pathway-February-2026.pdf"
+      },
+      {
+        "date": "2023-12-25",
+        "pmcid": "PMC10779608",
+        "publisher": "Journal of Clinical Medicine",
+        "read": "full",
+        "readVia": "europepmc",
+        "title": "Anatomical and functional outcomes with prompt versus delayed initiation of anti-VEGF in exudative age-related macular degeneration",
+        "url": "https://doi.org/10.3390/jcm13010111"
+      }
+    ],
+    "figure": {
+      "blocks": [
+        {
+          "decimals": 1,
+          "items": [
+            {
+              "emphasis": true,
+              "label": "Most deprived 10%",
+              "value": 35.9
+            },
+            {
+              "label": "All eyes with 12-month vision recorded",
+              "value": 41.6
+            },
+            {
+              "label": "Least deprived 10%",
+              "value": 45.5
+            }
+          ],
+          "kind": "bars",
+          "label": "Share with 6/12 or better, of eyes measured at 12 months",
+          "unit": "%"
+        },
+        {
+          "items": [
+            {
+              "label": "Median age at the first injection",
+              "value": "79 v 82"
+            },
+            {
+              "label": "Median starting vision, ETDRS letters",
+              "value": "56 v 60"
+            },
+            {
+              "label": "Median injections in the first year",
+              "value": "7 v 8"
+            },
+            {
+              "label": "Lost to follow-up within a year",
+              "value": "13.7% v 11.8%"
+            }
+          ],
+          "kind": "stats",
+          "label": "Most deprived 10% v least deprived 10%"
+        },
+        {
+          "kind": "flow",
+          "label": "The NICE pathway, with UK timing for 2023 to 2024",
+          "steps": [
+            {
+              "label": "Optometrist suspects wet AMD",
+              "note": "Urgent referral, normally within 1 working day"
+            },
+            {
+              "label": "Referral reaches the macular service",
+              "note": "OCT to confirm it"
+            },
+            {
+              "label": "Treatment within 14 days of referral",
+              "note": "31.8% of 5,094 eyes at 33 UK centres"
+            },
+            {
+              "label": "Then treat-and-extend",
+              "note": "NHS England's preferred regime"
+            }
+          ]
+        }
+      ],
+      "caption": "England: 48,583 eyes of 42,043 patients starting NHS-funded wet AMD treatment at 60 centres, April 2020 to March 2023, by IMD 2019 decile. Vision at 12 months: 39,439 eyes at 58 centres. Timing: UK, 33 centres, 2023 to 2024.",
+      "source": "Eye 2026 (RCOphth NOD AMD audit, report 1). NOD AMD Audit fourth annual report, 2026. NICE NG82. NHS England pathway (BSW ICB).",
+      "title": "Good vision a year into wet AMD treatment, by deprivation"
+    },
+    "seo": {
+      "keyword": "wet AMD treatment",
+      "metaDescription": "Wet AMD treatment in England, referral to injection: 35.9% of eyes in the most deprived 10% saw 6/12 at a year, against 45.5% in the least deprived 10%.",
+      "metaTitle": "Wet AMD treatment in England: where outcomes fall short"
+    },
+    "keyPoints": [
+      "In England's audit of 48,583 eyes treated for wet AMD, 2020 to 2023, 35.9% of eyes with vision recorded at a year in the most deprived 10% had 6/12 or better, against 45.5% in the least deprived 10%.",
+      "Injections were similar, a median of 7 against 8. Starting vision differed only in first eyes, and second eyes still ended 4 letters apart, so much of the gap is unexplained.",
+      "In the UK national audit for 2023 to 2024, 31.8% of eyes with a referral date on record, under 1 in 5 at 33 centres, started treatment within 14 days.",
+      "NHS England's 2025 pathway puts an aflibercept 2 mg or ranibizumab biosimilar first. Eylea 2 mg biosimilars are now available for NHS use."
+    ],
+    "faq": [
+      {
+        "a": "With anti-VEGF injections into the eye, after an urgent referral to a hospital macular service. NICE asks for that referral normally within 1 working day, and for treatment within 14 days of referral to the macular service. Treatment starts with monthly injections, then the gap between them is stretched or shortened according to disease activity on OCT. NHS England's 2025 pathway puts an aflibercept 2 mg or ranibizumab biosimilar first, and a local version adapted from it lists aflibercept 8 mg or faricimab second.",
+        "q": "How is wet macular degeneration treated on the NHS?"
+      },
+      {
+        "a": "In the UK national audit, eyes starting treatment in 2023 to 2024 had a median of 7 injections in the first year, and by the end of that year the median gap between injections was 10 weeks. Eyes that started a year earlier had a median of 4 injections in their second year. Wet AMD is a chronic disease, so treatment often goes on for several years, with the interval stretched while the macula stays dry.",
+        "q": "How long do anti-VEGF injections last?"
+      },
+      {
+        "a": "NICE's guideline NG82 asks for an urgent referral to a macula service, normally within 1 working day but not as an emergency, and treatment as soon as possible, within 14 days of referral to the macular service. In the UK national audit's latest year, April 2023 to March 2024, 31.8% of eyes with a referral date on record started treatment within 14 days, with a median of 22 days. Those eyes were fewer than 1 in 5, at 33 centres, and the report says the figure may understate performance. Speed matters because starting vision does: 78.9% of eyes that started at 70 letters or more still had good vision a year later. Of eyes that started at 25 letters or fewer, 4.4% reached it.",
+        "q": "How quickly should wet AMD be treated?"
+      },
+      {
+        "a": "In England, outcomes differ with deprivation. In the Royal College of Ophthalmologists' audit of 48,583 eyes treated from 2020 to 2023, 35.9% of eyes with vision recorded at a year in the most deprived 10% of areas had good vision, 70 ETDRS letters or 6/12, against 45.5% in the least deprived 10%, on a similar number of injections. The audit shows an association, not a cause.",
+        "q": "Does where you live affect wet AMD treatment outcomes?"
+      }
+    ],
+    "body": [
+      {
+        "text": "A national audit published in [Eye](https://doi.org/10.1038/s41433-026-04382-8) this year has followed wet AMD treatment in England through its first year, and the result differs with where the patient lives. In the most deprived 10% of areas in England, 35.9% of treated eyes with vision recorded at a year had good vision, 70 ETDRS letters (6/12) or better, against 45.5% in the least deprived 10%, on a similar number of injections.",
+        "type": "p"
+      },
+      {
+        "text": "The gap in starting vision appeared only in first eyes, which usually present to a high street optometrist. After [our piece on macular degeneration to 2050](/news/macular-degeneration-uk-2050), this one is about treatment now.",
+        "type": "p"
+      },
+      {
+        "text": "What the audit did",
+        "type": "h2"
+      },
+      {
+        "text": "The Royal College of Ophthalmologists' National Ophthalmology Database collects routine records from centres giving NHS-funded anti-VEGF injections. This analysis took 48,583 eyes of 42,043 patients starting treatment at 60 English centres from April 2020 to March 2023, about half of eligible eyes in England. It compared vision in ETDRS letters at the start and a year later across deciles of the English Index of Multiple Deprivation 2019, from 1, the most deprived, to 10, the least. It is an observational audit.",
+        "type": "p"
+      },
+      {
+        "text": "What was found",
+        "type": "h2"
+      },
+      {
+        "text": "Patients from the most deprived 10% of areas started younger, at a median age of 79 against 82, and with worse vision, a median of 56 letters against 60. Treatment looked similar: a median of 7 injections in the first year against 8, and 71.3% against 72.4% finishing the three loading injections within 10 weeks. 13.7% were lost to follow-up, against 11.8%.",
+        "type": "p"
+      },
+      {
+        "text": "Eyes treated second, which the authors say were likely found while the first eye was being monitored in hospital, showed no difference in starting vision by decile. A year on, those from the most deprived areas still did worse, a median of 66 letters against 70. The authors say deprivation may have an association with outcomes that starting vision does not explain.",
+        "type": "p"
+      },
+      {
+        "text": "How wet AMD treatment works in England now",
+        "type": "h2"
+      },
+      {
+        "text": "[NICE's guideline NG82](https://www.nice.org.uk/guidance/ng82/chapter/Recommendations) asks for an urgent referral to a macula service, normally within 1 working day but not as an emergency, whether or not the person reports any visual impairment, and treatment as soon as possible, within 14 days of referral to the macular service. Monthly anti-VEGF injections come first, then treat-and-extend, which NHS England's pathway sets as the preferred regime.",
+        "type": "p"
+      },
+      {
+        "text": "NICE found no clinically significant difference in effectiveness or safety between aflibercept, bevacizumab and ranibizumab in the trials it considered. NHS England's 2025 pathway puts [an aflibercept 2 mg or ranibizumab biosimilar first](https://www.sps.nhs.uk/articles/preparing-to-use-aflibercept-2mg-biosimilar/), and a local version adapted from it lists aflibercept 8 mg or faricimab second, usually when the first choice would mean injecting too often. Eylea 2 mg lost its patent exclusivity in December 2025, and its biosimilars are now available for NHS use.",
+        "type": "p"
+      },
+      {
+        "text": "The UK national audit's latest year, April 2023 to March 2024, came before all of that: in [its fourth annual report](https://nodaudit.org.uk/sites/default/files/2026-06/NOD%20AMD%20Audit%20Full%20Annual%20Report%202026.pdf), aflibercept was 54.0% of injections and faricimab 29.6%. Only 5,094 eyes at 33 centres, under 1 in 5 of the total, had a referral date on record. Of those, 31.8% started treatment within 14 days, and the median was 22 days. The report says the figure may understate performance.",
+        "type": "p"
+      },
+      {
+        "text": "Why it matters in practice",
+        "type": "h2"
+      },
+      {
+        "text": "The audit cannot say why deprivation and vision go together, and it could not measure delays in referral. The authors point to access: in claims data they cite, people over 60 in the least deprived areas were 15% to 71% more likely to have an NHS-funded eye examination than those in the most deprived.",
+        "type": "p"
+      },
+      {
+        "items": [
+          "Make the referral urgent, as NICE asks, whether or not the patient reports any visual impairment. [What makes a referral easy to triage](/news/optometrist-referrals-ophthalmology) applies here too.",
+          "Tell the patient NICE's standard, treatment within 14 days of referral to the macular service, and who to contact if they hear nothing.",
+          "Make sure everyone with AMD knows the changes NICE says to report as soon as possible: a blurred or grey patch, straight lines appearing distorted, and objects appearing smaller than normal.",
+          "Follow up patients with AMD who miss a recall, and ask patients on injections whether they are still going. Most eyes lost to follow-up had no reason recorded."
+        ],
+        "type": "ul"
+      },
+      {
+        "text": "The caveats",
+        "type": "h2"
+      },
+      {
+        "items": [
+          "The deciles are compared without adjustment, so this is an association, not a cause. Deprivation describes the area, not the patient.",
+          "About half of eligible English eyes were included. Centres using OpenEyes records could not supply deprivation data.",
+          "Referral dates were recorded for 44.9% of eyes in the England analysis, too few for its authors to test the 14-day standard. The UK report's 31.8% uses a different cohort and definition, and is less certain still.",
+          "How much a short delay costs is less settled: a retrospective Israeli study of 146 eyes, bevacizumab only and timed from diagnosis rather than referral, found no difference in vision over two years between a first injection within 10 or 30 days ([J Clin Med 2023](https://doi.org/10.3390/jcm13010111)).",
+          "Two eyes of one person were counted separately, and Roche funded the study."
+        ],
+        "type": "ul"
+      }
+    ]
+  },
+  {
     "slug": "screen-time-myopia-children",
     "title": "Screen time and myopia: linked when 45 studies are pooled, not proven",
     "date": "2026-12-21",
